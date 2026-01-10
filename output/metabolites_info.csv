@@ -1,0 +1,1954 @@
+id,name,formula,compartment,charge
+his__L_c,L-Histidine,C6H9N3O2,c,
+dgtp_c,DGTP C10H12N5O13P3,C10H12N5O13P3,c,-4.0
+pe161_p,"Phosphatidylethanolamine (dihexadec-9enoyl, n-C16:1)",C37H70N1O8P1,p,
+pg161_c,"Phosphatidylglycerol (dihexadec-9-enoyl, n-C16:1)",C38H70O10P1,c,-1.0
+pg161_p,"Phosphatidylglycerol (dihexadec-9-enoyl, n-C16:1)",C38H70O10P1,p,-1.0
+q8h2_c,Ubiquinol-8,C49H76O4,c,
+thr__L_c,L-Threonine,C4H9NO3,c,
+sheme_c,Siroheme C42H36FeN4O16,C42H36FeN4O16,c,-8.0
+murein4p4p_p,"Two linked disacharide tetrapeptide murein units (uncrosslinked, middle of chain)",C74H114N14O40,p,-4.0
+2fe2s_c,[2Fe-2S] iron-sulfur cluster,S2Fe2,c,2.0
+pg160_p,"Phosphatidylglycerol (dihexadecanoyl, n-C16:0)",C38H74O10P1,p,-1.0
+gly_c,Glycine,C2H5NO2,c,
+k_c,Potassium,K,c,1.0
+so4_c,Sulfate,O4S,c,-2.0
+accoa_c,Acetyl-CoA,C23H34N7O17P3S,c,-4.0
+trp__L_c,L-Tryptophan,C11H12N2O2,c,
+pi_c,Phosphate,HO4P,c,-2.0
+4crsol_c,P-Cresol,C7H8O,c,
+agm_e,Agmatine,C5H16N4,e,2.0
+akg_e,2-Oxoglutarate,C5H4O5,e,-2.0
+ala_B_e,Beta-Alanine,C3H7NO2,e,
+lys__L_c,L-Lysine,C6H15N2O2,c,1.0
+ala__D_e,D-Alanine,C3H7NO2,e,
+5drib_c,5'-deoxyribose,C5H10O4,c,
+cobalt2_c,Co2+,Co,c,2.0
+aacald_c,Aminoacetaldehyde,C2H6NO,c,1.0
+ala__L_e,L-Alanine,C3H7NO2,e,
+alaala_e,D-Alanyl-D-alanine,C6H12N2O3,e,
+murein4px4p_p,"Two disacharide linked murein units, tetrapeptide corsslinked tetrapeptide (A2pm->D-ala) (middle of chain)",C74H112N14O39,p,-4.0
+all__D_e,D-Allose,C6H12O6,e,
+amob_c,S-Adenosyl-4-methylthio-2-oxobutanoate,C15H19N5O6S,c,
+datp_c,DATP C10H12N5O12P3,C10H12N5O12P3,c,-4.0
+alltn_e,Allantoin,C4H6N4O3,e,
+malcoa_c,Malonyl CoA C24H33N7O19P3S,C24H33N7O19P3S,c,-5.0
+amp_e,AMP C10H12N5O7P,C10H12N5O7P,e,-2.0
+mththf_c,"(2R,4S)-2-methyl-2,3,3,4-tetrahydroxytetrahydrofuran",C5H10O5,c,
+anhgm_e,N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramic acid,C19H29N2O12,e,-1.0
+ni2_c,Nickel,Ni,c,2.0
+dctp_c,DCTP C9H12N3O13P3,C9H12N3O13P3,c,-4.0
+arab__L_e,L-Arabinose,C5H10O5,e,
+ser__L_c,L-Serine,C3H7NO3,c,
+oxam_c,Oxamate,C2H2NO3,c,-1.0
+adp_c,ADP C10H12N5O10P2,C10H12N5O10P2,c,-3.0
+arbt_e,Arbutin C12H16O7,C12H16O7,e,
+thmpp_c,Thiamine diphosphate,C12H16N4O7P2S,c,-2.0
+val__L_c,L-Valine,C5H11NO2,c,
+arbtn_e,Aerobactin minus Fe3,C22H33N4O13,e,-3.0
+nh4_c,Ammonium,H4N,c,1.0
+arbtn_fe3_e,Aerobactin,C22H33FeN4O13,e,
+zn2_c,Zinc,Zn,c,2.0
+arg__L_e,L-Arginine,C6H15N4O2,e,1.0
+5mthf_c,5-Methyltetrahydrofolate,C20H24N7O6,c,-1.0
+mococdp_c,Molybdopterin cytosine dinucleotide,C19H22N8O15P2S2Mo,c,-2.0
+ascb__L_e,L-Ascorbate,C6H8O6,e,
+thf_c,"5,6,7,8-Tetrahydrofolate",C19H21N7O6,c,-2.0
+asn__L_e,L-Asparagine,C4H8N2O3,e,
+btn_c,Biotin,C10H15N2O3S,c,-1.0
+aso3_e,Arsenite,AsO3,e,-3.0
+mql8_c,Menaquinol 8,C51H74O2,c,
+asp__L_e,L-Aspartate,C4H6NO4,e,-1.0
+mlthf_c,"5,10-Methylenetetrahydrofolate",C20H21N7O6,c,-2.0
+btn_e,Biotin,C10H15N2O3S,e,-1.0
+10fthf_c,10-Formyltetrahydrofolate,C20H21N7O7,c,-2.0
+nadp_c,Nicotinamide adenine dinucleotide phosphate,C21H25N7O17P3,c,-3.0
+but_e,Butyrate (n-C4:0),C4H7O2,e,-1.0
+spmd_c,Spermidine,C7H22N3,c,3.0
+butso3_e,Butanesulfonate,C4H9O3S,e,-1.0
+ca2_c,Calcium,Ca,c,2.0
+clpn181_p,"Cardiolipin (tetraoctadec-11-enoyl, n-C18:1)",C81H148O17P2,p,-2.0
+gtp_c,GTP C10H12N5O14P3,C10H12N5O14P3,c,-4.0
+ca2_e,Calcium,Ca,e,2.0
+cbi_e,Cobinamide,C48H72CoN11O8,e,
+cbl1_e,Cob(I)alamin,C62H88CoN13O14P,e,-1.0
+chor_c,Chorismate,C10H8O6,c,-2.0
+h_c,H+,H,c,1.0
+cd2_e,Cadmium,Cd,e,2.0
+atp_c,ATP C10H12N5O13P3,C10H12N5O13P3,c,-4.0
+cgly_e,Cys Gly C5H10N2O3S,C5H10N2O3S,e,
+succoa_c,Succinyl-CoA,C25H35N7O19P3S,c,-5.0
+cys__L_c,L-Cysteine,C3H7NO2S,c,
+pe161_c,"Phosphatidylethanolamine (dihexadec-9enoyl, n-C16:1)",C37H70N1O8P1,c,
+udcpdp_c,Undecaprenyl diphosphate,C55H89O7P2,c,-3.0
+coa_c,Coenzyme A,C21H32N7O16P3S,c,-4.0
+chol_e,Choline C5H14NO,C5H14NO,e,1.0
+ribflv_c,Riboflavin C17H20N4O6,C17H20N4O6,c,
+chtbs_e,"N,N'-diacetylchitobiose",C16H28N2O11,e,
+ctp_c,CTP C9H12N3O14P3,C9H12N3O14P3,c,-4.0
+pydx5p_c,Pyridoxal 5'-phosphate,C8H8NO6P,c,-2.0
+ile__L_c,L-Isoleucine,C6H13NO2,c,
+cit_e,Citrate,C6H5O7,e,-3.0
+pe160_c,"Phosphatidylethanolamine (dihexadecanoyl, n-C16:0)",C37H74N1O8P1,c,
+cl_e,Chloride,Cl,e,-1.0
+h2o_c,H2O H2O,H2O,c,
+cm_e,Chloramphenicol,C11H12Cl2N2O5,e,
+cmp_e,CMP C9H12N3O8P,C9H12N3O8P,e,-2.0
+mg2_c,Magnesium,Mg,c,2.0
+co2_e,CO2 CO2,CO2,e,
+mobd_c,Molybdate,MoO4,c,-2.0
+pe181_p,"Phosphatidylethanolamine (dioctadec-11-enoyl, n-C18:1)",C41H78N1O8P1,p,
+kdo2lipid4_e,KDO(2)-lipid IV(A),C84H148N2O37P2,e,-6.0
+pro__L_c,L-Proline,C5H9NO2,c,
+cobalt2_e,Co2+,Co,e,2.0
+colipap_e,Core oligosaccharide lipid A diphosphate,C176H303N2O103P5,e,-12.0
+cpgn_e,Coprogen,C35H52N6O13Fe,e,-1.0
+nadh_c,Nicotinamide adenine dinucleotide - reduced,C21H27N7O14P2,c,-2.0
+2ohph_c,2-Octaprenyl-6-hydroxyphenol,C46H70O2,c,
+pheme_c,Protoheme C34H30FeN4O4,C34H30FeN4O4,c,-2.0
+cpgn_un_e,Coprogen unloaded (no Fe(III)),C35H52N6O13,e,-4.0
+crn_e,L-Carnitine,C7H15NO3,e,
+crn__D_e,D-Carnitine,C7H15NO3,e,
+csn_e,Cytosine,C4H5N3O,e,
+glycogen_c,Glycogen C6H10O5,C6H10O5,c,
+enter_c,Enterochelin,C30H27N3O15,c,
+murein5px4p_p,"Two disacharide linked murein units, pentapeptide crosslinked tetrapeptide (A2pm->D-ala) (middle of chain)",C77H117N15O40,p,-4.0
+ptrc_c,Putrescine,C4H14N2,c,2.0
+cu_e,Cu+,Cu,e,1.0
+12ppd__R_e,"(R)-Propane-1,2-diol",C3H8O2,e,
+cu2_e,Copper,Cu,e,2.0
+dttp_c,DTTP C10H13N2O14P3,C10H13N2O14P3,c,-4.0
+12ppd__S_e,"(S)-Propane-1,2-diol",C3H8O2,e,
+nadph_c,Nicotinamide adenine dinucleotide phosphate - reduced,C21H26N7O17P3,c,-4.0
+cl_c,Chloride,Cl,c,-1.0
+cyan_e,Hydrogen cyanide,CHN,e,
+cynt_e,Cyanate,CNO,e,-1.0
+14glucan_e,"1,4-alpha-D-glucan",C36H62O31,e,
+cys__D_e,D-Cysteine,C3H7NO2S,e,
+phe__L_c,L-Phenylalanine,C9H11NO2,c,
+15dap_e,"1,5-Diaminopentane",C5H16N2,e,2.0
+fad_c,Flavin adenine dinucleotide oxidized,C27H31N9O15P2,c,-2.0
+cys__L_e,L-Cysteine,C3H7NO2S,e,
+23camp_e,"2',3'-Cyclic AMP",C10H11N5O6P,e,-1.0
+cytd_e,Cytidine,C9H13N3O5,e,
+glu__L_c,L-Glutamate,C5H8NO4,c,-1.0
+23ccmp_e,"2',3'-Cyclic CMP",C9H11N3O7P,e,-1.0
+dad_2_e,Deoxyadenosine,C10H13N5O3,e,
+23cgmp_e,"2',3'-Cyclic GMP",C10H11N5O7P,e,-1.0
+damp_e,DAMP C10H12N5O6P,C10H12N5O6P,e,-2.0
+bmocogdp_c,Bis-molybdopterin guanine dinucleotide,C40H44N20O27P4S4Mo,c,-4.0
+23cump_e,"2',3'-Cyclic UMP",C9H10N2O8P,e,-1.0
+arg__L_c,L-Arginine,C6H15N4O2,c,1.0
+asp__L_c,L-Aspartate,C4H6NO4,c,-1.0
+dca_e,Decanoate (n-C10:0),C10H19O2,e,-1.0
+23dappa_e,"2,3-diaminopropionate",C3H9N2O2,e,1.0
+dcmp_e,DCMP C9H12N3O7P,C9H12N3O7P,e,-2.0
+26dap__M_e,"Meso-2,6-Diaminoheptanedioate",C7H14N2O4,e,
+dcyt_e,Deoxycytidine,C9H13N3O4,e,
+murein3p3p_p,"Two linked disacharide tripeptide murein units (uncrosslinked, middle of chain)",C68H104N12O38,p,-4.0
+2ddglcn_e,2-Dehydro-3-deoxy-D-gluconate,C6H9O6,e,-1.0
+mn2_c,Manganese,Mn,c,2.0
+ddca_e,Dodecanoate (n-C12:0),C12H23O2,e,-1.0
+34dhpac_e,"3,4-Dihydroxyphenylacetaldehyde",C8H8O3,e,
+dgmp_e,DGMP C10H12N5O7P,C10H12N5O7P,e,-2.0
+gthrd_c,Reduced glutathione,C10H16N3O6S,c,-1.0
+3amp_e,3  AMP C10H12N5O7P,C10H12N5O7P,e,-2.0
+ppi_c,Diphosphate,HO7P2,c,-3.0
+dgsn_e,Deoxyguanosine,C10H13N5O4,e,
+dha_e,Dihydroxyacetone,C3H6O3,e,
+3cmp_e,3  CMP C9H12N3O8P,C9H12N3O8P,e,-2.0
+2dmmql8_c,2-Demethylmenaquinol 8,C50H72O2,c,
+3gmp_e,Guanosine 3  phosphate C10H12N5O8P,C10H12N5O8P,e,-2.0
+dimp_e,DIMP C10H12N4O7P,C10H11N4O7P,e,-2.0
+3hcinnm_e,3-hydroxycinnamic acid,C9H7O3,e,-1.0
+din_e,Deoxyinosine,C10H12N4O4,e,
+leu__L_c,L-Leucine,C6H13NO2,c,
+pe181_c,"Phosphatidylethanolamine (dioctadec-11-enoyl, n-C18:1)",C41H78N1O8P1,c,
+3hpp_e,3-Hydroxypropanoate,C3H5O3,e,-1.0
+pe160_p,"Phosphatidylethanolamine (dihexadecanoyl, n-C16:0)",C37H74N1O8P1,p,
+dms_e,Dimethyl sulfide,C2H6S,e,
+3hpppn_e,3-(3-hydroxy-phenyl)propionate,C9H9O3,e,-1.0
+dmso_e,Dimethyl sulfoxide,C2H6OS,e,
+hemeO_c,Heme O C49H56FeN4O5,C49H56FeN4O5,c,-2.0
+3ump_e,3  UMP C9H11N2O9P,C9H11N2O9P,e,-2.0
+utp_c,UTP C9H11N2O15P3,C9H11N2O15P3,c,-4.0
+dopa_e,Dopamine,C8H12NO2,e,1.0
+4abut_e,4-Aminobutanoate,C4H9NO2,e,
+doxrbcn_e,Doxorubicin,C27H29NO11,e,
+gln__L_c,L-Glutamine,C5H10N2O3,c,
+fe3_c,Iron (Fe3+),Fe,c,3.0
+4hoxpacd_e,4-Hydroxyphenylacetaldehyde,C8H8O2,e,
+dtmp_e,DTMP C10H13N2O8P,C10H13N2O8P,e,-2.0
+5dglcn_e,5-Dehydro-D-gluconate,C6H9O7,e,-1.0
+dump_e,DUMP C9H11N2O8P,C9H11N2O8P,e,-2.0
+colipa_e,Core oligosaccharide lipid A,C176H303N2O100P4,e,-11.0
+5mtr_e,5-Methylthio-D-ribose,C6H12O4S,e,
+pg181_c,"Phosphatidylglycerol (dioctadec-11-enoyl, n-C18:1)",C42H78O10P1,c,-1.0
+duri_e,Deoxyuridine,C9H12N2O5,e,
+LalaDglu_e,L-alanine-D-glutamate,C8H13N2O5,e,-1.0
+eca4colipa_e,(enterobacterial common antigen)x4 core oligosaccharide lipid A,C272H447N14O160P4,e,-15.0
+pg160_c,"Phosphatidylglycerol (dihexadecanoyl, n-C16:0)",C38H74O10P1,c,-1.0
+LalaDgluMdap_e,"L-alanine-D-glutamate-meso-2,6-diaminoheptanedioate",C15H25N4O8,e,-1.0
+clpn160_p,"Cardiolipin (tetrahexadecanoyl, n-C16:0)",C73H140O17P2,p,-2.0
+enlipa_e,Phosphoethanolamine KDO(2)-lipid (A),C112H202N3O42P3,e,-6.0
+LalaDgluMdapDala_e,"L-alanine-D-glutamate-meso-2,6-diaminoheptanedioate-D-alanine",C18H30N5O9,e,-1.0
+enter_e,Enterochelin,C30H27N3O15,e,
+murein3px4p_p,"Two disacharide linked murein units, tripeptide crosslinked tetrapeptide (A2pm->D-ala) (middle of chain)",C71H107N13O38,p,-4.0
+LalaLglu_e,L-alanine-L-glutamate,C8H13N2O5,e,-1.0
+lipopb_c,Lipoate (protein bound),C8H13OS2,c,1.0
+etha_e,Ethanolamine,C2H8NO,e,1.0
+ethso3_e,Ethanesulfonate,C2H5O3S,e,-1.0
+ac_e,Acetate,C2H3O2,e,-1.0
+etoh_e,Ethanol,C2H6O,e,
+clpn161_p,"Cardiolipin (tetrahexadec-9-enoyl, n-C16:1)",C73H132O17P2,p,-2.0
+acac_e,Acetoacetate,C4H5O3,e,-1.0
+cu2_c,Copper,Cu,c,2.0
+f6p_e,D-Fructose 6-phosphate,C6H11O9P,e,-2.0
+acald_e,Acetaldehyde,C2H4O,e,
+fald_e,Formaldehyde,CH2O,e,
+mocogdp_c,Molybdopterin guanine dinucleotide,C20H22N10O15P2S2Mo,c,-2.0
+acgal_e,N-Acetyl-D-galactosamine,C8H15NO6,e,
+adocbl_c,Adenosylcobalamin,C72H100CoN18O17P,c,
+fe2_e,Fe2+ mitochondria,Fe,e,2.0
+acgal1p_e,N-Acetyl-D-galactosamine 1-phosphate,C8H14NO9P,e,-2.0
+fe3_e,Iron (Fe3+),Fe,e,3.0
+fe3dcit_e,Fe(III)dicitrate,C12H10FeO14,e,-3.0
+fe3dhbzs_e,"Ferric 2,3-dihydroxybenzoylserine",C10H10NO6Fe,e,2.0
+met__L_c,L-Methionine,C5H11NO2S,c,
+amet_c,S-Adenosyl-L-methionine,C15H23N6O5S,c,1.0
+fe2_c,Fe2+ mitochondria,Fe,c,2.0
+acgam_e,N-Acetyl-D-glucosamine,C8H15NO6,e,
+murein4px4px4p_p,Three disacharide linked murein units (tetrapeptide crosslinked tetrapeptide (A2pm->D-ala) & tetrapeptide corsslinked tetrapeptide (A2pm->D-ala)) (middle of chain),C111H167N21O58,p,-6.0
+fe3hox_e,Fe(III)hydroxamate,C9H18O6N3Fe,e,
+fe3hox_un_e,"Fe(III)hydoxamate, unloaded",C9H18O6N3,e,-3.0
+acgam1p_e,N-Acetyl-D-glucosamine 1-phosphate,C8H14NO9P,e,-2.0
+fecrm_e,Ferrichrome,C27H42FeN9O12,e,
+ala__L_c,L-Alanine,C3H7NO2,c,
+acmana_e,N-Acetyl-D-mannosamine,C8H15NO6,e,
+pg181_p,"Phosphatidylglycerol (dioctadec-11-enoyl, n-C18:1)",C42H78O10P1,p,-1.0
+fecrm_un_e,Ferrichrome minus Fe(III),C27H42N9O12,e,-3.0
+acmum_e,N-Acetylmuramate,C11H18NO8,e,-1.0
+feenter_e,Fe-enterobactin,C30H27FeN3O15,e,3.0
+asn__L_c,L-Asparagine,C4H8N2O3,c,
+4fe4s_c,[4Fe-4S] iron-sulfur cluster,S4Fe4,c,2.0
+acnam_e,N-Acetylneuraminate,C11H18NO9,e,-1.0
+feoxam_e,Generic ferrioxamine-Fe-III,C25H46FeN6O8,e,1.0
+feoxam_un_e,Ferroxamine minus Fe(3),C25H46N6O8,e,-2.0
+tyr__L_c,L-Tyrosine,C9H11NO3,c,
+acolipa_e,4-Amino-4-deoxy-L-arabinose modified core oligosaccharide lipid A,C181H314N3O103P4,e,-9.0
+nad_c,Nicotinamide adenine dinucleotide,C21H26N7O14P2,c,-1.0
+for_e,Formate,CH1O2,e,-1.0
+acser_e,O-Acetyl-L-serine,C5H9NO4,e,
+fru_e,D-Fructose,C6H12O6,e,
+ade_e,Adenine,C5H5N5,e,
+frulys_e,Fructoselysine,C12H25N2O7,e,1.0
+adn_e,Adenosine,C10H13N5O4,e,
+fruur_e,D-Fructuronate,C6H9O7,e,-1.0
+g1p_e,D-Glucose 1-phosphate,C6H11O9P,e,-2.0
+adocbl_e,Adenosylcobalamin,C72H100CoN18O17P,e,
+g3pc_e,Sn-Glycero-3-phosphocholine,C8H20NO6P,e,
+fuc__L_e,L-Fucose,C6H12O5,e,
+ag_e,Silver,Ag,e,1.0
+fum_e,Fumarate,C4H2O4,e,-2.0
+g3pe_e,Sn-Glycero-3-phosphoethanolamine,C5H14NO6P,e,
+mobd_e,Molybdate,MoO4,e,-2.0
+g3pg_e,Glycerophosphoglycerol,C6H14O8P,e,-1.0
+g3pi_e,Sn-Glycero-3-phospho-1-inositol,C9H18O11P,e,-1.0
+g3ps_e,Glycerophosphoserine,C6H13NO8P,e,-1.0
+fusa_e,Fusidic acid,C31H48O5,e,
+mso3_e,Methanesulfonate,CH3O3S,e,-1.0
+xylu__L_e,L-Xylulose,C5H10O5,e,
+g6p_e,D-Glucose 6-phosphate,C6H11O9P,e,-2.0
+n2o_e,Nitrous oxide,N2O,e,
+gal_e,D-Galactose,C6H12O6,e,
+zn2_e,Zinc,Zn,e,2.0
+gal_bD_e,Beta D-Galactose,C6H12O6,e,
+na1_e,Sodium,Na,e,1.0
+gal1p_e,Alpha-D-Galactose 1-phosphate,C6H11O9P,e,-2.0
+12dgr120_p,"1,2-Diacyl-sn-glycerol (didodecanoyl, n-C12:0)",C27H52O5,p,
+nac_e,Nicotinate,C6H4NO2,e,-1.0
+galct__D_e,D-Galactarate,C6H8O8,e,-2.0
+nh4_e,Ammonium,H4N,e,1.0
+galctn__D_e,D-Galactonate,C6H11O7,e,-1.0
+ni2_e,Nickel,Ni,e,2.0
+galctn__L_e,L-Galactonate,C6H11O7,e,-1.0
+12dgr120_c,"1,2-Diacyl-sn-glycerol (didodecanoyl, n-C12:0)",C27H52O5,c,
+nmn_e,NMN C11H14N2O8P,C11H14N2O8P,e,-1.0
+12dgr140_c,"1,2-Diacyl-sn-glycerol (ditetradecanoyl, n-C14:0)",C31H60O5,c,
+galt_e,Galactitol,C6H14O6,e,
+no_e,Nitric oxide,NO,e,
+galur_e,D-Galacturonate,C6H9O7,e,-1.0
+12dgr140_p,"1,2-Diacyl-sn-glycerol (ditetradecanoyl, n-C14:0)",C31H60O5,p,
+no2_e,Nitrite,NO2,e,-1.0
+12dgr141_c,"1,2-Diacyl-sn-glycerol (ditetradec-7-enoyl, n-C14:1)",C31H56O5,c,
+12dgr141_p,"1,2-Diacyl-sn-glycerol (ditetradec-7-enoyl, n-C14:1)",C31H56O5,p,
+gam_e,D-Glucosamine,C6H14NO5,e,1.0
+no3_e,Nitrate,NO3,e,-1.0
+gam6p_e,D-Glucosamine 6-phosphate,C6H13NO8P,e,-1.0
+gbbtn_e,Gamma-butyrobetaine,C7H15NO2,e,
+12dgr160_c,"1,2-Diacyl-sn-glycerol (dihexadecanoyl, n-C16:0)",C35H68O5,c,
+novbcn_e,Novobiocin,C31H36N2O11,e,
+12dgr160_p,"1,2-Diacyl-sn-glycerol (dihexadecanoyl, n-C16:0)",C35H68O5,p,
+gdp_e,GDP C10H12N5O11P2,C10H12N5O11P2,e,-3.0
+o16a4colipa_e,(O16 antigen)x4 core oligosaccharide lipid A,C312H523N6O200P4,e,-11.0
+glc__D_e,D-Glucose,C6H12O6,e,
+12dgr161_c,"1,2-Diacyl-sn-glycerol (dihexadec-9-enoyl, n-C16:1)",C35H64O5,c,
+o2_e,O2 O2,O2,e,
+12dgr161_p,"1,2-Diacyl-sn-glycerol (dihexadec-9-enoyl, n-C16:1)",C35H64O5,p,
+glcn_e,D-Gluconate,C6H11O7,e,-1.0
+12dgr180_c,"1,2-Diacyl-sn-glycerol (dioctadecanoyl, n-C18:0)",C39H76O5,c,
+o2s_e,Superoxide anion,O2,e,-1.0
+12dgr180_p,"1,2-Diacyl-sn-glycerol (dioctadecanoyl, n-C18:0)",C39H76O5,p,
+glcr_e,D-Glucarate,C6H8O8,e,-2.0
+glcur_e,D-Glucuronate,C6H9O7,e,-1.0
+ocdca_e,Octadecanoate (n-C18:0),C18H35O2,e,-1.0
+glcur1p_e,D-Glucuronate 1-phosphate,C6H8O10P,e,-3.0
+12dgr181_p,"1,2-Diacyl-sn-glycerol (dioctadec-11-enoyl, n-C18:1)",C39H72O5,p,
+ocdcea_e,Octadecenoate (n-C18:1),C18H33O2,e,-1.0
+12dgr181_c,"1,2-Diacyl-sn-glycerol (dioctadec-11-enoyl, n-C18:1)",C39H72O5,c,
+gln__L_e,L-Glutamine,C5H10N2O3,e,
+octa_e,Octanoate (n-C8:0),C8H15O2,e,-1.0
+glu__L_e,L-Glutamate,C5H8NO4,e,-1.0
+12ppd__R_p,"(R)-Propane-1,2-diol",C3H8O2,p,
+orn_e,Ornithine,C5H13N2O2,e,1.0
+12ppd__R_c,"(R)-Propane-1,2-diol",C3H8O2,c,
+gly_e,Glycine,C2H5NO2,e,
+12ppd__S_p,"(S)-Propane-1,2-diol",C3H8O2,p,
+orot_e,Orotate C5H3N2O4,C5H3N2O4,e,-1.0
+12ppd__S_c,"(S)-Propane-1,2-diol",C3H8O2,c,
+glyald_e,D-Glyceraldehyde,C3H6O3,e,
+glyb_e,Glycine betaine,C5H11NO2,e,
+glyc_e,Glycerol,C3H8O3,e,
+14glucan_p,"1,4-alpha-D-glucan",C36H62O31,p,
+14glucan_c,"1,4-alpha-D-glucan",C36H62O31,c,
+pacald_e,Phenylacetaldehyde,C8H8O,e,
+glyc__R_e,(R)-Glycerate,C3H5O4,e,-1.0
+glyc2p_e,Glycerol 2-phosphate,C3H7O6P,e,-2.0
+peamn_e,Phenethylamine,C8H12N,e,1.0
+glyc3p_e,Glycerol 3-phosphate,C3H7O6P,e,-2.0
+23camp_p,"2',3'-Cyclic AMP",C10H11N5O6P,p,-1.0
+phe__L_e,L-Phenylalanine,C9H11NO2,e,
+23ccmp_p,"2',3'-Cyclic CMP",C9H11N3O7P,p,-1.0
+glyclt_e,Glycolate C2H3O3,C2H3O3,e,-1.0
+pheme_e,Protoheme C34H30FeN4O4,C34H30FeN4O4,e,-2.0
+gmp_e,GMP C10H12N5O8P,C10H12N5O8P,e,-2.0
+23cgmp_p,"2',3'-Cyclic GMP",C10H11N5O7P,p,-1.0
+pi_e,Phosphate,HO4P,e,-2.0
+23cump_p,"2',3'-Cyclic UMP",C9H10N2O8P,p,-1.0
+gsn_e,Guanosine,C10H13N5O5,e,
+pnto__R_e,(R)-Pantothenate,C9H16NO5,e,-1.0
+gthox_e,Oxidized glutathione,C20H30N6O12S2,e,-2.0
+23dappa_c,"2,3-diaminopropionate",C3H9N2O2,c,1.0
+ppa_e,Propionate (n-C3:0),C3H5O2,e,-1.0
+23dappa_p,"2,3-diaminopropionate",C3H9N2O2,p,1.0
+gthrd_e,Reduced glutathione,C10H16N3O6S,e,-1.0
+ppal_e,Propanal,C3H6O,e,
+gtp_e,GTP C10H12N5O14P3,C10H12N5O14P3,e,-4.0
+pppn_e,Phenylpropanoate,C9H9O2,e,-1.0
+gua_e,Guanine,C5H5N5O,e,
+ppt_e,Phosphonate,HO3P,e,-2.0
+h_e,H+,H,e,1.0
+pro__L_e,L-Proline,C5H9NO2,e,
+h2_e,Hydrogen,H2,e,
+h_p,H+,H,p,1.0
+h2o_e,H2O H2O,H2O,e,
+progly_e,L-Prolinylglycine,C7H12N2O3,e,
+h2o2_e,Hydrogen peroxide,H2O2,e,
+psclys_e,Psicoselysine,C12H25N2O7,e,1.0
+h2s_e,Hydrogen sulfide,H2S,e,
+h2o_p,H2O H2O,H2O,p,
+pser__L_e,O-Phospho-L-serine,C3H6NO6P,e,-2.0
+3ump_p,3  UMP C9H11N2O9P,C9H11N2O9P,p,-2.0
+hacolipa_e,Hepta-acylated core oligosaccharide lipid A (E. coli),C192H333N2O101P4,e,-11.0
+ptrc_e,Putrescine,C4H14N2,e,2.0
+halipa_e,Hepta-acylated KDO(2)-lipid (A),C126H226N2O40P2,e,-6.0
+3cmp_p,3  CMP C9H12N3O8P,C9H12N3O8P,p,-2.0
+pydam_e,Pyridoxamine,C8H13N2O2,e,1.0
+3amp_p,3  AMP C10H12N5O7P,C10H12N5O7P,p,-2.0
+hdca_e,Hexadecanoate (n-C16:0),C16H31O2,e,-1.0
+pydx_e,Pyridoxal,C8H9NO3,e,
+hdcea_e,Hexadecenoate (n-C16:1),C16H29O2,e,-1.0
+3gmp_p,Guanosine 3  phosphate C10H12N5O8P,C10H12N5O8P,p,-2.0
+pydxn_e,Pyridoxine,C8H11NO3,e,
+26dap__M_p,"Meso-2,6-Diaminoheptanedioate",C7H14N2O4,p,
+hg2_e,Mercury  charged 2  Hg,Hg,e,2.0
+his__L_e,L-Histidine,C6H9N3O2,e,
+pyr_e,Pyruvate,C3H3O3,e,-1.0
+hom__L_e,L-Homoserine,C4H9NO3,e,
+quin_e,Quinate,C7H12O6,e,
+hxa_e,Hexanoate (n-C6:0),C6H11O2,e,-1.0
+2ddecg3p_c,2-dodecanoyl-sn-glycerol 3-phosphate,C15H30O7P1,c,-1.0
+r5p_e,Alpha-D-Ribose 5-phosphate,C5H9O8P,e,-2.0
+2ddecg3p_p,2-dodecanoyl-sn-glycerol 3-phosphate,C15H30O7P1,p,-1.0
+hxan_e,Hypoxanthine,C5H4N4O,e,
+rfamp_e,Rifampin,C43H58N4O12,e,
+idon__L_e,L-Idonate,C6H11O7,e,-1.0
+2tdecg3p_c,2-tetradecanoyl-sn-glycerol 3-phosphate,C17H34O7P1,c,-1.0
+rib__D_e,D-Ribose,C5H10O5,e,
+2tdecg3p_p,2-tetradecanoyl-sn-glycerol 3-phosphate,C17H34O7P1,p,-1.0
+ile__L_e,L-Isoleucine,C6H13NO2,e,
+rmn_e,L-Rhamnose,C6H12O5,e,
+imp_e,IMP C10H11N4O8P,C10H11N4O8P,e,-2.0
+2tdec7eg3p_p,2-tetradec-7-enoyl-sn-glycerol 3-phosphate,C17H32O7P1,p,-1.0
+2tdec7eg3p_c,2-tetradec-7-enoyl-sn-glycerol 3-phosphate,C17H32O7P1,c,-1.0
+indole_e,Indole,C8H7N,e,
+sbt__D_e,D-Sorbitol,C6H14O6,e,
+inost_e,Myo-Inositol,C6H12O6,e,
+2hdecg3p_p,2-hexadecanoyl-sn-glycerol 3-phosphate,C19H38O7P1,p,-1.0
+sel_e,Selenate,O4Se,e,-2.0
+2hdecg3p_c,2-hexadecanoyl-sn-glycerol 3-phosphate,C19H38O7P1,c,-1.0
+ins_e,Inosine,C10H12N4O5,e,
+ser__D_e,D-Serine,C3H7NO3,e,
+isetac_e,Isethionic acid,C2H5O4S,e,-1.0
+2hdec9eg3p_c,2-hexadec-9-enoyl-sn-glycerol 3-phosphate,C19H36O7P1,c,-1.0
+ser__L_e,L-Serine,C3H7NO3,e,
+2hdec9eg3p_p,2-hexadec-9-enoyl-sn-glycerol 3-phosphate,C19H36O7P1,p,-1.0
+k_e,Potassium,K,e,1.0
+skm_e,Shikimate,C7H9O5,e,-1.0
+lac__D_e,D-Lactate,C3H5O3,e,-1.0
+2odecg3p_c,2-octadecanoyl-sn-glycerol 3-phosphate,C21H42O7P1,c,-1.0
+slnt_e,Selenite,O3Se,e,-2.0
+2odecg3p_p,2-octadecanoyl-sn-glycerol 3-phosphate,C21H42O7P1,p,-1.0
+2odec11eg3p_p,2-octadec-11-enoyl-sn-glycerol 3-phosphate,C21H40O7P1,p,-1.0
+lac__L_e,L-Lactate,C3H5O3,e,-1.0
+so2_e,Sulfur dioxide,O2S,e,
+lcts_e,Lactose C12H22O11,C12H22O11,e,
+leu__L_e,L-Leucine,C6H13NO2,e,
+2odec11eg3p_c,2-octadec-11-enoyl-sn-glycerol 3-phosphate,C21H40O7P1,c,-1.0
+so3_e,Sulfite,O3S,e,-2.0
+2agpe120_p,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C12:0),C17H36NO7P1,p,
+lipa_e,KDO(2)-lipid (A),C110H196N2O39P2,e,-6.0
+so4_e,Sulfate,O4S,e,-2.0
+lipa_cold_e,Cold adapted KDO(2)-lipid (A),C114H202N2O39P2,e,-6.0
+2agpe120_c,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C12:0),C17H36NO7P1,c,
+spmd_e,Spermidine,C7H22N3,e,3.0
+2agpe140_c,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C14:0),C19H40NO7P1,c,
+lipoate_e,Lipoate,C8H14O2S2,e,
+succ_e,Succinate,C4H4O4,e,-2.0
+lys__L_e,L-Lysine,C6H15N2O2,e,1.0
+2agpe140_p,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C14:0),C19H40NO7P1,p,
+2agpe141_c,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C14:1),C19H38NO7P1,c,
+2agpe141_p,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C14:1),C19H38NO7P1,p,
+lyx__L_e,L-Lyxose,C5H10O5,e,
+mal__D_e,D-Malate,C4H4O5,e,-2.0
+sucr_e,Sucrose C12H22O11,C12H22O11,e,
+mal__L_e,L-Malate,C4H4O5,e,-2.0
+malt_e,Maltose C12H22O11,C12H22O11,e,
+2agpe160_c,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C16:0),C21H44NO7P1,c,
+2agpe160_p,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C16:0),C21H44NO7P1,p,
+sulfac_e,Sulfoacetate,C2H2O5S,e,-2.0
+2agpe161_c,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C16:1),C21H42NO7P1,c,
+malthx_e,Maltohexaose,C36H62O31,e,
+tartr__D_e,D-tartrate,C4H4O6,e,-2.0
+maltpt_e,Maltopentaose,C30H52O26,e,
+2agpe161_p,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C16:1),C21H42NO7P1,p,
+tartr__L_e,L-tartrate,C4H4O6,e,-2.0
+2agpe180_p,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C18:0),C23H48NO7P1,p,
+2agpe180_c,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C18:0),C23H48NO7P1,c,
+malttr_e,Maltotriose C18H32O16,C18H32O16,e,
+taur_e,Taurine C2H7NO3S,C2H7NO3S,e,
+maltttr_e,Maltotetraose,C24H42O21,e,
+2agpe181_p,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C18:1),C23H46NO7P1,p,
+tcynt_e,Thiocyanate,CNS,e,-1.0
+2agpe181_c,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C18:1),C23H46NO7P1,c,
+man_e,D-Mannose,C6H12O6,e,
+man6p_e,D-Mannose 6-phosphate,C6H11O9P,e,-2.0
+thm_e,Thiamin,C12H17N4OS,e,1.0
+manglyc_e,2(alpha-D-Mannosyl)-D-glycerate,C9H15O9,e,-1.0
+amp_c,AMP C10H12N5O7P,C10H12N5O7P,c,-2.0
+thr__L_e,L-Threonine,C4H9NO3,e,
+melib_e,Melibiose C12H22O11,C12H22O11,e,
+thrp_e,L-Threonine O-3-phosphate,C4H8NO6P,e,-2.0
+ddca_c,Dodecanoate (n-C12:0),C12H23O2,c,-1.0
+meoh_e,Methanol,CH4O1,e,
+thym_e,Thymine C5H6N2O2,C5H6N2O2,e,
+met__D_e,D-Methionine,C5H10NO2S,e,
+thymd_e,Thymidine C10H14N2O5,C10H14N2O5,e,
+met__L_e,L-Methionine,C5H11NO2S,e,
+tma_e,Trimethylamine,C3H10N,e,1.0
+metsox_R__L_e,L-methionine-R-sulfoxide,C5H11NO3S,e,
+pe120_c,"Phosphatidylethanolamine (didodecanoyl, n-C12:0)",C29H58N1O8P1,c,
+pe140_c,"Phosphatidylethanolamine (ditetradecanoyl, n-C14:0)",C33H66N1O8P1,c,
+tmao_e,Trimethylamine N-oxide,C3H9NO,e,
+metsox_S__L_e,L-Methionine Sulfoxide,C5H11NO3S,e,
+tre_e,Trehalose,C12H22O11,e,
+mg2_e,Magnesium,Mg,e,2.0
+ttdca_c,Tetradecanoate (n-C14:0),C14H27O2,c,-1.0
+mincyc_e,Minocycline,C23H27N3O7,e,
+trp__L_e,L-Tryptophan,C11H12N2O2,e,
+minohp_e,Myo-Inositol hexakisphosphate,C6H6O24P6,e,-12.0
+mmet_e,S-Methyl-L-methionine,C6H14NO2S,e,1.0
+ttdcea_c,Tetradecenoate (n-C14:1),C14H25O2,c,-1.0
+pe141_c,"Phosphatidylethanolamine (ditetradec-7-enoyl, n-C14:1)",C33H62N1O8P1,c,
+tsul_e,Thiosulfate,O3S2,e,-2.0
+hdca_c,Hexadecanoate (n-C16:0),C16H31O2,c,-1.0
+mn2_e,Manganese,Mn,e,2.0
+mnl_e,D-Mannitol,C6H14O6,e,
+ttdca_e,Tetradecanoate (n-C14:0),C14H27O2,e,-1.0
+hdcea_c,Hexadecenoate (n-C16:1),C16H29O2,c,-1.0
+ttdcea_e,Tetradecenoate (n-C14:1),C14H25O2,e,-1.0
+ttrcyc_e,Tetracycline,C22H24N2O8,e,
+ocdca_c,Octadecanoate (n-C18:0),C18H35O2,c,-1.0
+2dhguln_c,2-Dehydro-L-gulonate,C6H9O7,c,-1.0
+tungs_e,Tungstate,O4W1,e,-2.0
+glcn_c,D-Gluconate,C6H11O7,c,-1.0
+pe180_c,"Phosphatidylethanolamine (dioctadecanoyl, n-C18:0)",C41H82N1O8P1,c,
+tym_e,Tyramine,C8H12NO,e,1.0
+ocdcea_c,Octadecenoate (n-C18:1),C18H33O2,c,-1.0
+idon__L_c,L-Idonate,C6H11O7,c,-1.0
+tyr__L_e,L-Tyrosine,C9H11NO3,e,
+2mahmp_c,2-Methyl-4-amino-5-hydroxymethylpyrimidine diphosphate,C6H8N3O7P2,c,-3.0
+2agpg120_p,2-Acyl-sn-glycero-3-phosphoglycerol (n-C12:0),C18H36O9P1,p,-1.0
+tyrp_e,Phosphotyrosine,C9H10NO6P,e,-2.0
+2agpg120_c,2-Acyl-sn-glycero-3-phosphoglycerol (n-C12:0),C18H36O9P1,c,-1.0
+2agpg140_p,2-Acyl-sn-glycero-3-phosphoglycerol (n-C14:0),C20H40O9P1,p,-1.0
+2agpg140_c,2-Acyl-sn-glycero-3-phosphoglycerol (n-C14:0),C20H40O9P1,c,-1.0
+4ampm_c,4-Amino-2-methyl-5-phosphomethylpyrimidine,C6H8N3O4P,c,-2.0
+34dhpac_p,"3,4-Dihydroxyphenylacetaldehyde",C8H8O3,p,
+uacgam_e,UDP-N-acetyl-D-glucosamine,C17H25N3O17P2,e,-2.0
+3amac_c,3-Aminoacrylate,C3H4NO2,c,-1.0
+msa_c,Malonate semialdehyde,C3H3O3,c,-1.0
+2agpg141_p,2-Acyl-sn-glycero-3-phosphoglycerol (n-C14:1),C20H38O9P1,p,-1.0
+2agpg141_c,2-Acyl-sn-glycero-3-phosphoglycerol (n-C14:1),C20H38O9P1,c,-1.0
+udpacgal_e,UDP-N-acetyl-D-galactosamine,C17H25N3O17P2,e,-2.0
+2agpg160_c,2-Acyl-sn-glycero-3-phosphoglycerol (n-C16:0),C22H44O9P1,c,-1.0
+tdec2eACP_c,Trans-Dec-2-enoyl-[acyl-carrier protein],C21H37N2O8PRS,c,-1.0
+udpg_e,UDPglucose,C15H22N2O17P2,e,-2.0
+3hdecACP_c,(R)-3-Hydroxydecanoyl-[acyl-carrier protein],C21H39N2O9PRS,c,-1.0
+2agpg160_p,2-Acyl-sn-glycero-3-phosphoglycerol (n-C16:0),C22H44O9P1,p,-1.0
+udpgal_e,UDPgalactose,C15H22N2O17P2,e,-2.0
+2agpg161_c,2-Acyl-sn-glycero-3-phosphoglycerol (n-C16:1),C22H42O9P1,c,-1.0
+2agpg161_p,2-Acyl-sn-glycero-3-phosphoglycerol (n-C16:1),C22H42O9P1,p,-1.0
+3hddecACP_c,(R)-3-Hydroxydodecanoyl-[acyl-carrier protein],C23H43N2O9PRS,c,-1.0
+tddec2eACP_c,Trans-Dodec-2-enoyl-[acyl-carrier protein],C23H41N2O8PRS,c,-1.0
+udpglcur_e,UDP-D-glucuronate,C15H19N2O18P2,e,-3.0
+3hcddec5eACP_c,(R)-3-hydroxy-cis-dodec-5-enoyl-[acyl-carrier protein],C23H41N2O9PRS,c,-1.0
+2agpg180_c,2-Acyl-sn-glycero-3-phosphoglycerol (n-C18:0),C24H48O9P1,c,-1.0
+ump_e,UMP C9H11N2O9P,C9H11N2O9P,e,-2.0
+2agpg180_p,2-Acyl-sn-glycero-3-phosphoglycerol (n-C18:0),C24H48O9P1,p,-1.0
+2agpg181_p,2-Acyl-sn-glycero-3-phosphoglycerol (n-C18:1),C24H46O9P1,p,-1.0
+2agpg181_c,2-Acyl-sn-glycero-3-phosphoglycerol (n-C18:1),C24H46O9P1,c,-1.0
+t3c5ddeceACP_c,Trans-3-cis-5-dodecenoyl-[acyl-carrier protein],C23H39N2O8PRS,c,-1.0
+tmrs2eACP_c,Trans-Tetradec-2-enoyl-[acyl-carrier protein],C25H45N2O8PRS,c,-1.0
+3hmrsACP_c,(R)-3-Hydroxytetradecanoyl-[acyl-carrier protein],C25H47N2O9PRS,c,-1.0
+pg120_c,"Phosphatidylglycerol (didodecanoyl, n-C12:0)",C30H58O10P1,c,-1.0
+ura_e,Uracil,C4H4N2O2,e,
+pg140_c,"Phosphatidylglycerol (ditetradecanoyl, n-C14:0)",C34H66O10P1,c,-1.0
+t3c7mrseACP_c,Trans-3-cis-7-myristoleoyl-[acyl-carrier protein],C25H43N2O8PRS,c,-1.0
+urea_e,Urea CH4N2O,CH4N2O,e,
+3hcmrs7eACP_c,(R)-3-hydroxy-cis-myristol-7-eoyl-[acyl-carrier protein],C25H45N2O9PRS,c,-1.0
+3hpalmACP_c,R-3-hydroxypalmitoyl-[acyl-carrier protein],C27H51N2O9PRS,c,-1.0
+pg141_c,"Phosphatidylglycerol (ditetradec-7-enoyl, n-C14:1)",C34H62O10P1,c,-1.0
+uri_e,Uridine,C9H12N2O6,e,
+pg180_c,"Phosphatidylglycerol (dioctadecanoyl, n-C18:0)",C42H82O10P1,c,-1.0
+tpalm2eACP_c,Trans-Hexadec-2-enoyl-[acyl-carrier protein],C27H49N2O8PRS,c,-1.0
+val__L_e,L-Valine,C5H11NO2,e,
+3hcpalm9eACP_c,(R)-3-hydroxy-cis-palm-9-eoyl-[acyl-carrier protein],C27H49N2O9PRS,c,-1.0
+xan_e,Xanthine,C5H4N4O2,e,
+t3c9palmeACP_c,Trans-3-cis-9-palmitoleoyl-[acyl-carrier protein],C27H47N2O8PRS,c,-1.0
+ara5p_c,D-Arabinose 5-phosphate,C5H9O8P,c,-2.0
+xmp_e,Xanthosine 5'-phosphate,C10H11N4O9P,e,-2.0
+toctd2eACP_c,Trans-octadec-2-enoyl-[acyl-carrier protein],C29H53N2O8PRS,c,-1.0
+xtsn_e,Xanthosine,C10H12N4O6,e,
+3hoctaACP_c,(R)-3-Hydroxyoctadecanoyl-[acyl-carrier protein],C29H55N2O9PRS,c,-1.0
+3hcvac11eACP_c,(R)-3-hydroxy-cis-vacc-11-enoyl-[acyl-carrier protein],C29H53N2O9PRS,c,-1.0
+ru5p__D_c,D-Ribulose 5-phosphate,C5H9O8P,c,-2.0
+xyl__D_e,D-Xylose,C5H10O5,e,
+octeACP_c,Cis-octadec-11-enoyl-[acyl-carrier protein] (n-C18:1),C29H53N2O8PRS,c,-1.0
+t3c11vaceACP_c,Trans-3-cis-11-vacceoyl-[acyl-carrier protein],C29H51N2O8PRS,c,-1.0
+acon_T_c,Trans-Aconitate,C6H3O6,c,-3.0
+but2eACP_c,But-2-enoyl-[acyl-carrier protein],C15H25N2O8PRS,c,-1.0
+3haACP_c,(3R)-3-Hydroxyacyl-[acyl-carrier protein],C15H27N2O9PRS,c,-1.0
+thex2eACP_c,Trans-Hex-2-enoyl-[acyl-carrier protein],C17H29N2O8PRS,c,-1.0
+ocdcaACP_c,Octadecanoyl-ACP (n-C18:0ACP),C29H55N2O8PRS,c,-1.0
+dca_c,Decanoate (n-C10:0),C10H19O2,c,-1.0
+octa_c,Octanoate (n-C8:0),C8H15O2,c,-1.0
+aconm_c,E-3-carboxy-2-pentenedioate 6-methyl ester,C7H6O6,c,-2.0
+mthgxl_c,Methylglyoxal,C3H4O2,c,
+3hhexACP_c,(R)-3-Hydroxyhexanoyl-[acyl-carrier protein],C17H31N2O9PRS,c,-1.0
+ahcys_c,S-Adenosyl-L-homocysteine,C14H20N6O5S,c,
+3hoctACP_c,(R)-3-Hydroxyoctanoyl-[acyl-carrier protein],C19H35N2O9PRS,c,-1.0
+h2o2_c,Hydrogen peroxide,H2O2,c,
+cit_c,Citrate,C6H5O7,c,-3.0
+aact_c,Aminoacetone,C3H8NO,c,1.0
+toct2eACP_c,Trans-Oct-2-enoyl-[acyl-carrier protein],C19H33N2O8PRS,c,-1.0
+3hcinnm_c,3-hydroxycinnamic acid,C9H7O3,c,-1.0
+icit_c,Isocitrate,C6H5O7,c,-3.0
+unagamu_c,Undecaprenyl-diphospho-N-acetylglucosamine-N-acetylmannosaminuronate,C71H113N2O18P2,c,-3.0
+dhcinnm_c,"2,3-dihydroxicinnamic acid",C9H7O4,c,-1.0
+acg5sa_c,N-Acetyl-L-glutamate 5-semialdehyde,C7H10NO4,c,-1.0
+dtdp4aaddg_c,"DTDP-4-acetamido-4,6-dideoxy-D-galactose",C18H27N3O15P2,c,-2.0
+ddcap_c,Dodecanoly-phosphate (n-C12:0),C12H24O5P1,c,-1.0
+unagamuf_c,"Undecaprenyl-diphospho N-acetylglucosamine-N-acetylmannosaminuronate-N-acetamido-4,6-dideoxy-D-galactose",C79H126N3O22P2,c,-3.0
+o2_c,O2 O2,O2,c,
+3hpppn_c,3-(3-hydroxy-phenyl)propionate,C9H9O3,c,-1.0
+ttdcap_c,Tetradecanoyl-phosphate (n-C14:0),C14H28O5P,c,-1.0
+dhpppn_c,"3-(2,3-Dihydroxyphenyl)propanoate",C9H9O4,c,-1.0
+dtdp_c,DTDP C10H13N2O11P2,C10H13N2O11P2,c,-3.0
+ttdceap_c,Tetradecanoyl-phosphate (n-C14:1),C14H26O5P,c,-1.0
+3hpp_p,3-Hydroxypropanoate,C3H5O3,p,-1.0
+hdcap_c,Hexadecanoyl-phosphate (n-C16:0),C16H32O5P,c,-1.0
+3hpp_c,3-Hydroxypropanoate,C3H5O3,c,-1.0
+malthx_c,Maltohexaose,C36H62O31,c,
+hdceap_c,Hexadecanoyl-phosphate (n-C16:1),C16H30O5P,c,-1.0
+malthx_p,Maltohexaose,C36H62O31,p,
+3dhgulnp_c,3-keto-L-gulonate-6-phosphate,C6H8O10P,c,-3.0
+ocdcap_c,Octadecanoyl-phosphate (n-C18:0),C18H36O5P,c,-1.0
+3dhguln_c,3-Dehydro-L-gulonate,C6H9O7,c,-1.0
+arbt6p_c,Arbutin 6-phosphate,C12H15O10P,c,-2.0
+ocdceap_c,Octadecanoyl-phosphate (n-C18:1),C18H34O5P,c,-1.0
+hqn_c,Hydroquinone,C6H6O2,c,
+uri_p,Uridine,C9H12N2O6,p,
+pap_c,"Adenosine 3',5'-bisphosphate",C10H11N5O10P2,c,-4.0
+pi_p,Phosphate,HO4P,p,-2.0
+g6p_c,D-Glucose 6-phosphate,C6H11O9P,c,-2.0
+apoACP_c,Apoprotein [acyl carrier protein],RHO,c,
+akg_c,2-Oxoglutarate,C5H4O5,c,-2.0
+cytd_p,Cytidine,C9H13N3O5,p,
+acser_p,O-Acetyl-L-serine,C5H9NO4,p,
+adn_p,Adenosine,C10H13N5O4,p,
+4abut_c,4-Aminobutanoate,C4H9NO2,c,
+acser_c,O-Acetyl-L-serine,C5H9NO4,c,
+gsn_p,Guanosine,C10H13N5O5,p,
+ac_p,Acetate,C2H3O2,p,-1.0
+3odecACP_c,3-Oxodecanoyl-[acyl-carrier protein],C21H37N2O9PRS,c,-1.0
+sucsal_c,Succinic semialdehyde,C4H5O3,c,-1.0
+na1_p,Sodium,Na,p,1.0
+4abutn_c,4-Aminobutanal,C4H10NO,c,1.0
+3oddecACP_c,3-Oxododecanoyl-[acyl-carrier protein],C23H41N2O9PRS,c,-1.0
+na1_c,Sodium,Na,c,1.0
+3ocddec5eACP_c,3-oxo-cis-dodec-5-enoyl-[acyl-carrier protein],C23H39N2O9PRS,c,-1.0
+4abut_p,4-Aminobutanoate,C4H9NO2,p,
+acac_c,Acetoacetate,C4H5O3,c,-1.0
+ins_c,Inosine,C10H12N4O5,c,
+ac_c,Acetate,C2H3O2,c,-1.0
+3omrsACP_c,3-Oxotetradecanoyl-[acyl-carrier protein],C25H45N2O9PRS,c,-1.0
+3ocmrs7eACP_c,3-oxo-cis-myristol-7-eoyl-[acyl-carrier protein],C25H43N2O9PRS,c,-1.0
+3opalmACP_c,3-Oxohexadecanoyl-[acyl-carrier protein],C27H49N2O9PRS,c,-1.0
+aacoa_c,Acetoacetyl-CoA,C25H36N7O18P3S,c,-4.0
+adn_c,Adenosine,C10H13N5O4,c,
+3ohcoa_c,3-Oxohexanoyl-CoA,C27H40N7O18P3S,c,-4.0
+3ocpalm9eACP_c,3-oxo-cis-palm-9-eoyl-[acyl-carrier protein],C27H47N2O9PRS,c,-1.0
+4abz_c,4-Aminobenzoate,C7H6NO2,c,-1.0
+3ooctdACP_c,3-Oxooctadecanoyl-[acyl-carrier protein],C29H53N2O9PRS,c,-1.0
+3ocvac11eACP_c,3-oxo-cis-vacc-11-enoyl-[acyl-carrier protein],C29H51N2O9PRS,c,-1.0
+btcoa_c,Butanoyl-CoA,C25H38N7O17P3S,c,-4.0
+4adcho_c,4-amino-4-deoxychorismate,C10H10NO5,c,-1.0
+3oocoa_c,3-Oxooctanoyl-CoA,C29H44N7O18P3S,c,-4.0
+actACP_c,Acetoacetyl-ACP,C15H25N2O9PRS,c,-1.0
+hxan_c,Hypoxanthine,C5H4N4O,c,
+3ohexACP_c,3-Oxohexanoyl-[acyl-carrier protein],C17H29N2O9PRS,c,-1.0
+hxcoa_c,Hexanoyl-CoA (n-C6:0CoA),C27H42N7O17P3S,c,-4.0
+occoa_c,Octanoyl-CoA (n-C8:0CoA),C29H46N7O17P3S,c,-4.0
+ade_p,Adenine,C5H5N5,p,
+3odcoa_c,3-Oxodecanoyl-CoA,C31H48N7O18P3S,c,-4.0
+3ooctACP_c,3-Oxooctanoyl-[acyl-carrier protein],C19H33N2O9PRS,c,-1.0
+gdp_c,GDP C10H12N5O11P2,C10H12N5O11P2,c,-3.0
+co2_c,CO2 CO2,CO2,c,
+dcacoa_c,Decanoyl-CoA (n-C10:0CoA),C31H50N7O17P3S,c,-4.0
+idp_c,IDP C10H11N4O11P2,C10H11N4O11P2,c,-3.0
+3oddcoa_c,3-Oxododecanoyl-CoA,C33H52N7O18P3S,c,-4.0
+ocACP_c,Octanoyl-ACP (n-C8:0ACP),C19H35N2O8PRS,c,-1.0
+ACP_c,Acyl carrier protein,C11H21N2O7PRS,c,-1.0
+itp_c,ITP C10H11N4O14P3,C10H11N4O14P3,c,-4.0
+malACP_c,Malonyl-[acyl-carrier protein],C14H22N2O10PRS,c,-2.0
+ddcacoa_c,Dodecanoyl-CoA (n-C12:0CoA),C33H54N7O17P3S,c,-4.0
+ametam_c,S-Adenosylmethioninamine,C14H24N6O3S,c,2.0
+3otdcoa_c,3-Oxotetradecanoyl-CoA,C35H56N7O18P3S,c,-4.0
+dcaACP_c,Decanoyl-ACP (n-C10:0ACP),C21H39N2O8PRS,c,-1.0
+camp_c,CAMP C10H11N5O6P,C10H11N5O6P,c,-1.0
+cdec3eACP_c,Cis-dec-3-enoyl-[acyl-carrier protein] (n-C10:1),C21H37N2O8PRS,c,-1.0
+3ohdcoa_c,3-Oxohexadecanoyl-CoA,C37H60N7O18P3S,c,-4.0
+rib__D_c,D-Ribose,C5H10O5,c,
+tdcoa_c,Tetradecanoyl-CoA (n-C14:0CoA),C35H58N7O17P3S,c,-4.0
+ddcaACP_c,Dodecanoyl-ACP (n-C12:0ACP),C23H43N2O8PRS,c,-1.0
+adocbi_c,Adenosyl cobinamide,C58H84CoN16O11,c,1.0
+cddec5eACP_c,Cis-dodec-5-enoyl-[acyl-carrier protein] (n-C12:1),C23H41N2O8PRS,c,-1.0
+pmtcoa_c,Palmitoyl-CoA (n-C16:0CoA),C37H62N7O17P3S,c,-4.0
+gmp_c,GMP C10H12N5O8P,C10H12N5O8P,c,-2.0
+3ohodcoa_c,3-Oxooctadecanoyl-CoA,C39H64N7O18P3S,c,-4.0
+myrsACP_c,Myristoyl-ACP (n-C14:0ACP),C25H47N2O8PRS,c,-1.0
+rdmbzi_c,"N1-(alpha-D-ribosyl)-5,6-dimethylbenzimidazole",C14H18N2O4,c,
+tdeACP_c,Cis-tetradec-7-enoyl-[acyl-carrier protein] (n-C14:1),C25H45N2O8PRS,c,-1.0
+palmACP_c,Palmitoyl-ACP (n-C16:0ACP),C27H51N2O8PRS,c,-1.0
+acac_p,Acetoacetate,C4H5O3,p,-1.0
+adocbl_p,Adenosylcobalamin,C72H100CoN18O17P,p,
+acald_c,Acetaldehyde,C2H4O,c,
+hdeACP_c,Cis-hexadec-9-enoyl-[acyl-carrier protein] (n-C16:1),C27H49N2O8PRS,c,-1.0
+adprib_c,ADPribose C15H21N5O14P2,C15H21N5O14P2,c,-2.0
+butACP_c,Butyryl-ACP (n-C4:0ACP),C15H27N2O8PRS,c,-1.0
+acald_p,Acetaldehyde,C2H4O,p,
+r5p_c,Alpha-D-Ribose 5-phosphate,C5H9O8P,c,-2.0
+anth_c,Anthranilate,C7H6NO2,c,-1.0
+hexACP_c,Hexanoyl-ACP (n-C6:0ACP),C17H31N2O8PRS,c,-1.0
+prpp_c,5-Phospho-alpha-D-ribose 1-diphosphate,C5H8O14P3,c,-5.0
+oxadpcoa_c,3-Oxoadipyl-CoA,C27H37N7O20P3S,c,-5.0
+acanth_c,N-Acetylanthranilate,C9H8NO3,c,-1.0
+paps_c,3'-Phosphoadenylyl sulfate,C10H11N5O13P2S,c,-4.0
+adocbip_c,Adenosyl cobinamide phosphate,C58H83CoN16O14P,c,-1.0
+LalaDgluMdap_c,"L-alanine-D-glutamate-meso-2,6-diaminoheptanedioate",C15H25N4O8,c,-1.0
+aps_c,Adenosine 5'-phosphosulfate,C10H12N5O10PS,c,-2.0
+LalaDgluMdap_p,"L-alanine-D-glutamate-meso-2,6-diaminoheptanedioate",C15H25N4O8,p,-1.0
+dopa_p,Dopamine,C8H12NO2,p,1.0
+agdpcbi_c,Adenosine-GDP-cobinamide,C68H95CoN21O21P2,c,-1.0
+dcamp_c,"N6-(1,2-Dicarboxyethyl)-AMP",C14H14N5O11P,c,-4.0
+hco3_c,Bicarbonate,CHO3,c,-1.0
+nh4_p,Ammonium,H4N,p,1.0
+fum_c,Fumarate,C4H2O4,c,-2.0
+o2_p,O2 O2,O2,p,
+ppa_c,Propionate (n-C3:0),C3H5O2,c,-1.0
+25aics_c,(S)-2-[5-Amino-1-(5-phospho-D-ribosyl)imidazole-4-carboxamido]succinate,C13H15N4O12P,c,-4.0
+ppcoa_c,Propanoyl-CoA,C24H36N7O17P3S,c,-4.0
+acgal1p_p,N-Acetyl-D-galactosamine 1-phosphate,C8H14NO9P,p,-2.0
+h2o2_p,Hydrogen peroxide,H2O2,p,
+aicar_c,5-Amino-1-(5-Phospho-D-ribosyl)imidazole-4-carboxamide,C9H13N4O8P,c,-2.0
+4hoxpacd_p,4-Hydroxyphenylacetaldehyde,C8H8O2,p,
+4hthr_c,4-Hydroxy-L-threonine,C4H9NO4,c,
+acgal_p,N-Acetyl-D-galactosamine,C8H15NO6,p,
+imp_c,IMP C10H11N4O8P,C10H11N4O8P,c,-2.0
+acgam1p_p,N-Acetyl-D-glucosamine 1-phosphate,C8H14NO9P,p,-2.0
+phthr_c,O-Phospho-4-hydroxy-L-threonine,C4H8NO7P,c,-2.0
+gam6p_c,D-Glucosamine 6-phosphate,C6H13NO8P,c,-1.0
+LalaDgluMdapDala_c,"L-alanine-D-glutamate-meso-2,6-diaminoheptanedioate-D-alanine",C18H30N5O9,c,-1.0
+acgam_p,N-Acetyl-D-glucosamine,C8H15NO6,p,
+anhgm_c,N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramic acid,C19H29N2O12,c,-1.0
+acgam6p_c,N-Acetyl-D-glucosamine 6-phosphate,C8H14NO9P,c,-2.0
+ala__D_c,D-Alanine,C3H7NO2,c,
+anhgm3p_c,N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl-tripeptide,C34H52N6O19,c,-2.0
+ala__D_p,D-Alanine,C3H7NO2,p,
+acgam_c,N-Acetyl-D-glucosamine,C8H15NO6,c,
+anhgm_p,N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramic acid,C19H29N2O12,p,-1.0
+unaga_c,Undecaprenyl diphospho N-acetyl-glucosamine,C63H103NO12P2,c,-2.0
+ump_c,UMP C9H11N2O9P,C9H11N2O9P,c,-2.0
+LalaDgluMdapDala_p,"L-alanine-D-glutamate-meso-2,6-diaminoheptanedioate-D-alanine",C18H30N5O9,p,-1.0
+5dglcn_c,5-Dehydro-D-gluconate,C6H9O7,c,-1.0
+anhgm3p_p,N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl-tripeptide,C34H52N6O19,p,-2.0
+5dglcn_p,5-Dehydro-D-gluconate,C6H9O7,p,-1.0
+ade_c,Adenine,C5H5N5,c,
+uacgam_c,UDP-N-acetyl-D-glucosamine,C17H25N3O17P2,c,-2.0
+udcpp_c,Undecaprenyl phosphate,C55H89O4P,c,-2.0
+anhm3p_c,"1,6-anhydrous-N-Acetylmuramyl-tripeptide",C26H39N5O14,c,-2.0
+pyr_c,Pyruvate,C3H3O3,c,-1.0
+dad_5_c,5'-Deoxyadenosine,C10H13N5O3,c,
+5mtr_p,5-Methylthio-D-ribose,C6H12O4S,p,
+anhgm4p_c,N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl-tetrapeptide,C37H57N7O20,c,-2.0
+5mtr_c,5-Methylthio-D-ribose,C6H12O4S,c,
+pep_c,Phosphoenolpyruvate,C3H2O6P,c,-3.0
+anhgm4p_p,N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl-tetrapeptide,C37H57N7O20,p,-2.0
+acg5p_c,N-Acetyl-L-glutamyl 5-phosphate,C7H9NO8P,c,-3.0
+anhm4p_c,"1,6-anhydrous-N-Acetylmuramyl-tetrapeptide",C29H44N6O15,c,-2.0
+acglu_c,N-Acetyl-L-glutamate,C7H9NO5,c,-2.0
+anhm_c,"1,6-anhydrous-N-Acetylmuramate",C11H16NO7,c,-1.0
+2ahbut_c,(S)-2-Aceto-2-hydroxybutanoate,C6H9O4,c,-1.0
+etoh_c,Ethanol,C2H6O,c,
+adphep_LD_c,ADP-L-glycero-D-manno-heptose,C17H25N5O16P2,c,-2.0
+pacald_c,Phenylacetaldehyde,C8H8O,c,
+pac_c,Phenylacetic acid,C8H7O2,c,-1.0
+2obut_c,2-Oxobutanoate,C4H5O3,c,-1.0
+actp_c,Acetyl phosphate,C2H3O5P,c,-2.0
+adphep_DD_c,ADP-D-glycero-D-manno-heptose,C17H25N5O16P2,c,-2.0
+alac__S_c,(S)-2-Acetolactate,C5H7O4,c,-1.0
+ppal_c,Propanal,C3H6O,c,
+agm_c,Agmatine,C5H16N4,c,2.0
+btal_c,Butanal C4H8O,C4H8O,c,
+acmum6p_c,N-acetylmuramate 6-phosphate,C11H17NO11P,c,-3.0
+urea_c,Urea CH4N2O,CH4N2O,c,
+lac__D_c,D-Lactate,C3H5O3,c,-1.0
+but_c,Butyrate (n-C4:0),C4H7O2,c,-1.0
+all__D_c,D-Allose,C6H12O6,c,
+agm_p,Agmatine,C5H16N4,p,2.0
+all6p_c,D-Allose 6-phosphate,C6H11O9P,c,-2.0
+uacmamu_c,UDP-N-acetyl-D-mannosaminouronate,C17H22N3O18P2,c,-3.0
+1ddecg3p_c,1-dodecanoyl-sn-glycerol 3-phosphate,C15H29O7P1,c,-2.0
+udp_c,UDP C9H11N2O12P2,C9H11N2O12P2,c,-3.0
+allul6p_c,Allulose 6-phosphate,C6H11O9P,c,-2.0
+pa120_c,"1,2-didodecanoyl-sn-glycerol 3-phosphate",C27H51O8P1,c,-2.0
+urdglyc_c,(-)-Ureidoglycolate,C3H5N2O4,c,-1.0
+acmanap_c,N-Acetyl-D-mannosamine 6-phosphate,C8H14NO9P,c,-2.0
+pa140_c,"1,2-ditetradecanoyl-sn-glycerol 3-phosphate",C31H59O8P1,c,-2.0
+acmana_p,N-Acetyl-D-mannosamine,C8H15NO6,p,
+alltt_c,Allantoate,C4H7N4O4,c,-1.0
+alltn_c,Allantoin,C4H6N4O3,c,
+1tdecg3p_c,1-tetradecanoyl-sn-glycerol 3-phosphate,C17H33O7P1,c,-2.0
+alltn_p,Allantoin,C4H6N4O3,p,
+acmum_p,N-Acetylmuramate,C11H18NO8,p,-1.0
+1tdec7eg3p_c,1-tetradec-7-enoyl-sn-glycerol 3-phosphate,C17H31O7P1,c,-2.0
+acnam_c,N-Acetylneuraminate,C11H18NO9,c,-1.0
+f6p_c,D-Fructose 6-phosphate,C6H11O9P,c,-2.0
+pa141_c,"1,2-ditetradec-7-enoyl-sn-glycerol 3-phosphate",C31H55O8P1,c,-2.0
+all__D_p,D-Allose,C6H12O6,p,
+acnam_p,N-Acetylneuraminate,C11H18NO9,p,-1.0
+1hdecg3p_c,1-hexadecanoyl-sn-glycerol 3-phosphate,C19H37O7P1,c,-2.0
+acmana_c,N-Acetyl-D-mannosamine,C8H15NO6,c,
+alpp_p,Applipoprotein,X,p,
+pa160_c,"1,2-dihexadecanoyl-sn-glycerol 3-phosphate",C35H67O8P1,c,-2.0
+lpp_p,Lipoprotein,XC16H30O1,p,
+b2coa_c,Crotonoyl-CoA,C25H36N7O17P3S,c,-4.0
+pa161_c,"1,2-dihexadec-9-enoyl-sn-glycerol 3-phosphate",C35H63O8P1,c,-2.0
+fadh2_c,Flavin adenine dinucleotide reduced,C27H33N9O15P2,c,-2.0
+acetol_c,Acetol cytosol,C3H6O2,c,
+1hdec9eg3p_c,1-hexadec-9-enoyl-sn-glycerol 3-phosphate,C19H35O7P1,c,-2.0
+2ddglcn_c,2-Dehydro-3-deoxy-D-gluconate,C6H9O6,c,-1.0
+hx2coa_c,Trans-Hex-2-enoyl-CoA,C27H40N7O17P3S,c,-4.0
+1odecg3p_c,1-octadecanoyl-sn-glycerol 3-phosphate,C21H41O7P1,c,-2.0
+oc2coa_c,Trans-Oct-2-enoyl-CoA,C29H44N7O17P3S,c,-4.0
+altrn_c,D-Altronate,C6H11O7,c,-1.0
+pa180_c,"1,2-dioctadecanoyl-sn-glycerol 3-phosphate",C39H75O8P1,c,-2.0
+maltttr_c,Maltotetraose,C24H42O21,c,
+dc2coa_c,Trans-Dec-2-enoyl-CoA,C31H48N7O17P3S,c,-4.0
+dd2coa_c,Trans-Dodec-2-enoyl-CoA,C33H52N7O17P3S,c,-4.0
+1odec11eg3p_c,1-octadec-11-enoyl-sn-glycerol 3-phosphate,C21H39O7P1,c,-2.0
+td2coa_c,Trans-Tetradec-2-enoyl-CoA,C35H56N7O17P3S,c,-4.0
+glc__D_c,D-Glucose,C6H12O6,c,
+malt_c,Maltose C12H22O11,C12H22O11,c,
+pa181_c,"1,2-dioctadec-11-enoyl-sn-glycerol 3-phosphate",C39H71O8P1,c,-2.0
+malttr_c,Maltotriose C18H32O16,C18H32O16,c,
+hdd2coa_c,Trans-Hexadec-2-enoyl-CoA,C37H60N7O17P3S,c,-4.0
+ag_c,Silver,Ag,c,1.0
+od2coa_c,Trans-Octadec-2-enoyl-CoA,C39H64N7O17P3S,c,-4.0
+maltpt_c,Maltopentaose,C30H52O26,c,
+rhcys_c,S-Ribosyl-L-homocysteine,C9H17NO6S,c,
+malthp_c,Maltoheptaose,C42H72O36,c,
+stcoa_c,Stearoyl-CoA (n-C18:0CoA),C39H66N7O17P3S,c,-4.0
+fprica_c,5-Formamido-1-(5-phospho-D-ribosyl)imidazole-4-carboxamide,C10H13N4O9P,c,-2.0
+acACP_c,Acetyl-ACP,C13H23N2O8PRS,c,-1.0
+8aonn_c,8-Amino-7-oxononanoate,C9H17NO3,c,
+dann_c,"7,8-Diaminononanoate",C9H21N2O2,c,1.0
+air_c,5-amino-1-(5-phospho-D-ribosyl)imidazole,C8H12N3O7P,c,-2.0
+for_c,Formate,CH1O2,c,-1.0
+orn_c,Ornithine,C5H13N2O2,c,1.0
+5caiz_c,5-phosphoribosyl-5-carboxyaminoimidazole,C9H11N3O9P,c,-3.0
+acorn_c,N2-Acetyl-L-ornithine,C7H14N2O3,c,
+cgly_c,Cys Gly C5H10N2O3S,C5H10N2O3S,c,
+5aizc_c,5-amino-1-(5-phospho-D-ribosyl)imidazole-4-carboxylate,C9H11N3O9P,c,-3.0
+progly_c,L-Prolinylglycine,C7H12N2O3,c,
+amp_p,AMP C10H12N5O7P,C10H12N5O7P,p,-2.0
+acolipa_p,4-Amino-4-deoxy-L-arabinose modified core oligosaccharide lipid A,C181H314N3O103P4,p,-9.0
+acon_C_c,Cis-Aconitate,C6H3O6,c,-3.0
+akg_p,2-Oxoglutarate,C5H4O5,p,-2.0
+pran_c,N-(5-Phospho-D-ribosyl)anthranilate,C12H13NO9P,c,-3.0
+2aobut_c,L-2-Amino-3-oxobutanoate,C4H7NO3,c,
+alaala_c,D-Alanyl-D-alanine,C6H12N2O3,c,
+pimACP_c,Pimeloyl-[acyl-carrier protein],C18H31N2O10PRS,c,-1.0
+bmoco1gdp_c,Bis-molybdopterin mono-guanine dinucleotide,C30H32N15O20P3S4Mo,c,-4.0
+alaala_p,D-Alanyl-D-alanine,C6H12N2O3,p,
+btn_p,Biotin,C10H15N2O3S,p,-1.0
+ap4a_c,"P1,P4-Bis(5'-adenosyl) tetraphosphate",C20H24N10O19P4,c,-4.0
+LalaLglu_c,L-alanine-L-glutamate,C8H13N2O5,c,-1.0
+ap5a_c,"P1,P5-Bis(5'-adenosyl) pentaphosphate",C20H24N10O22P5,c,-5.0
+2fe1s_c,[2Fe-1S] desulfurated iron-sulfur cluster,SFe2,c,2.0
+LalaDglu_c,L-alanine-D-glutamate,C8H13N2O5,c,-1.0
+dtbt_c,Dethiobiotin,C10H17N2O3,c,-1.0
+15dap_c,"1,5-Diaminopentane",C5H16N2,c,2.0
+pyam5p_c,Pyridoxamine 5'-phosphate,C8H12N2O5P,c,-1.0
+5mta_c,5-Methylthioadenosine,C11H15N5O3S,c,
+butso3_p,Butanesulfonate,C4H9O3S,p,-1.0
+alatrna_c,L-Alanyl-tRNA(Ala),C3H6NOR,c,1.0
+butso3_c,Butanesulfonate,C4H9O3S,c,-1.0
+but_p,Butyrate (n-C4:0),C4H7O2,p,-1.0
+na15dap_c,"N-3-aminopropyl-1,5-diaminopentane",C8H24N3,c,3.0
+trnaala_c,TRNA(Ala),R,c,
+glyc3p_c,Glycerol 3-phosphate,C3H7O6P,c,-2.0
+appl_c,1-Aminopropan-2-ol,C3H10NO,c,1.0
+bwco_c,Tungsten bispterin cofactor,C20H20N10O13P2S4W,c,-4.0
+ala__L_p,L-Alanine,C3H7NO2,p,
+bwco1gdp_c,Tungsten bispterin cofactor mono-guanine dinucleotide,C30H32N15O20P3S4W,c,-4.0
+glyald_c,D-Glyceraldehyde,C3H6O3,c,
+bwcogdp_c,Tungsten bispterin cofactor guanine dinucleotide,C40H44N20O27P4S4W,c,-4.0
+5apru_c,5-Amino-6-(5'-phosphoribosylamino)uracil,C9H13N4O9P,c,-2.0
+5aprbu_c,5-Amino-6-(5'-phosphoribitylamino)uracil,C9H15N4O9P,c,-2.0
+glyc_c,Glycerol,C3H8O3,c,
+arab__L_c,L-Arabinose,C5H10O5,c,
+wco_c,Tungsten binding cofactor,C10H10N5O8PS2W,c,-2.0
+ctbt_c,Crotonobetaine,C7H13NO2,c,
+ca2_p,Calcium,Ca,p,2.0
+lys__L_p,L-Lysine,C6H15N2O2,p,1.0
+rbl__L_c,L-Ribulose,C5H10O5,c,
+arbtn_c,Aerobactin minus Fe3,C22H33N4O13,c,-3.0
+arbtn_fe3_c,Aerobactin,C22H33FeN4O13,c,
+ctbtcoa_c,Crotonobetainyl-CoA,C28H44N8O17P3S,c,-3.0
+fmnh2_c,Reduced FMN,C17H21N4O9P,c,-2.0
+15dap_p,"1,5-Diaminopentane",C5H16N2,p,2.0
+crn__D_c,D-Carnitine,C7H15NO3,c,
+cbi_c,Cobinamide,C48H72CoN11O8,c,
+fmn_c,FMN C17H19N4O9P,C17H19N4O9P,c,-2.0
+crn__D_p,D-Carnitine,C7H15NO3,p,
+rbflvrd_c,Reduced riboflavin,C17H22N4O6,c,
+pppi_c,Inorganic triphosphate,HO10P3,c,-4.0
+crn_p,L-Carnitine,C7H15NO3,p,
+cbi_p,Cobinamide,C48H72CoN11O8,p,
+arbtn_fe3_p,Aerobactin,C22H33FeN4O13,p,
+gbbtn_p,Gamma-butyrobetaine,C7H15NO2,p,
+arbtn_p,Aerobactin minus Fe3,C22H33N4O13,p,-3.0
+arbt_p,Arbutin C12H16O7,C12H16O7,p,
+cbl1_p,Cob(I)alamin,C62H88CoN13O14P,p,-1.0
+ura_c,Uracil,C4H4N2O2,c,
+cbl1_c,Cob(I)alamin,C62H88CoN13O14P,c,-1.0
+arab__L_p,L-Arabinose,C5H10O5,p,
+csn_p,Cytosine,C4H5N3O,p,
+arg__L_p,L-Arginine,C6H15N4O2,p,1.0
+cbm_c,Carbamate,CH2NO2,c,-1.0
+ctbt_p,Crotonobetaine,C7H13NO2,p,
+preq0_c,7-cyano-7-carbaguanine,C7H5N5O,c,
+co2_p,CO2 CO2,CO2,p,
+tdecoa_c,Tetradecenoyl-CoA (n-C14:1CoA),C35H56N7O17P3S,c,-4.0
+orn_p,Ornithine,C5H13N2O2,p,1.0
+cdg_c,7-deaza-7-carboxyguanine,C7H5N4O3,c,-1.0
+hdcoa_c,Hexadecenoyl-CoA (n-C16:1CoA),C37H60N7O17P3S,c,-4.0
+cd2_c,Cadmium,Cd,c,2.0
+argsuc_c,N(omega)-(L-Arginino)succinate,C10H17N4O6,c,-1.0
+odecoa_c,Octadecenoyl-CoA (n-C18:1CoA),C39H64N7O17P3S,c,-4.0
+citr__L_c,L-Citrulline,C6H13N3O3,c,
+cd2_p,Cadmium,Cd,p,2.0
+cu2_p,Copper,Cu,p,2.0
+cdpdddecg_c,"CDP-1,2-didodecanoylglycerol",C36H63N3O15P2,c,-2.0
+argtrna_c,L-Arginyl-tRNA(Arg),C6H14N4OR,c,2.0
+cu_p,Cu+,Cu,p,1.0
+trnaarg_c,TRNA(Arg),R,c,
+cmp_c,CMP C9H12N3O8P,C9H12N3O8P,c,-2.0
+cu_c,Cu+,Cu,c,1.0
+cdpdtdecg_c,"CDP-1,2-ditetradecanoylglycerol",C40H71N3O15P2,c,-2.0
+aspsa_c,L-Aspartate 4-semialdehyde,C4H7NO3,c,
+4pasp_c,4-Phospho-L-aspartate,C4H6NO7P,c,-2.0
+tsul_c,Thiosulfate,O3S2,c,-2.0
+ascb6p_c,L-ascorbate-6-phosphate,C6H7O9P,c,-2.0
+cdpdtdec7eg_c,"CDP-1,2-ditetradec-7-enoylglycerol",C40H67N3O15P2,c,-2.0
+cdpdhdecg_c,"CDP-1,2-dihexadecanoylglycerol",C44H79N3O15P2,c,-2.0
+so3_c,Sulfite,O3S,c,-2.0
+cdpdhdec9eg_c,"CDP-1,2-dihexadec-9-enoylglycerol",C44H75N3O15P2,c,-2.0
+ascb__L_p,L-Ascorbate,C6H8O6,p,
+cyan_c,Hydrogen cyanide,CHN,c,
+asp__L_p,L-Aspartate,C4H6NO4,p,-1.0
+cdpdodecg_c,"CDP-1,2-dioctadecanoylglycerol",C48H87N3O15P2,c,-2.0
+asn__L_p,L-Asparagine,C4H8N2O3,p,
+tcynt_c,Thiocyanate,CNS,c,-1.0
+cdpdodec11eg_c,"CDP-1,2-dioctadec-11-enoylglycerol",C48H83N3O15P2,c,-2.0
+cyan_p,Hydrogen cyanide,CHN,p,
+preq1_c,7-aminomethyl-7-deazaguanine,C7H10N5O,c,1.0
+trnaasn_c,TRNA Asn  C10H17O10PR2,C10H17O10PR2,c,
+tsul_p,Thiosulfate,O3S2,p,-2.0
+asntrna_c,L-Asparaginyl-tRNA(Asn),C14H24N2O12PR2,c,1.0
+aso3_c,Arsenite,AsO3,c,-3.0
+cph4_c,"6-carboxy-5,6,7,8-tetrahydropterin",C7H8N5O3,c,-1.0
+2p4c2me_c,2-phospho-4-(cytidine 5'-diphospho)-2-C-methyl-D-erythritol,C14H22N3O17P3,c,-4.0
+4c2me_c,4-(cytidine 5'-diphospho)-2-C-methyl-D-erythritol,C14H23N3O14P2,c,-2.0
+aso3_p,Arsenite,AsO3,p,-3.0
+tcynt_p,Thiocyanate,CNS,p,-1.0
+ala_B_c,Beta-Alanine,C3H7NO2,c,
+cbasp_c,N-Carbamoyl-L-aspartate,C5H6N2O5,c,-2.0
+cpe160_c,"Cyclopropane phosphatidylethanolamine (dihexadec-9,10-cyclo-anoyl, n-C16:0 cyclo)",C39H74N1O8P1,c,
+so3_p,Sulfite,O3S,p,-2.0
+cpg160_c,"Cyclopropane phosphatidylglycerol (dihexadec-9,10-cyclo-anoyl, n-C16:0 cyclo)",C40H74O10P1,c,-1.0
+cbp_c,Carbamoyl phosphate,CH2NO5P,c,-2.0
+cynt_c,Cyanate,CNO,c,-1.0
+iasp_c,Iminoaspartate,C4H3NO4,c,-2.0
+cpe180_c,"Cyclopropane phosphatidylethanolamine (dioctadec-11,12-cyclo-anoyl, n-C18:0 cyclo)",C43H82N1O8P1,c,
+cpg180_c,"Cyclopropane phosphatidylglycerol (dioctadec-11,12-cyclo-anoyl, n-C18:0 cyclo)",C44H82O10P1,c,-1.0
+q8_c,Ubiquinone-8,C49H74O4,c,
+cynt_p,Cyanate,CNO,p,-1.0
+mqn8_c,Menaquinone 8,C51H72O2,c,
+cgly_p,Cys Gly C5H10N2O3S,C5H10N2O3S,p,
+h2s_c,Hydrogen sulfide,H2S,c,
+chol_c,Choline C5H14NO,C5H14NO,c,1.0
+succ_c,Succinate,C4H4O4,c,-2.0
+cys__D_c,D-Cysteine,C3H7NO2S,c,
+oaa_c,Oxaloacetate,C4H2O5,c,-2.0
+chol_p,Choline C5H14NO,C5H14NO,p,1.0
+cys__D_p,D-Cysteine,C3H7NO2S,p,
+pphn_c,Prephenate,C10H8O6,c,-2.0
+asptrna_c,L-Aspartyl-tRNA(Asp),C4H5NO3R,c,
+3sala_c,3-Sulfino-L-alanine,C3H5NO4S,c,-2.0
+trnaasp_c,TRNA(Asp),R,c,
+3psme_c,5-O-(1-Carboxyvinyl)-3-phosphoshikimate,C10H9O10P,c,-4.0
+aso4_c,Arsenate,AsO4,c,-3.0
+so2_c,Sulfur dioxide,O2S,c,
+gthox_c,Oxidized glutathione,C20H30N6O12S2,c,-2.0
+4hbz_c,4-Hydroxybenzoate,C7H5O3,c,-1.0
+hcys__L_c,L-Homocysteine,C4H9NO2S,c,
+chtbs_p,"N,N'-diacetylchitobiose",C16H28N2O11,p,
+sucarg_c,N2-Succinyl-L-arginine,C10H17N4O5,c,-1.0
+cyst__L_c,L-Cystathionine,C7H14N2O4S,c,
+athr__L_c,L-Allo-threonine,C4H9NO3,c,
+chtbs6p_c,Diacetylchitobiose-6-phosphate,C16H27N2O14P,c,-2.0
+cystrna_c,L-Cysteinyl-tRNA(Cys),C3H6NOSR,c,1.0
+cinnm_c,Trans-Cinnamate,C9H7O2,c,-1.0
+prbatp_c,1-(5-Phosphoribosyl)-ATP,C15H19N5O20P4,c,-6.0
+trnacys_c,TRNA(Cys),R,c,
+ala_B_p,Beta-Alanine,C3H7NO2,p,
+cenchddd_c,"Cis-3-(3-carboxyethenyl)-3,5-cyclohexadiene-1,2-diol",C9H9O4,c,-1.0
+cys__L_p,L-Cysteine,C3H7NO2S,p,
+cit_p,Citrate,C6H5O7,p,-3.0
+betald_c,Betaine aldehyde,C5H12NO,c,1.0
+glyb_c,Glycine betaine,C5H11NO2,c,
+cytd_c,Cytidine,C9H13N3O5,c,
+moco_c,Molybdenum cofactor,C10H10N5O8PS2Mo,c,-2.0
+succ_p,Succinate,C4H4O4,p,-2.0
+uri_c,Uridine,C9H12N2O6,c,
+lipa_cold_p,Cold adapted KDO(2)-lipid (A),C114H202N2O39P2,p,-6.0
+mptamp_c,Adenylated molybdopterin,C20H22N10O12P2S2Cu,c,-2.0
+cdp_c,CDP C9H12N3O11P2,C9H12N3O11P2,c,-3.0
+bmoco_c,Bis-molybdenum cofactor,C20H20N10O13P2S4Mo,c,-4.0
+pa120_p,"1,2-didodecanoyl-sn-glycerol 3-phosphate",C27H51O8P1,p,-2.0
+dcmp_c,DCMP C9H12N3O7P,C9H12N3O7P,c,-2.0
+dcdp_c,DCDP C9H12N3O10P2,C9H12N3O10P2,c,-3.0
+clpn120_p,"Cardiolipin (tetradodecanoyl, n-C12:0)",C57H108O17P2,p,-2.0
+sbzcoa_c,O-Succinylbenzoyl-CoA,C32H39N7O20P3S,c,-5.0
+lac__D_p,D-Lactate,C3H5O3,p,-1.0
+6hmhpt_c,6-hydroxymethyl dihydropterin,C7H9N5O2,c,
+pg120_p,"Phosphatidylglycerol (didodecanoyl, n-C12:0)",C30H58O10P1,p,-1.0
+dad_2_c,Deoxyadenosine,C10H13N5O3,c,
+clpn140_p,"Cardiolipin (tetratetradecanoyl, n-C14:0)",C65H124O17P2,p,-2.0
+dhnpt_c,Dihydroneopterin,C9H13N5O4,c,
+din_c,Deoxyinosine,C10H12N4O4,c,
+gcald_c,Glycolaldehyde,C2H4O2,c,
+pa140_p,"1,2-ditetradecanoyl-sn-glycerol 3-phosphate",C31H59O8P1,p,-2.0
+pg140_p,"Phosphatidylglycerol (ditetradecanoyl, n-C14:0)",C34H66O10P1,p,-1.0
+damp_c,DAMP C10H12N5O6P,C10H12N5O6P,c,-2.0
+pg141_p,"Phosphatidylglycerol (ditetradec-7-enoyl, n-C14:1)",C34H62O10P1,p,-1.0
+dhor__S_c,(S)-Dihydroorotate,C5H5N2O4,c,-1.0
+orot_c,Orotate C5H3N2O4,C5H3N2O4,c,-1.0
+dadp_c,DADP C10H12N5O9P2,C10H12N5O9P2,c,-3.0
+cechddd_c,"Cis-3-(3-carboxyethyl)-3,5-cyclohexadiene-1,2-diol",C9H11O4,c,-1.0
+pa141_p,"1,2-ditetradec-7-enoyl-sn-glycerol 3-phosphate",C31H55O8P1,p,-2.0
+dad_2_p,Deoxyadenosine,C10H13N5O3,p,
+clpn141_p,"Cardiolipin (tetratetradec-7-enoyl, n-C14:1)",C65H116O17P2,p,-2.0
+25drapp_c,"2,5-Diamino-6-(ribosylamino)-4-(3H)-pyrimidinone 5'-phosphate",C9H14N5O8P,c,-2.0
+damp_p,DAMP C10H12N5O6P,C10H12N5O6P,p,-2.0
+6hmhptpp_c,6-hydroxymethyl-dihydropterin pyrophosphate,C7H8N5O8P2,c,-3.0
+pa160_p,"1,2-dihexadecanoyl-sn-glycerol 3-phosphate",C35H67O8P1,p,-2.0
+26dap__M_c,"Meso-2,6-Diaminoheptanedioate",C7H14N2O4,c,
+pa161_p,"1,2-dihexadec-9-enoyl-sn-glycerol 3-phosphate",C35H63O8P1,p,-2.0
+mdhdhf_c,"(2R,4S)-2-methyl-2,4-dihydroxydihydrofuran-3-one",C5H8O4,c,
+26dap_LL_c,"LL-2,6-Diaminoheptanedioate",C7H14N2O4,c,
+dhptd_c,"4,5-dihydroxy-2,3-pentanedione",C5H8O4,c,
+clpn180_p,"Cardiolipin (tetraoctadecanoyl, n-C18:0)",C81H156O17P2,p,-2.0
+ditp_c,DITP(4-),C10H11N4O13P3,c,-4.0
+pa180_p,"1,2-dioctadecanoyl-sn-glycerol 3-phosphate",C39H75O8P1,p,-2.0
+thptdn_c,"5,6,7,8-tetrahydropteridine",C6H10N4,c,2.0
+db4p_c,"3,4-dihydroxy-2-butanone 4-phosphate",C4H7O6P,c,-2.0
+dhptdn_c,"6,7-Dihydropteridine",C6H6N4,c,
+pg180_p,"Phosphatidylglycerol (dioctadecanoyl, n-C18:0)",C42H82O10P1,p,-1.0
+dca_p,Decanoate (n-C10:0),C10H19O2,p,-1.0
+pa181_p,"1,2-dioctadec-11-enoyl-sn-glycerol 3-phosphate",C39H71O8P1,p,-2.0
+dhmptp_c,Dihydromonapterin-triphosphate,C9H12N5O13P3,c,-4.0
+3dhq_c,3-Dehydroquinate,C7H9O6,c,-1.0
+3dhsk_c,3-Dehydroshikimate,C7H7O5,c,-1.0
+glyc_p,Glycerol,C3H8O3,p,
+cl_p,Chloride,Cl,p,-1.0
+dcmp_p,DCMP C9H12N3O7P,C9H12N3O7P,p,-2.0
+csn_c,Cytosine,C4H5N3O,c,
+dimp_p,DIMP C10H12N4O7P,C10H11N4O7P,p,-2.0
+dutp_c,DUTP C9H11N2O14P3,C9H11N2O14P3,c,-4.0
+din_p,Deoxyinosine,C10H12N4O4,p,
+cmp_p,CMP C9H12N3O8P,C9H12N3O8P,p,-2.0
+duri_c,Deoxyuridine,C9H12N2O5,c,
+cm_p,Chloramphenicol,C11H12Cl2N2O5,p,
+25dkglcn_c,"2,5-diketo-D-gluconate",C6H7O7,c,-1.0
+dcyt_c,Deoxycytidine,C9H13N3O4,c,
+grdp_c,Geranyl diphosphate,C10H17O7P2,c,-3.0
+cobalt2_p,Co2+,Co,p,2.0
+dcyt_p,Deoxycytidine,C9H13N3O4,p,
+colipap_p,Core oligosaccharide lipid A diphosphate,C176H303N2O103P5,p,-12.0
+dmpp_c,Dimethylallyl diphosphate,C5H9O7P2,c,-3.0
+ipdp_c,Isopentenyl diphosphate,C5H9O7P2,c,-3.0
+ddca_p,Dodecanoate (n-C12:0),C12H23O2,p,-1.0
+h2mb4p_c,1-hydroxy-2-methyl-2-(E)-butenyl 4-diphosphate,C5H9O8P2,c,-3.0
+udcpp_p,Undecaprenyl phosphate,C55H89O4P,p,-2.0
+2dh3dgal6p_c,2-Dehydro-3-deoxy-D-galactonate 6-phosphate,C6H8O9P,c,-3.0
+colipa_p,Core oligosaccharide lipid A,C176H303N2O100P4,p,-11.0
+2omhmbl_c,"2-Octaprenyl-3-methyl-5-hydroxy-6-methoxy-1,4-benzoquinol",C48H74O4,c,
+2dh3dgal_c,2-Dehydro-3-deoxy-D-galactonate,C6H9O6,c,-1.0
+dms_c,Dimethyl sulfide,C2H6S,c,
+udcpdp_p,Undecaprenyl diphosphate,C55H89O7P2,p,-3.0
+2ddglcn_p,2-Dehydro-3-deoxy-D-gluconate,C6H9O6,p,-1.0
+colipa_c,Core oligosaccharide lipid A,C176H303N2O100P4,c,-11.0
+cpgn_un_c,Coprogen unloaded (no Fe(III)),C35H52N6O13,c,-4.0
+dmso_c,Dimethyl sulfoxide,C2H6OS,c,
+dmso_p,Dimethyl sulfoxide,C2H6OS,p,
+2ddg6p_c,2-Dehydro-3-deoxy-D-gluconate 6-phosphate,C6H8O9P,c,-3.0
+dms_p,Dimethyl sulfide,C2H6S,p,
+cpgn_c,Coprogen,C35H52N6O13Fe,c,-1.0
+e4p_c,D-Erythrose 4-phosphate,C4H7O7P,c,-2.0
+cpgn_un_p,Coprogen unloaded (no Fe(III)),C35H52N6O13,p,-4.0
+2dmmq8_c,2-Demethylmenaquinone 8,C50H70O2,c,
+2dda7p_c,2-Dehydro-3-deoxy-D-arabino-heptonate 7-phosphate,C7H10O10P,c,-3.0
+dhpmp_c,Dihydroneopterin monophosphate,C9H12N5O7P,c,-2.0
+cpgn_p,Coprogen,C35H52N6O13Fe,p,-1.0
+g3p_c,Glyceraldehyde 3-phosphate,C3H5O6P,c,-2.0
+ahdt_c,"2-Amino-4-hydroxy-6-(erythro-1,2,3-trihydroxypropyl)dihydropteridine triphosphate",C9H12N5O13P3,c,-4.0
+23doguln_c,"2,3-Dioxo-L-gulonate",C6H7O7,c,-1.0
+dgmp_c,DGMP C10H12N5O7P,C10H12N5O7P,c,-2.0
+doxrbcn_p,Doxorubicin,C27H29NO11,p,
+cpmp_c,Cyclic pyranopterin monophosphate,C10H13N5O8P,c,-1.0
+dgdp_c,DGDP C10H12N5O10P2,C10H12N5O10P2,c,-3.0
+cpppg3_c,Coproporphyrinogen III,C36H40N4O8,c,-4.0
+dpcoa_c,Dephospho-CoA,C21H33N7O13P2S,c,-2.0
+dgmp_p,DGMP C10H12N5O7P,C10H12N5O7P,p,-2.0
+pant__R_c,(R)-Pantoate,C6H11O4,c,-1.0
+pppg9_c,Protoporphyrinogen IX,C34H38N4O4,c,-2.0
+dgsn_p,Deoxyguanosine,C10H13N5O4,p,
+crn_c,L-Carnitine,C7H15NO3,c,
+2dhp_c,2-Dehydropantoate,C6H9O4,c,-1.0
+dgsn_c,Deoxyguanosine,C10H13N5O4,c,
+2dr5p_c,2-Deoxy-D-ribose 5-phosphate,C5H9O7P,c,-2.0
+crncoa_c,L-Carnitinyl-CoA,C28H46N8O18P3S,c,-3.0
+23dhacoa_c,"2,3-dehydroadipyl-CoA",C27H37N7O19P3S,c,-5.0
+bbtcoa_c,Gamma-butyrobetainyl-CoA,C28H46N8O17P3S,c,-3.0
+dsbaox_p,Periplasmic protein disulfide isomerase I (oxidized),X,p,
+3hadpcoa_c,(3S)-3-Hydroxyadipyl-CoA,C27H39N7O20P3S,c,-5.0
+dsbard_p,Periplasmic protein disulfide isomerase I (reduced),XH2,p,
+gthrd_p,Reduced glutathione,C10H16N3O6S,p,-1.0
+gbbtn_c,Gamma-butyrobetaine,C7H15NO2,c,
+23dhmb_c,"(R)-2,3-Dihydroxy-3-methylbutanoate",C5H9O4,c,-1.0
+crnDcoa_c,D-carnitinyl-CoA,C28H46N8O18P3S,c,-3.0
+gthox_p,Oxidized glutathione,C20H30N6O12S2,p,-2.0
+3mob_c,3-Methyl-2-oxobutanoate,C5H7O3,c,-1.0
+dsbcox_p,Protein disulfide isomerase II (oxidized),X,p,
+23dhmp_c,"(R)-2,3-Dihydroxy-3-methylpentanoate",C6H11O4,c,-1.0
+dsbcrd_p,Protein disulfide isomerase II (reduced),XH2,p,
+ethso3_p,Ethanesulfonate,C2H5O3S,p,-1.0
+3mop_c,(S)-3-Methyl-2-oxopentanoate,C6H9O3,c,-1.0
+ethso3_c,Ethanesulfonate,C2H5O3S,c,-1.0
+trdox_c,Oxidized thioredoxin,X,c,
+trdrd_c,Reduced thioredoxin,XH2,c,
+dhap_c,Dihydroxyacetone phosphate,C3H5O6P,c,-2.0
+dsbdox_c,Fused thiol:disulfide interchange protein (oxidized),X,c,
+etoh_p,Ethanol,C2H6O,p,
+dha_c,Dihydroxyacetone,C3H6O3,c,
+fru_c,D-Fructose,C6H12O6,c,
+dsbdrd_c,Fused thiol:disulfide interchange protein (reduced),XH2,c,
+dha_p,Dihydroxyacetone,C3H6O3,p,
+dsbgrd_p,Periplasmic disulfide isomerase/thiol-disulphide oxidase (reduced),XH2,p,
+f6p_p,D-Fructose 6-phosphate,C6H11O9P,p,-2.0
+23dhb_c,"2,3-Dihydroxybenzoate",C7H5O4,c,-1.0
+hxa_c,Hexanoate (n-C6:0),C6H11O2,c,-1.0
+dsbgox_p,Periplasmic disulfide isomerase/thiol-disulphide oxidase (oxidized),X,p,
+23ddhb_c,"2,3-Dihydro-2,3-dihydroxybenzoate",C7H7O4,c,-1.0
+2amsa_c,2-Aminomalonate semialdehyde,C3H5NO3,c,
+ttdca_p,Tetradecanoate (n-C14:0),C14H27O2,p,-1.0
+23dhba_c,"(2,3-Dihydroxybenzoyl)adenylate",C17H17N5O10P,c,-1.0
+ttdcea_p,Tetradecenoate (n-C14:1),C14H25O2,p,-1.0
+ser__D_c,D-Serine,C3H7NO3,c,
+23dhbzs_c,"2,3-dihydroxybenzoylserine",C10H10NO6,c,-1.0
+ser__D_p,D-Serine,C3H7NO3,p,
+hdca_p,Hexadecanoate (n-C16:0),C16H31O2,p,-1.0
+hkntd_c,2-hydroxy-6-ketononatrienedioate,C9H6O6,c,-2.0
+hdcea_p,Hexadecenoate (n-C16:1),C16H29O2,p,-1.0
+tartr__D_c,D-tartrate,C4H4O6,c,-2.0
+thdp_c,"2,3,4,5-Tetrahydrodipicolinate",C7H7NO4,c,-2.0
+dtmp_c,DTMP C10H13N2O8P,C10H13N2O8P,c,-2.0
+dtmp_p,DTMP C10H13N2O8P,C10H13N2O8P,p,-2.0
+dump_p,DUMP C9H11N2O8P,C9H11N2O8P,p,-2.0
+ocdca_p,Octadecanoate (n-C18:0),C18H35O2,p,-1.0
+ocdcea_p,Octadecenoate (n-C18:1),C18H33O2,p,-1.0
+hxa_p,Hexanoate (n-C6:0),C6H11O2,p,-1.0
+23dhdp_c,"2,3-Dihydrodipicolinate",C7H5NO4,c,-2.0
+octa_p,Octanoate (n-C8:0),C8H15O2,p,-1.0
+56dura_c,"5,6-dihydrouracil",C4H6N2O2,c,
+dhf_c,"7,8-Dihydrofolate",C19H19N7O6,c,-2.0
+dump_c,DUMP C9H11N2O8P,C9H11N2O8P,c,-2.0
+Sfglutth_c,S-Formylglutathione,C11H16N3O7S,c,-1.0
+2dr1p_c,2-Deoxy-D-ribose 1-phosphate,C5H9O7P,c,-2.0
+dhpt_c,Dihydropteroate,C14H13N6O3,c,-1.0
+duri_p,Deoxyuridine,C9H12N2O5,p,
+hmgth_c,Hydroxymethylglutathione,C11H18N3O7S,c,-1.0
+thmnp_c,Tetrahydromonapterin,C9H15N5O4,c,
+fald_p,Formaldehyde,CH2O,p,
+2me4p_c,2-C-methyl-D-erythritol 4-phosphate,C5H11O7P,c,-2.0
+dhmpt_c,Dihydromonapterin,C9H13N5O4,c,
+dxyl5p_c,1-deoxy-D-xylulose 5-phosphate,C5H9O7P,c,-2.0
+fald_c,Formaldehyde,CH2O,c,
+octdp_c,All-trans-Octaprenyl diphosphate,C40H65O7P2,c,-3.0
+fdp_c,"D-Fructose 1,6-bisphosphate",C6H10O12P2,c,-4.0
+dxyl_c,1-deoxy-D-xylulose,C5H10O4,c,
+dhna_c,"1,4-Dihydroxy-2-naphthoate",C11H7O4,c,-1.0
+4per_c,4-Phospho-D-erythronate,C4H6O8P,c,-3.0
+s17bp_c,"Sedoheptulose 1,7-bisphosphate",C7H12O13P2,c,-4.0
+14dhncoa_c,"1,4-dihydroxy-2-napthoyl-CoA",C32H38N7O19P3S,c,-4.0
+fuc__L_c,L-Fucose,C6H12O5,c,
+fcl__L_c,L-fuculose,C6H12O5,c,
+eca4colipa_p,(enterobacterial common antigen)x4 core oligosaccharide lipid A,C272H447N14O160P4,p,-15.0
+g3ps_c,Glycerophosphoserine,C6H13NO8P,c,-1.0
+eca4und_p,(enterobacterial common antigen)x4 undecaprenyl-diphosphate,C151H234N12O67P2,p,-6.0
+unagamuf_p,"Undecaprenyl-diphospho N-acetylglucosamine-N-acetylmannosaminuronate-N-acetamido-4,6-dideoxy-D-galactose",C79H126N3O22P2,p,-3.0
+eca2und_p,(enterobacterial common antigen)x2 undecaprenyl-diphosphate,C103H162N6O37P2,p,-4.0
+fc1p_c,L-Fuculose 1-phosphate,C6H11O8P,c,-2.0
+lald__L_c,L-Lactaldehyde,C3H6O2,c,
+glu5sa_c,L-Glutamate 5-semialdehyde,C5H9NO3,c,
+ppp9_c,Protoporphyrin,C34H32N4O4,c,-2.0
+eca3und_p,(enterobacterial common antigen)x3 undecaprenyl-diphosphate,C127H198N9O52P2,p,-5.0
+1pyr5c_c,1-Pyrroline-5-carboxylate,C5H6NO2,c,-1.0
+3hbcoa_c,(S)-3-Hydroxybutanoyl-CoA,C25H38N7O18P3S,c,-4.0
+for_p,Formate,CH1O2,p,-1.0
+glu5p_c,L-Glutamate 5-phosphate,C5H8NO7P,c,-2.0
+isetac_c,Isethionic acid,C2H5O4S,c,-1.0
+3hhcoa_c,(S)-3-Hydroxyhexanoyl-CoA,C27H42N7O18P3S,c,-4.0
+3hocoa_c,(S)-3-Hydroxyoctanoyl-CoA,C29H46N7O18P3S,c,-4.0
+6pgl_c,"6-phospho-D-glucono-1,5-lactone",C6H9O9P,c,-2.0
+3hdcoa_c,(S)-3-Hydroxydecanoyl-CoA,C31H50N7O18P3S,c,-4.0
+mso3_c,Methanesulfonate,CH3O3S,c,-1.0
+g6p_p,D-Glucose 6-phosphate,C6H11O9P,p,-2.0
+glx_c,Glyoxylate,C2H1O3,c,-1.0
+3hddcoa_c,(S)-3-Hydroxydodecanoyl-CoA,C33H54N7O18P3S,c,-4.0
+gal1p_p,Alpha-D-Galactose 1-phosphate,C6H11O9P,p,-2.0
+3htdcoa_c,(S)-3-Hydroxytetradecanoyl-CoA,C35H58N7O18P3S,c,-4.0
+sulfac_c,Sulfoacetate,C2H2O5S,c,-2.0
+gal_p,D-Galactose,C6H12O6,p,
+fe2_p,Fe2+ mitochondria,Fe,p,2.0
+3hhdcoa_c,(S)-3-Hydroxyhexadecanoyl-CoA,C37H62N7O18P3S,c,-4.0
+3hodcoa_c,(S)-3-Hydroxyoctadecanoyl-CoA,C39H66N7O18P3S,c,-4.0
+gal_bD_p,Beta D-Galactose,C6H12O6,p,
+6pgc_c,6-Phospho-D-gluconate,C6H10O10P,c,-3.0
+fe3dcit_p,Fe(III)dicitrate,C12H10FeO14,p,-3.0
+galct__D_c,D-Galactarate,C6H8O8,c,-2.0
+fe3dhbzs_c,"Ferric 2,3-dihydroxybenzoylserine",C10H10NO6Fe,c,2.0
+fe3dhbzs_p,"Ferric 2,3-dihydroxybenzoylserine",C10H10NO6Fe,p,2.0
+kdo2lipid4L_c,KDO(2)-lipid IV(A) with laurate,C96H170N2O38P2,c,-6.0
+5dh4dglc_c,5-Dehydro-4-deoxy-D-glucarate,C6H6O7,c,-2.0
+kdo2lipid4_c,KDO(2)-lipid IV(A),C84H148N2O37P2,c,-6.0
+fe3hox_c,Fe(III)hydroxamate,C9H18O6N3Fe,c,
+galctn__L_c,L-Galactonate,C6H11O7,c,-1.0
+fe3hox_un_c,"Fe(III)hydoxamate, unloaded",C9H18O6N3,c,-3.0
+lipa_c,KDO(2)-lipid (A),C110H196N2O39P2,c,-6.0
+kdo2lipid4p_c,KDO(2)-lipid IV(A) with palmitoleoyl,C100H176N2O38P2,c,-6.0
+tagur_c,D-Tagaturonate,C6H9O7,c,-1.0
+fe3hox_un_p,"Fe(III)hydoxamate, unloaded",C9H18O6N3,p,-3.0
+lipa_cold_c,Cold adapted KDO(2)-lipid (A),C114H202N2O39P2,c,-6.0
+fe3hox_p,Fe(III)hydroxamate,C9H18O6N3Fe,p,
+galctn__D_c,D-Galactonate,C6H11O7,c,-1.0
+fe3_p,Iron (Fe3+),Fe,p,3.0
+egmeACP_c,Enoylglutaryl-[acyl-carrier protein] methyl ester,C17H27N2O10PRS,c,-1.0
+galctn__L_p,L-Galactonate,C6H11O7,p,-1.0
+gmeACP_c,Glutaryl-[acyl-carrier protein] methyl ester,C17H29N2O10PRS,c,-1.0
+fecrm_un_c,Ferrichrome minus Fe(III),C27H42N9O12,c,-3.0
+galctn__D_p,D-Galactonate,C6H11O7,p,-1.0
+fecrm_c,Ferrichrome,C27H42FeN9O12,c,
+enlipa_p,Phosphoethanolamine KDO(2)-lipid (A),C112H202N3O42P3,p,-6.0
+galct__D_p,D-Galactarate,C6H8O8,p,-2.0
+2pg_c,D-Glycerate 2-phosphate,C3H4O7P,c,-3.0
+seramp_c,L-seryl-AMP,C13H19N6O9P,c,
+fecrm_un_p,Ferrichrome minus Fe(III),C27H42N9O12,p,-3.0
+gal1p_c,Alpha-D-Galactose 1-phosphate,C6H11O9P,c,-2.0
+fecrm_p,Ferrichrome,C27H42FeN9O12,p,
+feenter_c,Fe-enterobactin,C30H27FeN3O15,c,3.0
+gal_c,D-Galactose,C6H12O6,c,
+pmeACP_c,Pimeloyl-[acyl-carrier protein] methyl ester,C19H33N2O10PRS,c,-1.0
+feenter_p,Fe-enterobactin,C30H27FeN3O15,p,3.0
+melib_c,Melibiose C12H22O11,C12H22O11,c,
+enter_p,Enterochelin,C30H27N3O15,p,
+epmeACP_c,Enoylpimeloyl-[acyl-carrier protein] methyl ester,C19H31N2O10PRS,c,-1.0
+etha_c,Ethanolamine,C2H8NO,c,1.0
+feoxam_c,Generic ferrioxamine-Fe-III,C25H46FeN6O8,c,1.0
+feoxam_un_c,Ferroxamine minus Fe(3),C25H46N6O8,c,-2.0
+etha_p,Ethanolamine,C2H8NO,p,1.0
+gicolipa_c,Glucosyl-inner core oligosaccharide lipid A,C151H261N2O79P4,c,-11.0
+feoxam_un_p,Ferroxamine minus Fe(3),C25H46N6O8,p,-2.0
+udpg_c,UDPglucose,C15H22N2O17P2,c,-2.0
+feoxam_p,Generic ferrioxamine-Fe-III,C25H46FeN6O8,p,1.0
+gsn_c,Guanosine,C10H13N5O5,c,
+gagicolipa_c,Galactosyl-glucosyl-inner core oligosaccharide lipid A,C157H271N2O84P4,c,-11.0
+gtspmd_c,Glutathionylspermidine,C17H36N6O5S,c,2.0
+3fe4s_c,[3Fe-4S] damaged iron-sulfur cluster,S4Fe3,c,
+n2o_c,Nitrous oxide,N2O,c,
+galt1p_c,Galactitol 1-phosphate,C6H13O9P,c,-2.0
+xtp_c,XTP,C10H11N4O15P3,c,-4.0
+galt_p,Galactitol,C6H14O6,p,
+gtp_p,GTP C10H12N5O14P3,C10H12N5O14P3,p,-4.0
+no_c,Nitric oxide,NO,c,
+galur_c,D-Galacturonate,C6H9O7,c,-1.0
+h2_c,Hydrogen,H2,c,
+35cgmp_c,"3',5'-Cyclic GMP",C10H11N5O7P,c,-1.0
+flxso_c,Flavodoxin semi oxidized,XH,c,
+galur_p,D-Galacturonate,C6H9O7,p,-1.0
+flxr_c,Flavodoxin reduced,XH,c,-1.0
+xan_c,Xanthine,C5H4N4O2,c,
+gua_c,Guanine,C5H5N5O,c,
+gam6p_p,D-Glucosamine 6-phosphate,C6H13NO8P,p,-1.0
+gua_p,Guanine,C5H5N5O,p,
+mettrna_c,L-Methionyl-tRNA (Met),C5H10NOSR,c,1.0
+gam_p,D-Glucosamine,C6H14NO5,p,1.0
+fmettrna_c,N-Formylmethionyl-tRNA,C6H9NO2SR,c,
+h2s_p,Hydrogen sulfide,H2S,p,
+13dpg_c,3-Phospho-D-glyceroyl phosphate,C3H4O10P2,c,-4.0
+h2_p,Hydrogen,H2,p,
+methf_c,"5,10-Methenyltetrahydrofolate",C20H20N7O6,c,-1.0
+gar_c,N1-(5-Phospho-D-ribosyl)glycinamide,C7H14N2O8P,c,-1.0
+5fthf_c,5-Formyltetrahydrofolate,C20H21N7O7,c,-2.0
+3ophb_c,3-Octaprenyl-4-hydroxybenzoate,C47H69O3,c,-1.0
+3hcinnm_p,3-hydroxycinnamic acid,C9H7O3,p,-1.0
+fgam_c,N2-Formyl-N1-(5-phospho-D-ribosyl)glycinamide,C8H13N2O9P,c,-2.0
+mmet_c,S-Methyl-L-methionine,C6H14NO2S,c,1.0
+oxa_c,Oxalate,C2O4,c,-2.0
+glyclt_c,Glycolate C2H3O3,C2H3O3,c,-1.0
+oxalcoa_c,Oxalyl-CoA,C23H31N7O19P3S,c,-5.0
+hhlipa_c,Heptosyl-heptosyl-kdo2-lipidA,C124H220N2O51P2,c,-6.0
+gdpofuc_c,GDP-4-oxo-L-fucose,C16H21N5O15P2,c,-2.0
+phhlipa_c,Phospho-heptosyl-heptosyl-kdo2-lipidA,C124H219N2O54P3,c,-8.0
+forcoa_c,Formyl-CoA(4-),C22H32N7O17P3S,c,-4.0
+gdpddman_c,GDP-4-dehydro-6-deoxy-D-mannose,C16H21N5O15P2,c,-2.0
+f1p_c,D-Fructose 1-phosphate,C6H11O9P,c,-2.0
+phphhlipa_c,Phospho-heptosyl-phospho-heptosyl-heptosyl-kdo2-lipidA,C131H230N2O63P4,c,-10.0
+ppgpp_c,"Guanosine 3',5'-bis(diphosphate)",C10H11N5O17P4,c,-6.0
+hphhlipa_c,Heptosyl-phospho-heptosyl-heptosyl-kdo2-lipidA,C131H231N2O60P3,c,-8.0
+frulysp_c,Fructoselysine Phosphate,C12H24N2O10P,c,-1.0
+hlipa_c,Heptosyl-kdo2-lipidA,C117H208N2O45P2,c,-6.0
+man_c,D-Mannose,C6H12O6,c,
+4mhetz_c,4-Methyl-5-(2-hydroxyethyl)-thiazole,C6H9NOS,c,
+psclys_c,Psicoselysine,C12H25N2O7,c,1.0
+gdpmann_c,GDP-D-mannose,C16H23N5O16P2,c,-2.0
+frulys_c,Fructoselysine,C12H25N2O7,c,1.0
+4mpetz_c,4-Methyl-5-(2-phosphoethyl)-thiazole,C6H8NO4PS,c,-2.0
+man1p_c,D-Mannose 1-phosphate,C6H11O9P,c,-2.0
+man6p_c,D-Mannose 6-phosphate,C6H11O9P,c,-2.0
+frulys_p,Fructoselysine,C12H25N2O7,p,1.0
+gdptp_c,Guanosine 3'-diphosphate 5'-triphosphate,C10H11N5O20P5,c,-7.0
+fruur_c,D-Fructuronate,C6H9O7,c,-1.0
+hg2_c,Mercury  charged 2  Hg,Hg,c,2.0
+gdp_p,GDP C10H12N5O11P2,C10H12N5O11P2,p,-3.0
+hg2_p,Mercury  charged 2  Hg,Hg,p,2.0
+fruur_p,D-Fructuronate,C6H9O7,p,-1.0
+gg4abut_c,Gamma-glutamyl-gamma aminobutyric acid,C9H15O5N2,c,-1.0
+fru_p,D-Fructose,C6H12O6,p,
+histd_c,L-Histidinol,C6H12N3O,c,1.0
+ggbutal_c,Gamma-glutamyl-gamma-butyraldehyde,C9H16O4N2,c,
+hisp_c,L-Histidinol phosphate,C6H11N3O4P,c,-1.0
+trnahis_c,TRNA(His),R,c,
+fuc__L_p,L-Fucose,C6H12O5,p,
+ggptrc_c,Gamma-glutamyl-putrescine,C9H20O3N3,c,1.0
+mal__L_c,L-Malate,C4H4O5,c,-2.0
+histrna_c,L-Histidyl-tRNA(His),C6H8N3OR,c,1.0
+fum_p,Fumarate,C4H2O4,p,-2.0
+ghb_c,Gamma-hydroxybutyrate,C4H7O3,c,-1.0
+fusa_p,Fusidic acid,C31H48O5,p,
+his__L_p,L-Histidine,C6H9N3O2,p,
+bglycogen_c,Branching glycogen,C6H10O5,c,
+hkndd_c,"2-Hydroxy-6-oxonona-2,4-diene-1,9-dioate",C9H8O6,c,-2.0
+gam1p_c,D-Glucosamine 1-phosphate,C6H13NO8P,c,-1.0
+acglc__D_c,6-Acetyl-D-glucose,C8H14O7,c,
+acgam1p_c,N-Acetyl-D-glucosamine 1-phosphate,C8H14NO9P,c,-2.0
+op4en_c,2-Oxopent-4-enoate,C5H5O3,c,-1.0
+hmbil_c,Hydroxymethylbilane,C40H38N4O17,c,-8.0
+glcn_p,D-Gluconate,C6H11O7,p,-1.0
+ppbng_c,Porphobilinogen,C10H13N2O4,c,-1.0
+glc__D_p,D-Glucose,C6H12O6,p,
+2h3oppan_c,2-Hydroxy-3-oxopropanoate,C3H3O4,c,-1.0
+g1p_p,D-Glucose 1-phosphate,C6H11O9P,p,-2.0
+4ahmmp_c,4-Amino-5-hydroxymethyl-2-methylpyrimidine,C6H9N3O,c,
+glcr_c,D-Glucarate,C6H8O8,c,-2.0
+hom__L_p,L-Homoserine,C4H9NO3,p,
+g1p_c,D-Glucose 1-phosphate,C6H11O9P,c,-2.0
+glcr_p,D-Glucarate,C6H8O8,p,-2.0
+dtdpglu_c,DTDPglucose,C16H24N2O16P2,c,-2.0
+hom__L_c,L-Homoserine,C4H9NO3,c,
+adpglc_c,ADPglucose C16H23N5O15P2,C16H23N5O15P2,c,-2.0
+4h2opntn_c,4-Hydroxy-2-oxopentanoate,C5H7O4,c,-1.0
+5aop_c,5-Amino-4-oxopentanoate,C5H9NO3,c,
+icolipa_c,Inner core oligosaccharide lipid A (E coli),C145H251N2O74P4,c,-11.0
+glu1sa_c,L-Glutamate 1-semialdehyde,C5H9NO3,c,
+glyc2p_c,Glycerol 2-phosphate,C3H7O6P,c,-2.0
+glyc2p_p,Glycerol 2-phosphate,C3H7O6P,p,-2.0
+3hpppn_p,3-(3-hydroxy-phenyl)propionate,C9H9O3,p,-1.0
+hpyr_c,Hydroxypyruvate,C3H3O4,c,-1.0
+phom_c,O-Phospho-L-homoserine,C4H8NO6P,c,-2.0
+ggagicolipa_c,Glucosyl-galactosyl-glucosyl-inner core oligosaccharide lipid A,C163H281N2O89P4,c,-11.0
+suchms_c,O-Succinyl-L-homoserine,C8H12NO6,c,-1.0
+g3pc_p,Sn-Glycero-3-phosphocholine,C8H20NO6P,p,
+gggagicolipa_c,Glucosyl-glucosyl-galactosyl-glucosyl-inner core oligosaccharide lipid A,C169H291N2O94P4,c,-11.0
+g3pc_c,Sn-Glycero-3-phosphocholine,C8H20NO6P,c,
+imacp_c,3-(Imidazol-4-yl)-2-oxopropyl phosphate,C6H7N2O5P,c,-2.0
+glcur1p_p,D-Glucuronate 1-phosphate,C6H8O10P,p,-3.0
+pydam_c,Pyridoxamine,C8H13N2O2,c,1.0
+hxan_p,Hypoxanthine,C5H4N4O,p,
+g3pe_c,Sn-Glycero-3-phosphoethanolamine,C5H14NO6P,c,
+g3pe_p,Sn-Glycero-3-phosphoethanolamine,C5H14NO6P,p,
+glcur_c,D-Glucuronate,C6H9O7,c,-1.0
+g3pg_c,Glycerophosphoglycerol,C6H14O8P,c,-1.0
+iscs_c,IscS sulfur acceptor protein,HSR,c,
+glcur_p,D-Glucuronate,C6H9O7,p,-1.0
+iscu_2fe2s_c,IscU with bound [2Fe-2S] cluster,H4O2S8Fe2R,c,-2.0
+g3pg_p,Glycerophosphoglycerol,C6H14O8P,p,-1.0
+trnagln_c,TRNA(Gln),R,c,
+g3pi_c,Sn-Glycero-3-phospho-1-inositol,C9H18O11P,c,-1.0
+iscu_c,IscU scaffold protein,H8O2S6R,c,
+glntrna_c,L-Glutaminyl-tRNA(Gln),C5H9N2O2R,c,1.0
+iscssh_c,IscS with bound sulfur,HS2R,c,
+iscu_2fe2s2_c,IscU with two bound [2Fe-2S] clusters,O2S10Fe4R,c,-4.0
+g3pi_p,Sn-Glycero-3-phospho-1-inositol,C9H18O11P,p,-1.0
+gln__L_p,L-Glutamine,C5H10N2O3,p,
+g3ps_p,Glycerophosphoserine,C6H13NO8P,p,-1.0
+iscu_4fe4s_c,IscU with bound [4Fe-4S] cluster,H4O2S10Fe4R,c,-2.0
+tag6p__D_c,D-Tagatose 6-phosphate,C6H11O9P,c,-2.0
+ichor_c,Isochorismate,C10H8O6,c,-2.0
+idon__L_p,L-Idonate,C6H11O7,p,-1.0
+prlp_c,5-[(5-phospho-1-deoxyribulos-1-ylamino)methylideneamino]-1-(5-phosphoribosyl)imidazole-4-carboxamide,C15H21N5O15P2,c,-4.0
+u23ga_c,"UDP-2,3-bis(3-hydroxytetradecanoyl)glucosamine",C43H75N3O20P2,c,-2.0
+1ddecg3p_p,1-dodecanoyl-sn-glycerol 3-phosphate,C15H29O7P1,p,-2.0
+eig3p_c,D-erythro-1-(Imidazol-4-yl)glycerol 3-phosphate,C6H9N2O6P,c,-2.0
+glu__L_p,L-Glutamate,C5H8NO4,p,-1.0
+2cpr5p_c,1-(2-Carboxyphenylamino)-1-deoxy-D-ribulose 5-phosphate,C12H13NO9P,c,-3.0
+1tdecg3p_p,1-tetradecanoyl-sn-glycerol 3-phosphate,C17H33O7P1,p,-2.0
+glucys_c,Gamma-L-Glutamyl-L-cysteine,C8H13N2O5S,c,-1.0
+1tdec7eg3p_p,1-tetradec-7-enoyl-sn-glycerol 3-phosphate,C17H31O7P1,p,-2.0
+3ig3p_c,C'-(3-Indolyl)-glycerol 3-phosphate,C11H12NO6P,c,-2.0
+pram_c,5-Phospho-beta-D-ribosylamine,C5H11NO7P,c,-1.0
+trnaile_c,TRNA(Ile),R,c,
+1hdecg3p_p,1-hexadecanoyl-sn-glycerol 3-phosphate,C19H37O7P1,p,-2.0
+glu__D_c,D-Glutamate,C5H8NO4,c,-1.0
+1hdec9eg3p_p,1-hexadec-9-enoyl-sn-glycerol 3-phosphate,C19H35O7P1,p,-2.0
+iletrna_c,L-Isoleucyl-tRNA(Ile),C6H12NOR,c,1.0
+trnaglu_c,TRNA (Glu),R,c,
+ile__L_p,L-Isoleucine,C6H13NO2,p,
+1odecg3p_p,1-octadecanoyl-sn-glycerol 3-phosphate,C21H41O7P1,p,-2.0
+glutrna_c,L-Glutamyl-tRNA(Glu),C5H7NO3R,c,
+1odec11eg3p_p,1-octadec-11-enoyl-sn-glycerol 3-phosphate,C21H39O7P1,p,-2.0
+imp_p,IMP C10H11N4O8P,C10H11N4O8P,p,-2.0
+glyald_p,D-Glyceraldehyde,C3H6O3,p,
+indole_c,Indole,C8H7N,c,
+1agpe120_p,1-Acyl-sn-glycero-3-phosphoethanolamine (n-C12:0),C17H36NO7P1,p,
+glyb_p,Glycine betaine,C5H11NO2,p,
+1agpe140_p,1-Acyl-sn-glycero-3-phosphoethanolamine (n-C14:0),C19H40NO7P1,p,
+indole_p,Indole,C8H7N,p,
+glyc3p_p,Glycerol 3-phosphate,C3H7O6P,p,-2.0
+ins_p,Inosine,C10H12N4O5,p,
+1agpe141_p,1-Acyl-sn-glycero-3-phosphoethanolamine (n-C14:1),C19H38NO7P1,p,
+1agpe160_p,1-Acyl-sn-glycero-3-phosphoethanolamine (n-C16:0),C21H44NO7P1,p,
+3c4mop_c,3-Carboxy-4-methyl-2-oxopentanoate,C7H8O5,c,-2.0
+glyc__R_c,(R)-Glycerate,C3H5O4,c,-1.0
+3c2hmp_c,3-Carboxy-2-hydroxy-4-methylpentanoate,C7H10O5,c,-2.0
+1agpe161_p,1-Acyl-sn-glycero-3-phosphoethanolamine (n-C16:1),C21H42NO7P1,p,
+glyc__R_p,(R)-Glycerate,C3H5O4,p,-1.0
+1agpe180_p,1-Acyl-sn-glycero-3-phosphoethanolamine (n-C18:0),C23H48NO7P1,p,
+2ippm_c,2-Isopropylmaleate,C7H8O4,c,-2.0
+3pg_c,3-Phospho-D-glycerate,C3H4O7P,c,-3.0
+3c3hmp_c,3-Carboxy-3-hydroxy-4-methylpentanoate,C7H10O5,c,-2.0
+1agpe181_p,1-Acyl-sn-glycero-3-phosphoethanolamine (n-C18:1),C23H46NO7P1,p,
+glyclt_p,Glycolate C2H3O3,C2H3O3,p,-1.0
+1agpg120_p,1-Acyl-sn-glycero-3-phosphoglycerol (n-C12:0),C18H36O9P1,p,-1.0
+isetac_p,Isethionic acid,C2H5O4S,p,-1.0
+kdo2lipid4_p,KDO(2)-lipid IV(A),C84H148N2O37P2,p,-6.0
+lgt__S_c,(R)-S-Lactoylglutathione,C13H20N3O8S,c,-1.0
+kdo_c,3-Deoxy-D-manno-2-octulosonate,C8H13O8,c,-1.0
+1agpg140_p,1-Acyl-sn-glycero-3-phosphoglycerol (n-C14:0),C20H40O9P1,p,-1.0
+glytrna_c,Glycyl-tRNA(Gly),C2H4NOR,c,1.0
+1agpg141_p,1-Acyl-sn-glycero-3-phosphoglycerol (n-C14:1),C20H38O9P1,p,-1.0
+ckdo_c,CMP-3-deoxy-D-manno-octulosonate,C17H24N3O15P,c,-2.0
+1agpg160_p,1-Acyl-sn-glycero-3-phosphoglycerol (n-C16:0),C22H44O9P1,p,-1.0
+trnagly_c,TRNA(Gly),R,c,
+1agpg161_p,1-Acyl-sn-glycero-3-phosphoglycerol (n-C16:1),C22H42O9P1,p,-1.0
+kdo8p_c,3-Deoxy-D-manno-octulosonate 8-phosphate,C8H12O11P,c,-3.0
+gly_p,Glycine,C2H5NO2,p,
+xu5p__L_c,L-Xylulose 5-phosphate,C5H9O8P,c,-2.0
+1agpg180_p,1-Acyl-sn-glycero-3-phosphoglycerol (n-C18:0),C24H48O9P1,p,-1.0
+1agpg181_p,1-Acyl-sn-glycero-3-phosphoglycerol (n-C18:1),C24H46O9P1,p,-1.0
+k_p,Potassium,K,p,1.0
+lac__L_c,L-Lactate,C3H5O3,c,-1.0
+gmhep1p_c,D-Glycero-D-manno-heptose 1-phosphate,C7H13O10P,c,-2.0
+lac__L_p,L-Lactate,C3H5O3,p,-1.0
+apg120_c,Acyl phosphatidylglycerol (n-C12:0),C42H80O11P,c,-1.0
+apg140_c,Acyl phosphatidylglycerol (n-C14:0),C48H92O11P,c,-1.0
+uLa4n_p,Undecaprenyl phosphate-4-amino-4-deoxy-L-arabinose,C60H100N1O7P1,p,
+gmhep7p_c,D-Glycero-D-manno-heptose 7-phosphate,C7H13O10P,c,-2.0
+lcts_c,Lactose C12H22O11,C12H22O11,c,
+apg141_c,Acyl phosphatidylglycerol (n-C14:1),C48H86O11P,c,-1.0
+gmhep17bp_c,"D-Glycero-D-manno-heptose 1,7-bisphosphate",C7H12O13P2,c,-4.0
+apg160_c,Acyl phosphatidylglycerol (n-C16:0),C54H104O11P,c,-1.0
+lcts_p,Lactose C12H22O11,C12H22O11,p,
+xmp_c,Xanthosine 5'-phosphate,C10H11N4O9P,c,-2.0
+apg161_c,Acyl phosphatidylglycerol (n-C16:1),C54H98O11P,c,-1.0
+LalaDglu_p,L-alanine-D-glutamate,C8H13N2O5,p,-1.0
+gmp_p,GMP C10H12N5O8P,C10H12N5O8P,p,-2.0
+LalaLglu_p,L-alanine-L-glutamate,C8H13N2O5,p,-1.0
+apg180_c,Acyl phosphatidylglycerol (n-C18:0),C60H116O11P,c,-1.0
+apg181_c,Acyl phosphatidylglycerol (n-C18:1),C60H110O11P,c,-1.0
+gdpfuc_c,GDP-L-fucose,C16H23N5O15P2,c,-2.0
+trnalys_c,TRNA(Lys),R,c,
+lald__D_c,D-Lactaldehyde,C3H6O2,c,
+gp4g_c,"P1,P4-Bis(5'-guanosyl) tetraphosphate",C20H24N10O21P4,c,-4.0
+4mop_c,4-Methyl-2-oxopentanoate,C6H9O3,c,-1.0
+trnaleu_c,TRNA(Leu),R,c,
+lystrna_c,L-Lysine-tRNA (Lys),C6H14N2OR,c,2.0
+ser__L_p,L-Serine,C3H7NO3,p,
+lyx__L_c,L-Lyxose,C5H10O5,c,
+leutrna_c,L-Leucyl-tRNA(Leu),C6H12NOR,c,1.0
+inost_c,Myo-Inositol,C6H12O6,c,
+leu__L_p,L-Leucine,C6H13NO2,p,
+xylu__L_c,L-Xylulose,C5H10O5,c,
+inost_p,Myo-Inositol,C6H12O6,p,
+lyx__L_p,L-Lyxose,C5H10O5,p,
+lipoamp_c,Lipoyl-AMP,C18H25N5O8PS2,c,-1.0
+frdp_c,Farnesyl diphosphate,C15H25O7P2,c,-3.0
+lipoate_c,Lipoate,C8H14O2S2,c,
+mnl1p_c,D-Mannitol 1-phosphate,C6H13O9P,c,-2.0
+grxox_c,Glutaredoxin (oxidized),X,c,
+malcoame_c,Malonyl-CoA methyl ester,C25H36N7O19P3S,c,-4.0
+lipa_p,KDO(2)-lipid (A),C110H196N2O39P2,p,-6.0
+grxrd_c,Glutaredoxin (reduced),XH2,c,
+octapb_c,Octanoate (protein bound),C8H15O,c,1.0
+mal__D_c,D-Malate,C4H4O5,c,-2.0
+Nmtrp_c,N-Methyltryptophan,C12H14N2O2,c,
+mal__D_p,D-Malate,C4H4O5,p,-2.0
+acmalt_c,Acetyl-maltose,C14H24O12,c,
+lipoate_p,Lipoate,C8H14O2S2,p,
+lipidX_c,"2,3-Bis(3-hydroxytetradecanoyl)-beta-D-glucosaminyl 1-phosphate",C34H64NO12P,c,-2.0
+lipidAds_c,Lipid A Disaccharide,C68H127N2O20P,c,-2.0
+n2o_p,Nitrous oxide,N2O,p,
+maltpt_p,Maltopentaose,C30H52O26,p,
+nac_p,Nicotinate,C6H4NO2,p,-1.0
+malttr_p,Maltotriose C18H32O16,C18H32O16,p,
+4ppan_c,D-4'-Phosphopantothenate,C9H15NO8P,c,-3.0
+nac_c,Nicotinate,C6H4NO2,c,-1.0
+pnto__R_p,(R)-Pantothenate,C9H16NO5,p,-1.0
+maltttr_p,Maltotetraose,C24H42O21,p,
+nmn_c,NMN C11H14N2O8P,C11H14N2O8P,c,-1.0
+malt_p,Maltose C12H22O11,C12H22O11,p,
+poaac_c,Peroxyaminoacrylate,C3H5NO3,c,
+ncam_c,Nicotinamide,C6H6N2O,c,
+ppap_c,Propanoyl phosphate,C3H5O5P,c,-2.0
+malt6p_c,Maltose 6'-phosphate,C12H21O14P,c,-2.0
+dnad_c,Deamino-NAD+,C21H24N6O15P2,c,-2.0
+mal__L_p,L-Malate,C4H4O5,p,-2.0
+ppal_p,Propanal,C3H6O,p,
+ppa_p,Propionate (n-C3:0),C3H5O2,p,-1.0
+nicrnt_c,Nicotinate D-ribonucleotide,C11H12NO9P,c,-2.0
+4ppcys_c,N-((R)-4-Phosphopantothenoyl)-L-cysteine,C12H20N2O9PS,c,-3.0
+man6p_p,D-Mannose 6-phosphate,C6H11O9P,p,-2.0
+mana_c,D-Mannonate,C6H11O7,c,-1.0
+dudp_c,DUDP C9H11N2O11P2,C9H11N2O11P2,c,-3.0
+man6pglyc_c,2(alpha-D-Mannosyl-6-phosphate)-D-glycerate,C9H14O12P,c,-3.0
+pan4p_c,Pantetheine 4'-phosphate,C11H21N2O7PS,c,-2.0
+ni2_p,Nickel,Ni,p,2.0
+r1p_c,Alpha-D-Ribose 1-phosphate,C5H9O8P,c,-2.0
+manglyc_p,2(alpha-D-Mannosyl)-D-glycerate,C9H15O9,p,-1.0
+34hpp_c,3-(4-Hydroxyphenyl)pyruvate,C9H7O4,c,-1.0
+nmn_p,NMN C11H14N2O8P,C11H14N2O8P,p,-1.0
+pppn_c,Phenylpropanoate,C9H9O2,c,-1.0
+man_p,D-Mannose,C6H12O6,p,
+dmbzid_c,"5,6-Dimethylbenzimidazole",C9H10N2,c,
+2mcit_c,2-Methylcitrate,C7H7O7,c,-3.0
+pppn_p,Phenylpropanoate,C9H9O2,p,-1.0
+5prdmbz_c,"N1-(5-Phospho-alpha-D-ribosyl)-5,6-dimethylbenzimidazole",C14H17N2O7P,c,-2.0
+ppt_p,Phosphonate,HO3P,p,-2.0
+2mcacn_c,Cis-2-Methylaconitate,C7H5O6,c,-3.0
+micit_c,Methylisocitrate,C7H7O7,c,-3.0
+quln_c,Quinolinate,C7H3NO4,c,-2.0
+mercppyr_c,Mercaptopyruvate,C3H3O3S,c,-1.0
+fpram_c,2-(Formamido)-N1-(5-phospho-D-ribosyl)acetamidine,C8H15N3O8P,c,-1.0
+no2_p,Nitrite,NO2,p,-1.0
+prfp_c,1-(5-Phosphoribosyl)-5-[(5-phosphoribosylamino)methylideneamino]imidazole-4-carboxamide,C15H21N5O15P2,c,-4.0
+no2_c,Nitrite,NO2,c,-1.0
+prbamp_c,1-(5-Phosphoribosyl)-AMP,C15H19N5O14P2,c,-4.0
+murein5p5p_p,"Two linked disacharide pentapeptide murein units (uncrosslinked, middle of chain)",C80H124N16O42,p,-4.0
+no3_p,Nitrate,NO3,p,-1.0
+murein5px3p_p,"Two disacharide linked murein units, pentapeptide corsslinked tripeptide (A2pm->A2pm) (middle of chain)",C74H112N14O39,p,-4.0
+progly_p,L-Prolinylglycine,C7H12N2O3,p,
+protrna_c,L-Prolyl-tRNA(Pro),C5H8NOR,c,1.0
+no3_c,Nitrate,NO3,c,-1.0
+trnapro_c,TRNA(Pro),R,c,
+murein5px4px4p_p,Three disacharide linked murein units (pentapeptide crosslinked tetrapeptide (A2pm->D-ala) tetrapeptide corsslinked tetrapeptide (A2pm->D-ala)) (middle of chain),C114H172N22O59,p,-6.0
+murein5p5p5p_p,"Three linked disacharide pentapeptide murein units (uncrosslinked, middle of chain)",C120H186N24O63,p,-6.0
+murein5p4p_p,"Two linked disacharide pentapeptide and tetrapeptide murein units (uncrosslinked, middle of chain)",C77H119N15O41,p,-4.0
+pro__L_p,L-Proline,C5H9NO2,p,
+novbcn_p,Novobiocin,C31H36N2O11,p,
+psclys_p,Psicoselysine,C12H25N2O7,p,1.0
+skm5p_c,Shikimate 5-phosphate,C7H8O8P,c,-3.0
+murein5p3p_p,"Two linked disacharide pentapeptide and tripeptide murein units (uncrosslinked, middle of chain)",C74H114N14O40,p,-4.0
+no_p,Nitric oxide,NO,p,
+murein4p3p_p,"Two linked disacharide tetrapeptide and tripeptide murein units (uncrosslinked, middle of chain)",C71H109N13O39,p,-4.0
+ps120_c,"Phosphatidylserine (didodecanoyl, n-C12:0)",C30H57N1O10P1,c,-1.0
+xtsn_c,Xanthosine,C10H12N4O6,c,
+ps140_c,"Phosphatidylserine (ditetradecanoyl, n-C14:0)",C34H65N1O10P1,c,-1.0
+murein4px4p4p_p,"Three disacharide linked murein units (tetrapeptide crosslinked tetrapeptide (A2pm->D-ala), one uncrosslinked tetrapaptide) (middle of chain)",C111H169N21O59,p,-6.0
+xtsn_p,Xanthosine,C10H12N4O6,p,
+2mecdp_c,"2-C-methyl-D-erythritol 2,4-cyclodiphosphate",C5H10O9P2,c,-2.0
+ps141_c,"Phosphatidylserine (ditetradec-7-enoyl, n-C14:1)",C34H61N1O10P1,c,-1.0
+xmp_p,Xanthosine 5'-phosphate,C10H11N4O9P,p,-2.0
+ps160_c,"Phosphatidylserine (dihexadecanoyl, n-C16:0)",C38H73N1O10P1,c,-1.0
+ps161_c,"Phosphatidylserine (dihexadec-9-enoyl, n-C16:1)",C38H69N1O10P1,c,-1.0
+melib_p,Melibiose C12H22O11,C12H22O11,p,
+meoh_p,Methanol,CH4O1,p,
+dimp_c,DIMP C10H12N4O7P,C10H11N4O7P,c,-2.0
+meoh_c,Methanol,CH4O1,c,
+ps180_c,"Phosphatidylserine (dioctadecanoyl, n-C18:0)",C42H81N1O10P1,c,-1.0
+ump_p,UMP C9H11N2O9P,C9H11N2O9P,p,-2.0
+ps181_c,"Phosphatidylserine (dioctadec-11-enoyl, n-C18:1)",C42H77N1O10P1,c,-1.0
+met__D_c,D-Methionine,C5H10NO2S,c,
+thymd_c,Thymidine C10H14N2O5,C10H14N2O5,c,
+met__D_p,D-Methionine,C5H10NO2S,p,
+pser__L_c,O-Phospho-L-serine,C3H6NO6P,c,-2.0
+thymd_p,Thymidine C10H14N2O5,C10H14N2O5,p,
+pser__L_p,O-Phospho-L-serine,C3H6NO6P,p,-2.0
+metsox_S__L_c,L-Methionine Sulfoxide,C5H11NO3S,c,
+metsox_R__L_c,L-methionine-R-sulfoxide,C5H11NO3S,c,
+didp_c,DIDP; 2'-deoxyinosine-5'-diphosphate(3-),C10H11N4O10P2,c,-3.0
+metsox_S__L_p,L-Methionine Sulfoxide,C5H11NO3S,p,
+thr__L_p,L-Threonine,C4H9NO3,p,
+thrp_p,L-Threonine O-3-phosphate,C4H8NO6P,p,-2.0
+xdp_c,XDP,C10H11N4O12P2,c,-3.0
+ptrc_p,Putrescine,C4H14N2,p,2.0
+metsox_R__L_p,L-methionine-R-sulfoxide,C5H11NO3S,p,
+o16a4colipa_p,(O16 antigen)x4 core oligosaccharide lipid A,C312H523N6O200P4,p,-11.0
+trnamet_c,TRNA(Met),R,c,
+pydam_p,Pyridoxamine,C8H13N2O2,p,1.0
+o16a4und_p,(O16 antigen)x4 undecaprenyl diphosphate,C191H310N4O107P2,p,-2.0
+pydx_c,Pyridoxal,C8H9NO3,c,
+met__L_p,L-Methionine,C5H11NO2S,p,
+o16aund_p,O16 antigen undecaprenyl diphosphate,C89H145N1O32P2,p,-2.0
+mg2_p,Magnesium,Mg,p,2.0
+pydxn_p,Pyridoxine,C8H11NO3,p,
+o16a2und_p,(O16 antigen)x2 undecaprenyl diphosphate,C123H200N2O57P2,p,-2.0
+pydx_p,Pyridoxal,C8H9NO3,p,
+mi1p__D_c,1D-myo-Inositol 1-phosphate,C6H11O9P,c,-2.0
+o16a3und_p,(O16 antigen)x3 undecaprenyl diphosphate,C157H255N3O82P2,p,-2.0
+mincyc_p,Minocycline,C23H27N3O7,p,
+uracp_c,Ureidoacrylate peracid,C4H6N2O4,c,
+pyr_p,Pyruvate,C3H3O3,p,-1.0
+ragund_c,Rhamanosyl-N-acetylglucosamyl-undecaprenyl diphosphate,C69H113N1O16P2,c,-2.0
+o2s_c,Superoxide anion,O2,c,-1.0
+minohp_p,Myo-Inositol hexakisphosphate,C6H6O24P6,p,-12.0
+aragund_c,O-acetyl-rhamanosyl-N-acetylglucosamyl-undecaprenyl diphosphate,C71H115N1O17P2,c,-2.0
+murein3px3p_p,"Two disacharide linked murein units, tripeptide crosslinked tripeptide (A2pm->A2pm) (middle of chain)",C68H102N12O37,p,-4.0
+quin_p,Quinate,C7H12O6,p,
+o16aund_c,O16 antigen undecaprenyl diphosphate,C89H145N1O32P2,c,-2.0
+quin_c,Quinate,C7H12O6,c,
+mmcoa__S_c,(S)-Methylmalonyl-CoA,C25H35N7O19P3S,c,-5.0
+udpgalfur_c,"UDP-D-galacto-1,4-furanose",C15H22N2O17P2,c,-2.0
+mmet_p,S-Methyl-L-methionine,C6H14NO2S,p,1.0
+r15bp_c,"D-Ribose 1,5-bisphosphate",C5H8O11P2,c,-4.0
+garagund_c,Glucosyl-O-acetyl-rhamanosyl-N-acetylglucosamyl-undecaprenyl diphosphate,C77H125N1O22P2,c,-2.0
+rib__D_p,D-Ribose,C5H10O5,p,
+r5p_p,Alpha-D-Ribose 5-phosphate,C5H9O8P,p,-2.0
+mn2_p,Manganese,Mn,p,2.0
+gfgaragund_c,Galactofuranosyl-glucosyl-O-acetyl-rhamanosyl-N-acetylglucosamyl-undecaprenyl diphosphate,C83H135N1O27P2,c,-2.0
+mnl_p,D-Mannitol,C6H14O6,p,
+dmlz_c,"6,7-Dimethyl-8-(1-D-ribityl)lumazine",C13H18N4O6,c,
+o2s_p,Superoxide anion,O2,p,-1.0
+ru5p__L_c,L-Ribulose 5-phosphate,C5H9O8P,c,-2.0
+moadcosh_c,MoaD Protein with thiocarboxylate,C1H1O1S1X,c,
+moadamp_c,MoaD Protein with bound AMP,C11H12N5O8P1X,c,-1.0
+hgmeACP_c,3-Hydroxyglutaryl-[acyl-carrier protein] methyl ester,C17H29N2O11PRS,c,-1.0
+lipidA_c,"2,3,2'3'-Tetrakis(beta-hydroxymyristoyl)-D-glucosaminyl-1,6-beta-D-glucosamine 1,4'-bisphosphate",C68H126N2O23P2,c,-4.0
+xu5p__D_c,D-Xylulose 5-phosphate,C5H9O8P,c,-2.0
+ogmeACP_c,3-Oxo-glutaryl-[acyl-carrier protein] methyl ester,C17H27N2O11PRS,c,-1.0
+rfamp_p,Rifampin,C43H58N4O12,p,
+dtdprmn_c,DTDP-L-rhamnose,C16H24N2O15P2,c,-2.0
+kdolipid4_c,KDO-lipid IV(A),C76H137N2O30P2,c,-5.0
+ohpb_c,2-Oxo-3-hydroxy-4-phosphobutanoate,C4H4O8P,c,-3.0
+kphphhlipa_c,Kdo-phospho-heptosyl-phospho-heptosyl-heptosyl-kdo2-lipidA,C139H241N2O70P4,c,-11.0
+mobd_p,Molybdate,MoO4,p,-2.0
+rml_c,L-Rhamnulose,C6H12O5,c,
+rmn_c,L-Rhamnose,C6H12O5,c,
+mpt_c,Molybdopterin,C10H10N5O6PS2Cu,c,-2.0
+2omph_c,2-Octaprenyl-6-methoxyphenol,C47H72O2,c,
+uaagmda_c,"Undecaprenyl-diphospho-N-acetylmuramoyl-(N-acetylglucosamine)-L-ala-D-glu-meso-2,6-diaminopimeloyl-D-ala-D-ala",C95H152N8O28P2,c,-4.0
+rml1p_c,L-Rhamnulose 1-phosphate,C6H11O8P,c,-2.0
+rmn_p,L-Rhamnose,C6H12O5,p,
+2ommbl_c,"2-Octaprenyl-3-methyl-6-methoxy- 1,4-benzoquinol",C48H74O3,c,
+sufbcd_c,SufBCD scaffold complex,H8O2S6R,c,
+moadcoo_c,MoaD Protein with carboxylate,C1O2X,c,-1.0
+2ombzl_c,"2-Octaprenyl-6-methoxy-1,4-benzoquinol",C47H72O3,c,
+mso3_p,Methanesulfonate,CH3O3S,p,-1.0
+sufsesh_c,SufSE with bound sulfur,HS2R,c,
+orot5p_c,Orotidine 5'-phosphate,C10H10N2O11P,c,-3.0
+sufse_c,SufSE sulfur acceptor complex,HSR,c,
+2oph_c,2-Octaprenylphenol,C46H70O,c,
+sufbcd_2fe2s_c,SufBCD with bound [2Fe-2S] cluster,H4O2S8Fe2R,c,-2.0
+hpmeACP_c,3-Hydroxypimeloyl-[acyl-carrier protein] methyl ester,C19H33N2O11PRS,c,-1.0
+sufbcd_2fe2s2_c,SufBCD with two bound [2Fe-2S] clusters,O2S10Fe4R,c,-4.0
+sucbz_c,O-Succinylbenzoate,C11H8O5,c,-2.0
+opmeACP_c,3-Oxo-pimeloyl-[acyl-carrier protein] methyl ester,C19H31N2O11PRS,c,-1.0
+sucr_p,Sucrose C12H22O11,C12H22O11,p,
+sufbcd_4fe4s_c,SufBCD with bound [4Fe-4S] cluster,H4O2S10Fe4R,c,-2.0
+sucorn_c,N2-Succinyl-L-ornithine,C9H15N2O5,c,-1.0
+orot_p,Orotate C5H3N2O4,C5H3N2O4,p,-1.0
+sarcs_c,Sarcosine C3H7NO2,C3H7NO2,c,
+tartr__D_p,D-tartrate,C4H4O6,p,-2.0
+oxur_c,Oxalureate,C3H3N2O4,c,-1.0
+suc6p_c,Sucrose 6-phosphate,C12H21O14P,c,-2.0
+sbt6p_c,D-Sorbitol 6-phosphate,C6H13O9P,c,-2.0
+3oxdhscoa_c,"3-oxo-5,6-dehydrosuberyl-CoA",C29H39N7O20P3S,c,-5.0
+2oxpaccoa_c,2-oxepin-2(3H)-ylideneacetyl-CoA,C29H38N7O18P3S,c,-4.0
+sbt__D_p,D-Sorbitol,C6H14O6,p,
+sulfac_p,Sulfoacetate,C2H2O5S,p,-2.0
+pacald_p,Phenylacetaldehyde,C8H8O,p,
+tartr__L_c,L-tartrate,C4H4O6,c,-2.0
+sl26da_c,"N-Succinyl-LL-2,6-diaminoheptanedioate",C11H16N2O7,c,-2.0
+rephaccoa_c,"Ring 1,2-epoxyphenylacetyl-CoA",C29H38N7O18P3S,c,-4.0
+sl2a6o_c,N-Succinyl-2-L-amino-6-oxoheptanedioate,C11H12NO8,c,-3.0
+tartr__L_p,L-tartrate,C4H4O6,p,-2.0
+phaccoa_c,Phenylacetyl-CoA,C29H38N7O17P3S,c,-4.0
+taur_c,Taurine C2H7NO3S,C2H7NO3S,c,
+sectrna_c,L-Selenocysteinyl-tRNA(Sec),C3H6NOSeR,c,1.0
+pnto__R_c,(R)-Pantothenate,C9H16NO5,c,-1.0
+selnp_c,Selenophosphate,H2O3PSe,c,-1.0
+sertrna_sec_c,L-Seryl-tRNA(Sec),C3H6NO2R,c,1.0
+taur_p,Taurine C2H7NO3S,C2H7NO3S,p,
+uagmda_c,"Undecaprenyl-diphospho-N-acetylmuramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine",C87H139N7O23P2,c,-4.0
+thmmp_c,Thiamin monophosphate,C12H16N4O4PS,c,-1.0
+slnt_c,Selenite,O3Se,c,-2.0
+ugmda_c,"UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine",C41H61N9O28P2,c,-4.0
+dgslnt_c,Selenodiglutathione,C20H30N6O12S2Se,c,-2.0
+dtdp4addg_c,"DTDP-4-amino-4,6-dideoxy-D-galactose",C16H26N3O14P2,c,-1.0
+pdx5p_c,Pyridoxine 5'-phosphate,C8H10NO6P,c,-2.0
+dtdp4d6dg_c,DTDP-4-dehydro-6-deoxy-D-glucose,C16H22N2O15P2,c,-2.0
+gslnt_c,Glutathiolselenolate,C10H16N3O6SSe,c,-1.0
+pydxn_c,Pyridoxine,C8H11NO3,c,
+seln_c,Selenide,HSe,c,-1.0
+dtdp4d6dm_c,DTDP-4-dehydro-6-deoxy-L-mannose,C16H22N2O15P2,c,-2.0
+pe120_p,"Phosphatidylethanolamine (didodecanoyl, n-C12:0)",C29H58N1O8P1,p,
+thm_p,Thiamin,C12H17N4OS,p,1.0
+sel_c,Selenate,O4Se,c,-2.0
+pe140_p,"Phosphatidylethanolamine (ditetradecanoyl, n-C14:0)",C33H66N1O8P1,p,
+sel_p,Selenate,O4Se,p,-2.0
+thm_c,Thiamin,C12H17N4OS,c,1.0
+pe141_p,"Phosphatidylethanolamine (ditetradec-7-enoyl, n-C14:1)",C33H62N1O8P1,p,
+thrtrna_c,L-Threonyl-tRNA(Thr),C4H8NO2R,c,1.0
+2sephchc_c,2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate,C14H13O9,c,-3.0
+pe180_p,"Phosphatidylethanolamine (dioctadecanoyl, n-C18:0)",C41H82N1O8P1,p,
+sertrna_c,L-Seryl-tRNA(Ser),C3H6NO2R,c,1.0
+trnathr_c,TRNA(Thr),R,c,
+peamn_p,Phenethylamine,C8H12N,p,1.0
+thym_c,Thymine C5H6N2O2,C5H6N2O2,c,
+trnaser_c,TRNA(Ser),R,c,
+tagdp__D_c,"D-Tagatose 1,6-biphosphate",C6H10O12P2,c,-4.0
+trnasecys_c,TRNA(SeCys),R,c,
+thym_p,Thymine C5H6N2O2,C5H6N2O2,p,
+s7p_c,Sedoheptulose 7-phosphate,C7H13O10P,c,-2.0
+dhgly_c,Dehydroglycine,C2H2NO2,c,-1.0
+sucglu_c,N2-Succinyl-L-glutamate,C9H10NO7,c,-3.0
+sucgsa_c,N2-Succinyl-L-glutamate 5-semialdehyde,C9H11NO6,c,-2.0
+3php_c,3-Phosphohydroxypyruvate,C3H2O7P,c,-3.0
+2shchc_c,"2-Succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate",C11H10O6,c,-2.0
+tmao_c,Trimethylamine N-oxide,C3H9NO,c,
+2pglyc_c,2-Phosphoglycolate,C2H2O6P,c,-3.0
+tma_c,Trimethylamine,C3H10N,c,1.0
+scl_c,Sirohydrochlorin,C42H39N4O16,c,-7.0
+tma_p,Trimethylamine,C3H10N,p,1.0
+pgp120_c,"Phosphatidylglycerophosphate (didodecanoyl, n-C12:0)",C30H57O13P2,c,-3.0
+tmao_p,Trimethylamine N-oxide,C3H9NO,p,
+dscl_c,Dihydrosirohydrochlorin,C42H41N4O16,c,-7.0
+pgp120_p,"Phosphatidylglycerophosphate (didodecanoyl, n-C12:0)",C30H57O13P2,p,-3.0
+skm_c,Shikimate,C7H9O5,c,-1.0
+2tpr3dpcoa_c,2'-(5''-triphosphoribosyl)-3'-dephospho-CoA,C26H40N7O26P5S,c,-6.0
+pgp140_p,"Phosphatidylglycerophosphate (ditetradecanoyl, n-C14:0)",C34H65O13P2,p,-3.0
+skm_p,Shikimate,C7H9O5,p,-1.0
+slnt_p,Selenite,O3Se,p,-2.0
+pgp140_c,"Phosphatidylglycerophosphate (ditetradecanoyl, n-C14:0)",C34H65O13P2,c,-3.0
+so2_p,Sulfur dioxide,O2S,p,
+so4_p,Sulfate,O4S,p,-2.0
+tre6p_c,"Alpha,alpha'-Trehalose 6-phosphate",C12H21O14P,c,-2.0
+tre_c,Trehalose,C12H22O11,c,
+tre_p,Trehalose,C12H22O11,p,
+N1aspmd_c,N1-Acetylspermidine,C9H23N3O,c,2.0
+pgp141_c,"Phosphatidylglycerophosphate (ditetradec-7-enoyl, n-C14:1)",C34H61O13P2,c,-3.0
+n8aspmd_c,N8-Acetylspermidine,C9H23N3O,c,2.0
+trnatrp_c,TRNA(Trp),R,c,
+pgp141_p,"Phosphatidylglycerophosphate (ditetradec-7-enoyl, n-C14:1)",C34H61O13P2,p,-3.0
+trptrna_c,L-Tryptophanyl-tRNA(Trp),C11H11N2OR,c,1.0
+spmd_p,Spermidine,C7H22N3,p,3.0
+pgp160_p,"Phosphatidylglycerophosphate (dihexadecanoyl, n-C16:0)",C38H73O13P2,p,-3.0
+trp__L_p,L-Tryptophan,C11H12N2O2,p,
+ttrcyc_p,Tetracycline,C22H24N2O8,p,
+pgp160_c,"Phosphatidylglycerophosphate (dihexadecanoyl, n-C16:0)",C38H73O13P2,c,-3.0
+tungs_c,Tungstate,O4W1,c,-2.0
+pgp161_c,"Phosphatidylglycerophosphate (dihexadec-9-enoyl, n-C16:1)",C38H69O13P2,c,-3.0
+tungs_p,Tungstate,O4W1,p,-2.0
+pgp161_p,"Phosphatidylglycerophosphate (dihexadec-9-enoyl, n-C16:1)",C38H69O13P2,p,-3.0
+tym_p,Tyramine,C8H12NO,p,1.0
+pgp180_c,"Phosphatidylglycerophosphate (dioctadecanoyl, n-C18:0)",C42H81O13P2,c,-3.0
+tyr__L_p,L-Tyrosine,C9H11NO3,p,
+feroxEfe_e,Ferrioxamine-E-fe,C27H45FeN6O9,e,
+pgp180_p,"Phosphatidylglycerophosphate (dioctadecanoyl, n-C18:0)",C42H81O13P2,p,-3.0
+airs_c,Aminoimidazole-riboside,C8H13N3O4,c,
+tyrp_p,Phosphotyrosine,C9H10NO6P,p,-2.0
+pgp181_c,"Phosphatidylglycerophosphate (dioctadec-11-enoyl, n-C18:1)",C42H77O13P2,c,-3.0
+trnatyr_c,TRNA(Tyr),R,c,
+airs_p,Aminoimidazole-riboside,C8H13N3O4,p,
+pgp181_p,"Phosphatidylglycerophosphate (dioctadec-11-enoyl, n-C18:1)",C42H77O13P2,p,-3.0
+feroxE_e,Ferrioxamine-E,C27H45N6O9,e,
+tyrtrna_c,L-Tyrosyl-tRNA(Tyr),C9H10NO2R,c,1.0
+pheme_p,Protoheme C34H30FeN4O4,C34H30FeN4O4,p,-2.0
+athtp_c,Adenosine thiamine triphosphate,C22H28N9O13P3S,c,-2.0
+scys__L_c,S-Sulfo-L-cysteine,C3H6NO5S2,c,-1.0
+phpyr_c,Phenylpyruvate,C9H7O3,c,-1.0
+pep_e,Phosphoenolpyruvate,C3H2O6P,e,-3.0
+u3hga_c,UDP-3-O-(3-hydroxytetradecanoyl)-D-glucosamine,C29H50N3O18P2,c,-1.0
+trnaphe_c,TRNA(Phe),R,c,
+ugmd_c,"UDP-N-acetylmuramoyl-L-alanyl-D-gamma-glutamyl-meso-2,6-diaminopimelate",C35H51N7O26P2,c,-4.0
+salchsx_p,Salmochelin-SX,C16H21NO11,p,-1.0
+phetrna_c,L-Phenylalanyl-tRNA(Phe),C9H10NOR,c,1.0
+salchsx_e,Salmochelin-SX,C16H21NO11,e,-1.0
+uamag_c,UDP-N-acetylmuramoyl-L-alanyl-D-glutamate,C28H39N5O23P2,c,-4.0
+phe__L_p,L-Phenylalanine,C9H11NO2,p,
+udpacgal_p,UDP-N-acetyl-D-galactosamine,C17H25N3O17P2,p,-2.0
+23dhbzs3_e,2-3-dihydroxybenzoylserine trimer,C30H29N3O16,e,
+4r5au_c,4-(1-D-Ribitylamino)-5-aminouracil,C9H16N4O6,c,
+tet_e,Tetrathionate,O6S4,e,-2.0
+salchs4fe_p,Salmochelin-S4-Fe-III,C42FeH47N3O25,p,3.0
+uacgam_p,UDP-N-acetyl-D-glucosamine,C17H25N3O17P2,p,-2.0
+4hoxpac_e,4 Hydroxyphenylacetic acid C8H8O3,C8H8O3,e,
+uacmam_c,UDP-N-acetyl-D-mannosamine,C17H25N3O17P2,c,-2.0
+u3aga_c,UDP-3-O-(3-hydroxytetradecanoyl)-N-acetylglucosamine,C31H51N3O19P2,c,-2.0
+uaccg_c,UDP-N-acetyl-3-O-(1-carboxyvinyl)-D-glucosamine,C20H26N3O19P2,c,-3.0
+uama_c,UDP-N-acetylmuramoyl-L-alanine,C23H33N4O20P2,c,-3.0
+salchs4fe_e,Salmochelin-S4-Fe-III,C42FeH47N3O25,e,3.0
+salchs4_e,Salmochelin-S4,C42H47N3O25,e,
+salchs4fe_c,Salmochelin-S4-Fe-III,C42FeH47N3O25,c,3.0
+3hoxpac_p,3 Hydroxyphenylacetic acid C8H8O3,C8H8O3,p,
+rnam_p,N Ribosylnicotinamide C11H15N2O5,C11H15N2O5,p,1.0
+uamr_c,UDP-N-acetylmuramate,C20H28N3O19P2,c,-3.0
+lipidA_core_e_p,2 3 2'3' Tetrakis beta hydroxymyristoyl  D glucosaminyl 1 6 beta D glucosamine 1 4' bisphosphate C68H126N2O23P2,C68H126N2O23P2,p,
+udpgal_c,UDPgalactose,C15H22N2O17P2,c,-2.0
+udpgal_p,UDPgalactose,C15H22N2O17P2,p,-2.0
+6apa_p,6 Aminopenicillanic acid C8H12N2O3S,C8H12N2O3S,p,
+udpglcur_c,UDP-D-glucuronate,C15H19N2O18P2,c,-3.0
+rnam_c,N Ribosylnicotinamide C11H15N2O5,C11H15N2O5,c,1.0
+6apa_e,6 Aminopenicillanic acid C8H12N2O3S,C8H12N2O3S,e,
+udpLa4o_c,UDP-4-keto-pyranose,C14H18N2O16P2,c,-2.0
+mmcoa__R_c,(R)-Methylmalonyl-CoA,C25H35N7O19P3S,c,
+udpglcur_p,UDP-D-glucuronate,C15H19N2O18P2,p,-3.0
+cysi__L_c,L Cystine C6H12N2O4S2,C6H12N2O4S2,c,
+galam_p,D Galactosamine C6H13NO5,C6H13NO5,p,
+cysi__L_p,L Cystine C6H12N2O4S2,C6H12N2O4S2,p,
+udpg_p,UDPglucose,C15H22N2O17P2,p,-2.0
+udpLa4n_c,Uridine 5''-diphospho-{beta}-4-deoxy-4-amino-L-arabinose,C14H22N3O15P2,c,-1.0
+galam_e,D Galactosamine C6H13NO5,C6H13NO5,e,
+udpLa4fn_c,Uridine 5''-diphospho-{beta}-4-deoxy-4-formamido-L-arabinose,C15H21N3O16P2,c,-2.0
+tag__D_e,D-Tagatose,C6H12O6,e,
+35dhphaccoa_c,3 5 Dihydroxyphenylacetyl CoA C29H42N7O19P3S,C29H42N7O19P3S,c,
+uLa4n_c,Undecaprenyl phosphate-4-amino-4-deoxy-L-arabinose,C60H100N1O7P1,c,
+um4p_c,"UDP-N-acetylmuramoyl-L-alanyl-D-gamma-glutamyl-meso-2,6-diaminopimelate-D-alanine",C38H56N8O27P2,c,-4.0
+35dhpha_c,3 5 Dihydroxyphenylacetic acid C8H8O4,C8H8O4,c,
+uLa4fn_c,Undecaprenyl phosphate-4-amino-4-formyl-L-arabinose,C61H99N1O8P1,c,-1.0
+LptA_p,Periplasmic lipid A binding protein ,,p,
+uppg3_c,Uroporphyrinogen III,C40H36N4O16,c,-8.0
+enlipidA_p,1' Phosphoethanolamin lipidIVa C70H132N3O26P3,C70H132N3O26P3,p,
+ura_p,Uracil,C4H4N2O2,p,
+oaa_e,Oxaloacetate,C4H2O5,e,-2.0
+urea_p,Urea CH4N2O,CH4N2O,p,
+enlipidA_LptA_p,1' Phosphoethanolamin lipidIVa C70H132N3O26P3,C70H132N3O26P3,p,
+urate_c,Urate C5H4N4O3,C5H4N4O3,c,
+salchs2fe_e,Salmochelin-S2-Fe-III,C42FeH49N3O26,e,
+3ntym_e,3 Nitrotyramine C8H15N2,C8H15N2,e,
+guln__L_e,L-gulonate,C6H11O7,e,
+guln__L_p,L-gulonate,C6H11O7,p,
+trnaval_c,TRNA(Val),R,c,
+valtrna_c,L-Valyl-tRNA(Val),C5H10NOR,c,1.0
+34dhpha_c,3-4-Dihydroxyphenylacetate,C8H8O4,c,
+val__L_p,L-Valine,C5H11NO2,p,
+xan_p,Xanthine,C5H4N4O2,p,
+4izp_c,4-Imidazolone-5-propanoate,C6H7N2O3,c,-1.0
+urcan_c,Urocanate C6H5N2O2,C6H5N2O2,c,-1.0
+4h3npacald_c,4 Hydroxy 3 Nitro Phenylacetaldehyde C8H11NO,C8H11NO,c,
+cysi__L_e,L Cystine C6H12N2O4S2,C6H12N2O4S2,e,
+xyl__D_c,D-Xylose,C5H10O5,c,
+xylu__D_c,D-Xylulose,C5H10O5,c,
+icit_p,Isocitrate,C6H5O7,p,-3.0
+4h3npac_c,4 Hydroxy 3 Nitro Phenylacetic acid C8H10NO2,C8H10NO2,c,
+icit_e,Isocitrate,C6H5O7,e,-3.0
+fe3dhbzs3_e,2-3-dihydroxybenzoylserine trimer-Fe-III,C30FeH29N3O16,e,
+xylu__L_p,L-Xylulose,C5H10O5,p,
+salcn_e,Salicin C13H18O7,C13H18O7,e,
+xyl__D_p,D-Xylose,C5H10O5,p,
+zn2_p,Zinc,Zn,p,2.0
+salchs2_e,Salmochelin-S2,C42H49N3O26,e,
+salcn_p,Salicin C13H18O7,C13H18O7,p,
+4hthr_p,4-Hydroxy-L-threonine,C4H9NO4,p,
+enlipidA_e,1' Phosphoethanolamin lipidIVa C70H132N3O26P3,C70H132N3O26P3,e,
+feroxBfe_e,Ferrioxamine-B-fe,C25H45FeN6O8,e,1.0
+2pg_e,D-Glycerate 2-phosphate,C3H4O7P,e,-3.0
+hphaccoa_c,4 Hydroxyphenylacetyl CoA C29H42N7O18P3S,C29H42N7O18P3S,c,
+drib_e,Deoxyribose C5H10O4,C5H10O4,e,
+2hyoxplac_c,2-Hydroxyphenylacetate,C8H7O3,c,
+fldox_c,Flavodoxin (oxidized) - obsolete,X,c,
+2hphaccoa_c,2 Hydroxyphenylacetyl CoA C29H42N7O18P3S,C29H42N7O18P3S,c,
+fldrd_c,Flavodoxin (reduced) - obsolete,XH2,c,
+pac_e,Phenylacetic acid,C8H7O2,e,
+hmfurn_c,4-hydroxy-5-methyl-3(2H)-furanone,C5H6O3,c,
+drib_p,Deoxyribose C5H10O4,C5H10O4,p,
+acgal6p_c,N Acetyl D galactosamine 6 phosphate C8H16NO9P,C8H16NO9P,c,
+frmd_e,Formamide,CH3NO,e,
+3hphaccoa_c,3 Hydroxyphenylacetyl CoA C29H42N7O18P3S,C29H42N7O18P3S,c,
+tcb_p,Tricarballylate,C6H5O6,p,-3.0
+4hphac_e,4-Hydroxyphenylacetate,C8H7O3,e,-1.0
+3hoxpac_c,3 Hydroxyphenylacetic acid C8H8O3,C8H8O3,c,
+colipaOA_e,Membrane LPS mixture,,e,
+3dhphaccoa_c,2 3 Dihydroxy 2 3 dihydrophenylacetyl CoA C29H40N7O19P3S,C29H40N7O19P3S,c,
+2ameph_e,2-Aminoethylphosphonate,C2H7N1O3P1,e,-1.0
+pac_p,Phenylacetic acid,C8H7O2,p,
+23dhbzs3_c,2-3-dihydroxybenzoylserine trimer,C30H29N3O16,c,
+4abz_e,4-Aminobenzoate,C7H6NO2,e,-1.0
+raffin_e,Raffinose C18H32O16,C18H32O16,e,
+3pg_e,3-Phospho-D-glycerate,C3H4O7P,e,-3.0
+oaa_p,Oxaloacetate,C4H2O5,p,-2.0
+raffin_p,Raffinose C18H32O16,C18H32O16,p,
+tet_p,Tetrathionate,O6S4,p,-2.0
+3pg_p,3-Phospho-D-glycerate,C3H4O7P,p,-3.0
+arab__D_c,D Arabinose C5H10O5,C5H10O5,c,
+acon_C_e,Cis-Aconitate,C6H3O6,e,-3.0
+psd5p_c,Pseudouridine 5  phosphate C9H11N2O9P,C9H13N2O9P,c,-2.0
+arab__D_p,D Arabinose C5H10O5,C5H10O5,p,
+colipa20Oag_e,O-antigen-x20-core-oligosaccharide-lipid-A,C656H1103N2O440P4,e,-11.0
+btnso_c,D-biotin d-sulfoxide,C10H15N2O4S,c,-1.0
+2kmb_c,2-keto-4-methylthiobutyrate,C5H7O3S,c,-1.0
+rbl__D_c,D-Ribulose,C5H10O5,c,
+chitob_e,Chitobiose C16H28N2O11,C16H28N2O11,e,
+remnant1_e,Residual-atoms-of-reaction-DMBZIDSYN,C4H2N2O3,e,
+arab__D_e,D Arabinose C5H10O5,C5H10O5,e,
+tag__D_p,D-Tagatose,C6H12O6,p,
+tag1p__D_c,D-Tagatose-1-phosphate,C6H11O9P,c,-2.0
+2ombz_c,"2-Octaprenyl-6-methoxy-1,4-benzoquinone",,c,
+feroxB_e,Ferrioxamine-B,C25H45N6O8,e,1.0
+tcb_e,Tricarballylate,C6H5O6,e,-3.0
+rnam_e,N Ribosylnicotinamide C11H15N2O5,C11H15N2O5,e,1.0
+acon_C_p,Cis-Aconitate,C6H3O6,p,-3.0
+2ommb_c,"2-Octaprenyl-3-methyl-6-methoxy-1,4-benzoquinone",,c,
+adocblp_c,Adenosylcobalamin-phosphate,C72H99CoN18O20P2,c,-2.0
+tton_e,Trithionate,H2O6S3,e,-2.0
+4hthr_e,4-Hydroxy-L-threonine,C4H9NO4,e,
+36dahx_c,"(3S)-3,6-Diaminohexanoate",,c,
+dxyl_p,1-deoxy-D-xylulose,C5H10O4,p,
+copre2_c,Cobalt-precorrin-2,C42H39CoN4O16,c,-7.0
+airs_e,Aminoimidazole-riboside,C8H13N3O4,e,
+dxyl_e,1-deoxy-D-xylulose,C5H10O4,e,
+chitob_p,Chitobiose C16H28N2O11,C16H28N2O11,p,
+chit6p_c,Chitobiose-6-phosphate,C16H27N2O14P,c,-2.0
+2ameph_p,2-Aminoethylphosphonate,C2H7N1O3P1,p,-1.0
+udcpo4_e,Undecaprenyl diphosphate galactose-rhamnose-mannose-abequose,C79H132O24P2,e,-2.0
+feroxGfe_e,Ferrioxamine-G-fe,C27H46FeN6O10,e,
+salchs2fe_c,Salmochelin-S2-Fe-III,C42FeH49N3O26,c,
+salchs2fe_p,Salmochelin-S2-Fe-III,C42FeH49N3O26,p,
+udcpo5_e,Undecaprenyl diphosphate galactose-rhamnose-mannose-abequose-acetyl,C81H134O25P2,e,-2.0
+2pg_p,D-Glycerate 2-phosphate,C3H4O7P,p,-3.0
+feroxG_e,Ferrioxamine-G,C27H46N6O10,e,
+frmd_p,Formamide,CH3NO,p,
+4hba_c,4-Hydroxy-benzyl alcohol,C7H8O2,c,
+2dhphaccoa_c,"1,2-Dihydroxy-1,2-dihydrophenylacetyl-CoA",,c,
+diact_e,Diacetyl C4H6O2,,e,
+indpyr_c,Indolepyruvate C11H8NO3,,c,
+5aptn_c,5-Aminopentanoate,,c,
+pprdn_c,Piperideine,,c,
+cellb_e,Cellobiose,,e,
+btd_RR_e, R R  2 3 Butanediol C4H10O2,,e,
+rbt_e,Ribitol,,e,
+glutar_c,Glutarate,,c,
+oxptn_c,5-Oxopentanoate,,c,
+bz_e,Benzoate,,e,
+13ppd_e,"1,3-Propanediol",,e,
+glutcoa_c,Glutaryl-CoA mitochondria,,c,
+abt__D_e,D-Arabitol,,e,
+4hphac_c,4-Hydroxyphenylacetate,,c,
+4hphac_p,4-Hydroxyphenylacetate,C8H7O3,p,-1.0
+cdigmp_c,Cyclic diguanosine monophosphate,C20H22N10O14P2,c,
+fe_e,Iron,Fe,e,
+kokdolipidA_e,KO-KDO-LIPID A,C110H196N2O40P2,e,
+galam6p_c,D Galactosamine 6 phosphate C6H14NO8P,C6H14NO8P,c,
+3ntym_p,3 Nitrotyramine C8H15N2,C8H15N2,p,
+4h3npacald_p,4 Hydroxy 3 Nitro Phenylacetaldehyde C8H11NO,C8H11NO,p,
+cellb_p,Cellobiose,C12H22O11,p,
+3hoxpac_e,3 Hydroxyphenylacetic acid C8H8O3,C8H8O3,e,
+peng_p,Penicillin G C16H18N2O4S,C16H18N2O4S,p,
+peng_e,Penicillin G C16H18N2O4S,C16H18N2O4S,e,
+o6a4colipa_e, O6 antigen x4 core oligosaccharide lipid A O225H390N2O120P2,O225H390N2O120P2,e,
+34dhpac_c,"3,4-Dihydroxyphenylacetaldehyde",C8H8O3,c,
+34dhphaccoa_c,3 4 Dihydroxyphenylacetyl CoA C29H42N7O19P3S,C29H42N7O19P3S,c,
+4hoxpacd_c,4-Hydroxyphenylacetaldehyde,C8H8O2,c,
