@@ -1,21 +1,21 @@
 Condition,Type,Metabolite_ID,Original_Name,Cleaned_Name,Shadow_Price
-Fatty Acid Mix,Positive,34dhpha_c,3-4-Dihydroxyphenylacetate,3-4-Dihydroxyphenylacetate,0.9872773536895695
-Fatty Acid Mix,Positive,glutar_c,Glutarate,Glutarate,0.9864291772688742
-Fatty Acid Mix,Positive,34dhpac_c,"3,4-Dihydroxyphenylacetaldehyde","3,4-Dihydroxyphenylacetaldehyde",0.9770992366412228
-Fatty Acid Mix,Positive,2hyoxplac_c,2-Hydroxyphenylacetate,2-Hydroxyphenylacetate,0.9770992366412228
+Fatty Acid Mix,Positive,34dhpha_c,3-4-Dihydroxyphenylacetate,3-4-Dihydroxyphenylacetate,0.9872773536895678
+Fatty Acid Mix,Positive,glutar_c,Glutarate,Glutarate,0.9864291772688725
+Fatty Acid Mix,Positive,34dhpac_c,"3,4-Dihydroxyphenylacetaldehyde","3,4-Dihydroxyphenylacetaldehyde",0.977099236641223
+Fatty Acid Mix,Positive,2hyoxplac_c,2-Hydroxyphenylacetate,2-Hydroxyphenylacetate,0.977099236641223
 Fatty Acid Mix,Positive,oxptn_c,5-Oxopentanoate,5-Oxopentanoate,0.9762510602205279
-Fatty Acid Mix,Negative,murein5p5p5p_p,"Three linked disacharide pentapeptide murein units (uncrosslinked, middle of chain)",Three linked disacharide pentapeptide murein units,-2.3256997455470234
-Fatty Acid Mix,Negative,murein5px4px4p_p,Three disacharide linked murein units (pentapeptide crosslinked tetrapeptide (A2pm->D-ala) tetrapeptide corsslinked tetrapeptide (A2pm->D-ala)) (middle of chain),Three disacharide linked murein units tetrapept...,-2.2188295165393948
-Fatty Acid Mix,Negative,murein4px4px4p_p,Three disacharide linked murein units (tetrapeptide crosslinked tetrapeptide (A2pm->D-ala) & tetrapeptide corsslinked tetrapeptide (A2pm->D-ala)) (middle of chain),Three disacharide linked murein units & tetrape...,-2.14843087362167
-Fatty Acid Mix,Negative,murein4px4p4p_p,"Three disacharide linked murein units (tetrapeptide crosslinked tetrapeptide (A2pm->D-ala), one uncrosslinked tetrapaptide) (middle of chain)","Three disacharide linked murein units , one unc...",-2.1314673452077595
-Fatty Acid Mix,Negative,murein5p5p_p,"Two linked disacharide pentapeptide murein units (uncrosslinked, middle of chain)",Two linked disacharide pentapeptide murein units,-1.5504664970313489
-Glucose Control,Positive,34dhpha_c,3-4-Dihydroxyphenylacetate,3-4-Dihydroxyphenylacetate,0.9471383147853744
-Glucose Control,Positive,glutar_c,Glutarate,Glutarate,0.9411764705882358
-Glucose Control,Positive,2hyoxplac_c,2-Hydroxyphenylacetate,2-Hydroxyphenylacetate,0.9352146263910975
-Glucose Control,Positive,34dhpac_c,"3,4-Dihydroxyphenylacetaldehyde","3,4-Dihydroxyphenylacetaldehyde",0.9352146263910975
-Glucose Control,Positive,oxptn_c,5-Oxopentanoate,5-Oxopentanoate,0.9292527821939593
-Glucose Control,Negative,murein5p5p5p_p,"Three linked disacharide pentapeptide murein units (uncrosslinked, middle of chain)",Three linked disacharide pentapeptide murein units,-3.2372813990460987
-Glucose Control,Negative,murein5px4px4p_p,Three disacharide linked murein units (pentapeptide crosslinked tetrapeptide (A2pm->D-ala) tetrapeptide corsslinked tetrapeptide (A2pm->D-ala)) (middle of chain),Three disacharide linked murein units tetrapept...,-3.0457074721780546
-Glucose Control,Negative,murein4px4px4p_p,Three disacharide linked murein units (tetrapeptide crosslinked tetrapeptide (A2pm->D-ala) & tetrapeptide corsslinked tetrapeptide (A2pm->D-ala)) (middle of chain),Three disacharide linked murein units & tetrape...,-2.949920508744033
-Glucose Control,Negative,murein4px4p4p_p,"Three disacharide linked murein units (tetrapeptide crosslinked tetrapeptide (A2pm->D-ala), one uncrosslinked tetrapaptide) (middle of chain)","Three disacharide linked murein units , one unc...",-2.9499205087440328
-Glucose Control,Negative,clpn181_p,"Cardiolipin (tetraoctadec-11-enoyl, n-C18:1)",Cardiolipin,-2.756756756756737
+Fatty Acid Mix,Negative,murein5p5p5p_p,"Three linked disacharide pentapeptide murein units (uncrosslinked, middle of chain)",Three linked disacharide pentapeptide murein units,-2.3918575063613003
+Fatty Acid Mix,Negative,murein5px4px4p_p,Three disacharide linked murein units (pentapeptide crosslinked tetrapeptide (A2pm->D-ala) tetrapeptide corsslinked tetrapeptide (A2pm->D-ala)) (middle of chain),Three disacharide linked murein units tetrapept...,-2.284987277353668
+Fatty Acid Mix,Negative,murein4px4px4p_p,Three disacharide linked murein units (tetrapeptide crosslinked tetrapeptide (A2pm->D-ala) & tetrapeptide corsslinked tetrapeptide (A2pm->D-ala)) (middle of chain),Three disacharide linked murein units & tetrape...,-2.212892281594551
+Fatty Acid Mix,Negative,murein4px4p4p_p,"Three disacharide linked murein units (tetrapeptide crosslinked tetrapeptide (A2pm->D-ala), one uncrosslinked tetrapaptide) (middle of chain)","Three disacharide linked murein units , one unc...",-2.1959287531806404
+Fatty Acid Mix,Negative,murein5p5p_p,"Two linked disacharide pentapeptide murein units (uncrosslinked, middle of chain)",Two linked disacharide pentapeptide murein units,-1.5945716709075335
+Glucose Control,Positive,dtdp4d6dm_c,DTDP-4-dehydro-6-deoxy-L-mannose,DTDP-4-dehydro-6-deoxy-L-mannose,0.967806041335449
+Glucose Control,Positive,dtdprmn_c,DTDP-L-rhamnose,DTDP-L-rhamnose,0.9507154213036527
+Glucose Control,Positive,34dhpha_c,3-4-Dihydroxyphenylacetate,3-4-Dihydroxyphenylacetate,0.9471383147853738
+Glucose Control,Positive,glutar_c,Glutarate,Glutarate,0.9411764705882354
+Glucose Control,Positive,2hyoxplac_c,2-Hydroxyphenylacetate,2-Hydroxyphenylacetate,0.9352146263910972
+Glucose Control,Negative,kdo2lipid4L_c,KDO(2)-lipid IV(A) with laurate,KDO-lipid IV with laurate,-3.8439984101748563
+Glucose Control,Negative,clpn180_p,"Cardiolipin (tetraoctadecanoyl, n-C18:0)",Cardiolipin,-3.5715421303656427
+Glucose Control,Negative,clpn181_p,"Cardiolipin (tetraoctadec-11-enoyl, n-C18:1)",Cardiolipin,-3.535771065182816
+Glucose Control,Negative,kdo2lipid4_e,KDO(2)-lipid IV(A),KDO-lipid IV,-3.3449920508743833
+Glucose Control,Negative,kdo2lipid4_p,KDO(2)-lipid IV(A),KDO-lipid IV,-3.337042925278199

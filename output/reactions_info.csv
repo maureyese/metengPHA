@@ -18,7 +18,7 @@ DM_amob_c,Sink needed to allow S-Adenosyl-4-methylthio-2-oxobutanoate to leave s
 DM_mththf_c,"Sink needed to allow (2R,4S)-2-methyl-2,3,3,4-tetrahydroxytetrahydrofuran to leave system",mththf_c --> ,0.0,1000.0,{'c'},
 DM_oxam_c,Sink needed to allow oxamate to leave system,oxam_c --> ,0.0,1000.0,{'c'},
 EX_acgal1p_e,N-Acetyl-D-galactosamine 1-phosphate exchange,acgal1p_e --> ,0.0,1000.0,{'e'},
-BIOMASS_Ec_iJO1366_WT_53p95M,E. coli biomass objective function (iJO1366) - WT - with 53.95 GAM estimate,0.000223 10fthf_c + 0.000223 2dmmql8_c + 2.5e-05 2fe2s_c + 0.000248 4fe4s_c + 0.000223 5mthf_c + 0.000279 accoa_c + 0.000223 adocbl_c + 0.499149 ala__L_c + 0.000223 amet_c + 0.28742 arg__L_c + 0.234232 asn__L_c + 0.234232 asp__L_c + 54.119975 atp_c + 0.000116 bmocogdp_c + 2e-06 btn_c + 0.004952 ca2_c + 0.000223 chor_c + 0.004952 cl_c + 0.002944 clpn160_p + 0.00229 clpn161_p + 0.00118 clpn181_p + 0.000168 coa_c + 2.4e-05 cobalt2_c + 0.008151 colipa_e + 0.129799 ctp_c + 0.000674 cu2_c + 0.088988 cys__L_c + 0.024805 datp_c + 0.025612 dctp_c + 0.025612 dgtp_c + 0.024805 dttp_c + 0.000223 enter_c + 0.000223 fad_c + 0.006388 fe2_c + 0.007428 fe3_c + 0.255712 gln__L_c + 0.255712 glu__L_c + 0.595297 gly_c + 0.154187 glycogen_c + 0.000223 gthrd_c + 0.209121 gtp_c + 48.752916 h2o_c + 0.000223 hemeO_c + 0.092056 his__L_c + 0.282306 ile__L_c + 0.18569 k_c + 0.437778 leu__L_c + 3e-06 lipopb_c + 0.333448 lys__L_c + 3.1e-05 malcoa_c + 0.149336 met__L_c + 0.008253 mg2_c + 0.000223 mlthf_c + 0.000658 mn2_c + 7e-06 mobd_c + 7e-06 mococdp_c + 7e-06 mocogdp_c + 0.000223 mql8_c + 0.001345 murein3p3p_p + 0.000605 murein3px4p_p + 0.005381 murein4p4p_p + 0.005448 murein4px4p_p + 0.000673 murein4px4px4p_p + 0.001787 nad_c + 4.5e-05 nadh_c + 0.000112 nadp_c + 0.000335 nadph_c + 0.012379 nh4_c + 0.000307 ni2_c + 0.012366 pe160_c + 0.031798 pe160_p + 0.009618 pe161_c + 0.024732 pe161_p + 0.004957 pe181_c + 0.012747 pe181_p + 0.005707 pg160_c + 0.004892 pg160_p + 0.004439 pg161_c + 0.003805 pg161_p + 0.002288 pg181_c + 0.001961 pg181_p + 0.180021 phe__L_c + 0.000223 pheme_c + 0.214798 pro__L_c + 0.03327 ptrc_c + 0.000223 pydx5p_c + 0.000223 q8h2_c + 0.000223 ribflv_c + 0.209684 ser__L_c + 0.000223 sheme_c + 0.004126 so4_c + 0.006744 spmd_c + 9.8e-05 succoa_c + 0.000223 thf_c + 0.000223 thmpp_c + 0.246506 thr__L_c + 0.055234 trp__L_c + 0.133993 tyr__L_c + 5.5e-05 udcpdp_c + 0.140101 utp_c + 0.411184 val__L_c + 0.000324 zn2_c --> 53.95 adp_c + 53.95 h_c + 53.945874 pi_c + 0.749831 ppi_c,0.0,1000.0,"{'p', 'e', 'c'}",
+BIOMASS_Ec_iJO1366_WT_53p95M,E. coli biomass objective function (iJO1366) - WT - with 53.95 GAM estimate,0.000223 10fthf_c + 0.000223 2dmmql8_c + 2.5e-05 2fe2s_c + 0.000248 4fe4s_c + 0.000223 5mthf_c + 0.000279 accoa_c + 0.000223 adocbl_c + 0.499149 ala__L_c + 0.000223 amet_c + 0.28742 arg__L_c + 0.234232 asn__L_c + 0.234232 asp__L_c + 54.119975 atp_c + 0.000116 bmocogdp_c + 2e-06 btn_c + 0.004952 ca2_c + 0.000223 chor_c + 0.004952 cl_c + 0.002944 clpn160_p + 0.00229 clpn161_p + 0.00118 clpn181_p + 0.000168 coa_c + 2.4e-05 cobalt2_c + 0.008151 colipa_e + 0.129799 ctp_c + 0.000674 cu2_c + 0.088988 cys__L_c + 0.024805 datp_c + 0.025612 dctp_c + 0.025612 dgtp_c + 0.024805 dttp_c + 0.000223 enter_c + 0.000223 fad_c + 0.006388 fe2_c + 0.007428 fe3_c + 0.255712 gln__L_c + 0.255712 glu__L_c + 0.595297 gly_c + 0.154187 glycogen_c + 0.000223 gthrd_c + 0.209121 gtp_c + 48.752916 h2o_c + 0.000223 hemeO_c + 0.092056 his__L_c + 0.282306 ile__L_c + 0.18569 k_c + 0.437778 leu__L_c + 3e-06 lipopb_c + 0.333448 lys__L_c + 3.1e-05 malcoa_c + 0.149336 met__L_c + 0.008253 mg2_c + 0.000223 mlthf_c + 0.000658 mn2_c + 7e-06 mobd_c + 7e-06 mococdp_c + 7e-06 mocogdp_c + 0.000223 mql8_c + 0.001345 murein3p3p_p + 0.000605 murein3px4p_p + 0.005381 murein4p4p_p + 0.005448 murein4px4p_p + 0.000673 murein4px4px4p_p + 0.001787 nad_c + 4.5e-05 nadh_c + 0.000112 nadp_c + 0.000335 nadph_c + 0.012379 nh4_c + 0.000307 ni2_c + 0.012366 pe160_c + 0.031798 pe160_p + 0.009618 pe161_c + 0.024732 pe161_p + 0.004957 pe181_c + 0.012747 pe181_p + 0.005707 pg160_c + 0.004892 pg160_p + 0.004439 pg161_c + 0.003805 pg161_p + 0.002288 pg181_c + 0.001961 pg181_p + 0.180021 phe__L_c + 0.000223 pheme_c + 0.214798 pro__L_c + 0.03327 ptrc_c + 0.000223 pydx5p_c + 0.000223 q8h2_c + 0.000223 ribflv_c + 0.209684 ser__L_c + 0.000223 sheme_c + 0.004126 so4_c + 0.006744 spmd_c + 9.8e-05 succoa_c + 0.000223 thf_c + 0.000223 thmpp_c + 0.246506 thr__L_c + 0.055234 trp__L_c + 0.133993 tyr__L_c + 5.5e-05 udcpdp_c + 0.140101 utp_c + 0.411184 val__L_c + 0.000324 zn2_c --> 53.95 adp_c + 53.95 h_c + 53.945874 pi_c + 0.749831 ppi_c,0.0,1000.0,"{'e', 'p', 'c'}",
 BIOMASS_Ec_iJO1366_core_53p95M,E. coli biomass objective function (iJO1366) - core - with 53.95 GAM estimate,0.000223 10fthf_c + 2.6e-05 2fe2s_c + 0.000223 2ohph_c + 0.00026 4fe4s_c + 0.513689 ala__L_c + 0.000223 amet_c + 0.295792 arg__L_c + 0.241055 asn__L_c + 0.241055 asp__L_c + 54.124831 atp_c + 0.000122 bmocogdp_c + 2e-06 btn_c + 0.005205 ca2_c + 0.005205 cl_c + 0.000576 coa_c + 2.5e-05 cobalt2_c + 0.133508 ctp_c + 0.000709 cu2_c + 0.09158 cys__L_c + 0.026166 datp_c + 0.027017 dctp_c + 0.027017 dgtp_c + 0.026166 dttp_c + 0.000223 fad_c + 0.006715 fe2_c + 0.007808 fe3_c + 0.26316 gln__L_c + 0.26316 glu__L_c + 0.612638 gly_c + 0.215096 gtp_c + 48.601527 h2o_c + 0.094738 his__L_c + 0.290529 ile__L_c + 0.195193 k_c + 0.019456 kdo2lipid4_e + 0.450531 leu__L_c + 0.343161 lys__L_c + 0.153686 met__L_c + 0.008675 mg2_c + 0.000223 mlthf_c + 0.000691 mn2_c + 7e-06 mobd_c + 0.013894 murein5px4p_p + 0.001831 nad_c + 0.000447 nadp_c + 0.013013 nh4_c + 0.000323 ni2_c + 0.017868 pe160_c + 0.045946 pe160_p + 0.054154 pe161_c + 0.02106 pe161_p + 0.185265 phe__L_c + 0.000223 pheme_c + 0.221055 pro__L_c + 0.000223 pydx5p_c + 0.000223 ribflv_c + 0.215792 ser__L_c + 0.000223 sheme_c + 0.004338 so4_c + 0.000223 thf_c + 0.000223 thmpp_c + 0.253687 thr__L_c + 0.056843 trp__L_c + 0.137896 tyr__L_c + 5.5e-05 udcpdp_c + 0.144104 utp_c + 0.423162 val__L_c + 0.000341 zn2_c --> 53.95 adp_c + 53.95 h_c + 53.945662 pi_c + 0.773903 ppi_c,0.0,1000.0,"{'e', 'p', 'c'}",
 EX_acgam_e,N-Acetyl-D-glucosamine exchange,acgam_e --> ,0.0,1000.0,{'e'},
 EX_eca4colipa_e,(enterobacterial common antigen)x4 core oligosaccharide lipid A exchange,eca4colipa_e --> ,0.0,1000.0,{'e'},
@@ -436,7 +436,7 @@ EX_cu2_e,Cu2+ exchange,cu2_e <=> ,-1000.0,1000.0,{'e'},
 3OAS160,3-oxoacyl-[acyl-carrier-protein] synthase (n-C16:0),h_c + malACP_c + myrsACP_c --> 3opalmACP_c + ACP_c + co2_c,0.0,1000.0,{'c'},Y7U_RS12165 or Y7U_RS05715
 3OAS161,3-oxoacyl-[acyl-carrier-protein] synthase (n-C16:1),h_c + malACP_c + tdeACP_c --> 3ocpalm9eACP_c + ACP_c + co2_c,0.0,1000.0,{'c'},Y7U_RS12165
 ACGS,N-acetylglutamate synthase,accoa_c + glu__L_c --> acglu_c + coa_c + h_c,0.0,1000.0,{'c'},Y7U_RS14640
-ACMANAptspp,N-acetyl-D-mannosamine transport via PTS  (periplasm),acmana_p + pep_c --> acmanap_c + pyr_c,0.0,1000.0,"{'c', 'p'}",Y7U_RS09525 and Y7U_RS09530 and Y7U_RS09535 and Y7U_RS12640 and Y7U_RS12645
+ACMANAptspp,N-acetyl-D-mannosamine transport via PTS  (periplasm),acmana_p + pep_c --> acmanap_c + pyr_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS09525 and Y7U_RS09530 and Y7U_RS09535 and Y7U_RS12640 and Y7U_RS12645
 ACLS,Acetolactate synthase,h_c + 2.0 pyr_c --> alac__S_c + co2_c,0.0,1000.0,{'c'},(Y7U_RS18750 and Y7U_RS18745) or (Y7U_RS00395 and Y7U_RS00400)
 ACHBS,2-aceto-2-hydroxybutanoate synthase,2obut_c + h_c + pyr_c --> 2ahbut_c + co2_c,0.0,1000.0,{'c'},(Y7U_RS18750 and Y7U_RS18745) or (Y7U_RS00395 and Y7U_RS00400)
 3OAS180,3-oxoacyl-[acyl-carrier-protein] synthase (n-C18:0),h_c + malACP_c + palmACP_c --> 3ooctdACP_c + ACP_c + co2_c,0.0,1000.0,{'c'},Y7U_RS05715 or Y7U_RS12165
@@ -487,7 +487,7 @@ EX_dad_2_e,Deoxyadenosine exchange,dad_2_e --> ,0.0,1000.0,{'e'},
 ALCD2x,Alcohol dehydrogenase (ethanol),etoh_c + nad_c <=> acald_c + h_c + nadh_c,-1000.0,1000.0,{'c'},Y7U_RS07765 or Y7U_RS06480 or Y7U_RS01835
 AGM4PH,"N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl-tetrapeptide beta -1,4-N-acetylglucosaminidase",anhgm4p_c + h2o_c --> acgam_c + anhm4p_c,0.0,1000.0,{'c'},Y7U_RS05775
 ACODA,Acetylornithine deacetylase,acorn_c + h2o_c --> ac_c + orn_c,0.0,1000.0,{'c'},Y7U_RS17245
-ACOLIPAabctex,Arabinose modified core oligosaccharide lipid A transport via ABC system (periplasm to extracellular),acolipa_p + atp_c + h2o_c --> acolipa_e + adp_c + h_c + pi_c,0.0,1000.0,"{'e', 'c', 'p'}",Y7U_RS16575 and Y7U_RS16580 and Y7U_RS16570 and Y7U_RS22150 and Y7U_RS22155
+ACOLIPAabctex,Arabinose modified core oligosaccharide lipid A transport via ABC system (periplasm to extracellular),acolipa_p + atp_c + h2o_c --> acolipa_e + adp_c + h_c + pi_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS16575 and Y7U_RS16580 and Y7U_RS16570 and Y7U_RS22150 and Y7U_RS22155
 ACOTA,Acetylornithine transaminase,acorn_c + akg_c <=> acg5sa_c + glu__L_c,-1000.0,1000.0,{'c'},Y7U_RS09160 or Y7U_RS20400
 ACPPAT120,Acyl-(acyl carrier protein):phosphate acyltransferase (C12:0),ddcaACP_c + h_c + pi_c --> ACP_c + ddcap_c,0.0,1000.0,{'c'},Y7U_RS05710 and Y7U_RS05690
 AGMH,"N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl beta -1,4-N-acetylglucosaminidase",anhgm_c + h2o_c --> acgam_c + anhm_c,0.0,1000.0,{'c'},Y7U_RS05775
@@ -542,7 +542,7 @@ ALATRS,Alanyl-tRNA synthetase,ala__L_c + atp_c + trnaala_c --> alatrna_c + amp_c
 ALAR,Alanine racemase,ala__L_c <=> ala__D_c,-1000.0,1000.0,{'c'},Y7U_RS06205 or Y7U_RS21070
 ADOCBLabcpp,Adenosylcobalamin transport via ABC system (periplasm),adocbl_p + atp_c + h2o_c --> adocbl_c + adp_c + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS08970 and Y7U_RS08960 and Y7U_RS00805
 ADPT,Adenine phosphoribosyltransferase,ade_c + prpp_c --> amp_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS02415
-ADOCBLtonex,Adenosylcobalimin transport via ton system (extermal),adocbl_e + h_p --> adocbl_p + h_c,0.0,1000.0,"{'e', 'c', 'p'}",Y7U_RS17200 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
+ADOCBLtonex,Adenosylcobalimin transport via ton system (extermal),adocbl_e + h_p --> adocbl_p + h_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS17200 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
 ADPRDP,ADPribose diphosphatase,adprib_c + h2o_c --> amp_c + 2.0 h_c + r5p_c,0.0,1000.0,{'c'},Y7U_RS20215 or Y7U_RS15730
 ALATA_L,L-alanine transaminase,akg_c + ala__L_c <=> glu__L_c + pyr_c,-1000.0,1000.0,{'c'},Y7U_RS11995 or Y7U_RS12450
 ALATA_D2,D-alanine transaminase,ala__D_c + pydx5p_c --> pyam5p_c + pyr_c,0.0,1000.0,{'c'},Y7U_RS13295 or Y7U_RS04520
@@ -588,8 +588,8 @@ ASNabcpp,L-asparagine transport via ABC system (periplasm),asn__L_p + atp_c + h2
 ARBTNR2,Aerobactin reductase,2.0 arbtn_fe3_c + fmnh2_c --> 2.0 arbtn_c + 2.0 fe2_c + fmn_c + 2.0 h_c,0.0,1000.0,{'c'},
 ARBTNR3,Aerobactin reductase,2.0 arbtn_fe3_c + rbflvrd_c --> 2.0 arbtn_c + 2.0 fe2_c + 2.0 h_c + ribflv_c,0.0,1000.0,{'c'},
 ARBTNexs,Aerobactin Fe-loading reaction (spontaneous),arbtn_e + fe3_e --> arbtn_fe3_e,0.0,1000.0,{'e'},s0001
-ARBTNtex,Aerobactin secretion (to extracellular),arbtn_p + h_p --> arbtn_e + h_c,0.0,1000.0,"{'e', 'c', 'p'}",
-ARBTNtonex,Aerobactin transport via ton system (extracellular),arbtn_fe3_e + h_p --> arbtn_fe3_p + h_c,0.0,1000.0,"{'e', 'c', 'p'}",
+ARBTNtex,Aerobactin secretion (to extracellular),arbtn_p + h_p --> arbtn_e + h_c,0.0,1000.0,"{'e', 'p', 'c'}",
+ARBTNtonex,Aerobactin transport via ton system (extracellular),arbtn_fe3_e + h_p --> arbtn_fe3_p + h_c,0.0,1000.0,"{'e', 'p', 'c'}",
 ARBTNtpp,Aerobactin secretion (to periplasm),arbtn_c + h_p --> arbtn_p + h_c,0.0,1000.0,"{'p', 'c'}",
 ASPt2pp_copy2,L-aspartate transport in via proton symport (periplasm),asp__L_p + h_p <=> asp__L_c + h_c,-1000.0,1000.0,"{'p', 'c'}",
 ATPHs,ATP amine hydrolysis (spontaneous),atp_c + h2o_c + h_c --> itp_c + nh4_c,0.0,1000.0,{'c'},s0001
@@ -704,7 +704,7 @@ CYSDabcpp,D-cysteine uptake via ABC system (periplasm),atp_c + cys__D_p + h2o_c 
 CLPNH160pp,"Cardiolipin hydrolase (periplasm, n-C16:0)",clpn160_p + h2o_p --> h_p + pa160_p + pg160_p,0.0,1000.0,{'p'},
 CYSabcpp,L-cysteine uptake via ABC system (periplasm),atp_c + cys__L_p + h2o_c --> adp_c + cys__L_c + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",
 CLPNH161pp,"Cardiolipin hydrolase (periplasm, n-C16:1)",clpn161_p + h2o_p --> h_p + pa161_p + pg161_p,0.0,1000.0,{'p'},
-CBL1tonex,Cob(1)alamin transport via ton system (extermal),cbl1_e + h_p --> cbl1_p + h_c,0.0,1000.0,"{'e', 'c', 'p'}",Y7U_RS17200 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
+CBL1tonex,Cob(1)alamin transport via ton system (extermal),cbl1_e + h_p --> cbl1_p + h_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS17200 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
 CLPNH180pp,"Cardiolipin hydrolase (periplasm, n-C18:0)",clpn180_p + h2o_p --> h_p + pa180_p + pg180_p,0.0,1000.0,{'p'},
 CLPNH181pp,"Cardiolipin hydrolase (periplasm, n-C18:1)",clpn181_p + h2o_p --> h_p + pa181_p + pg181_p,0.0,1000.0,{'p'},
 CUt3,Copper transport out via proton antiport,cu_c + h_e --> cu_e + h_c,0.0,1000.0,"{'e', 'c'}",Y7U_RS02965 and Y7U_RS02970 and Y7U_RS02975 and Y7U_RS02980
@@ -720,7 +720,7 @@ CTBTCAL2,Crotonobetaine-CoA Ligase,atp_c + coa_c + ctbt_c --> adp_c + ctbtcoa_c 
 CPGNR1,Coprogen(Fe(III)) reductase,2.0 cpgn_c + fadh2_c --> 2.0 cpgn_un_c + fad_c + 2.0 fe2_c + 2.0 h_c,0.0,1000.0,{'c'},
 CPGNR2,Coprogen(Fe(III)) reductase,2.0 cpgn_c + fmnh2_c --> 2.0 cpgn_un_c + 2.0 fe2_c + fmn_c + 2.0 h_c,0.0,1000.0,{'c'},
 CPGNR3,Coprogen(Fe(III)) reductase,2.0 cpgn_c + rbflvrd_c --> 2.0 cpgn_un_c + 2.0 fe2_c + 2.0 h_c + ribflv_c,0.0,1000.0,{'c'},
-CPGNUtex,Coprogen unloaded secretion (extracellular),cpgn_un_p + h_p --> cpgn_un_e + h_c,0.0,1000.0,"{'e', 'c', 'p'}",
+CPGNUtex,Coprogen unloaded secretion (extracellular),cpgn_un_p + h_p --> cpgn_un_e + h_c,0.0,1000.0,"{'e', 'p', 'c'}",
 CTBTabcpp,Crotonobetaine transport via ABC system (periplasm),atp_c + ctbt_p + h2o_c --> adp_c + ctbt_c + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS13920 and Y7U_RS13925 and Y7U_RS13930
 BWCOS,Tungsten bispterin cofactor synthase,mptamp_c + wco_c --> amp_c + bwco_c + cu2_c,0.0,1000.0,{'c'},Y7U_RS04300
 CRNDabcpp,D-carnitine transport via ABC system (periplasm),atp_c + crn__D_p + h2o_c --> adp_c + crn__D_c + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS13920 and Y7U_RS13925 and Y7U_RS13930
@@ -733,7 +733,7 @@ COLIPAabctex,Core oligosaccharide lipid A transport via ABC system (periplasm to
 CRNt2rpp,L-carnitine outward transport (H+ antiport),crn_p + h_p <=> crn_c + h_c,-1000.0,1000.0,"{'p', 'c'}",Y7U_RS21375
 CLIPAabctex,Cold lipid A transport via ABC system (periplasm to extracellular),atp_c + h2o_c + lipa_cold_p --> adp_c + h_c + lipa_cold_e + pi_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS16575 and Y7U_RS16580 and Y7U_RS16570 and Y7U_RS22150 and Y7U_RS22155
 CTBTt2rpp,Cronobetaine outward transport (H+ antiport),ctbt_p + h_p <=> ctbt_c + h_c,-1000.0,1000.0,"{'p', 'c'}",Y7U_RS21375
-CBItonex,Cobinamide transport via ton system (extermal),cbi_e + h_p --> cbi_p + h_c,0.0,1000.0,"{'e', 'c', 'p'}",Y7U_RS17200 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
+CBItonex,Cobinamide transport via ton system (extermal),cbi_e + h_p --> cbi_p + h_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS17200 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
 COBALT2abcpp,Cobalt (Co+2) ABC transporter (periplasm),atp_c + cobalt2_c + h2o_c --> adp_c + cobalt2_p + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS19855
 CPGNabcpp,Coprogen transport via ABC system (periplasm),atp_c + cpgn_p + h2o_c --> adp_c + cpgn_c + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS00780 and Y7U_RS00770 and Y7U_RS00775
 CA2t3pp,Calcium (Ca+2) transport out via proton antiport (periplasm),ca2_c + h_p --> ca2_p + h_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS06355
@@ -777,7 +777,7 @@ CBLAT,Cob(I)alamin adenosyltransferase,atp_c + cbl1_c + h_c <=> adocbl_c + pppi_
 DAGK140,Diacylglycerol kinase (n-C14:0),12dgr140_c + atp_c --> adp_c + h_c + pa140_c,0.0,1000.0,{'c'},Y7U_RS21015
 DAGK161,Diacylglycerol kinase (n-C16:1),12dgr161_c + atp_c --> adp_c + h_c + pa161_c,0.0,1000.0,{'c'},Y7U_RS21015
 DMQMT,3-Dimethylubiquinonol 3-methyltransferase,2omhmbl_c + amet_c --> ahcys_c + h_c + q8h2_c,0.0,1000.0,{'c'},Y7U_RS11685
-DOXRBCNtpp,Doxorubicin transport via TolC system,doxrbcn_p + h_p --> doxrbcn_e + h_c,0.0,1000.0,"{'e', 'c', 'p'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
+DOXRBCNtpp,Doxorubicin transport via TolC system,doxrbcn_p + h_p --> doxrbcn_e + h_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
 DHPPD,"2,3-dihydroxyphenylpropionate dehydrogenase",cechddd_c + nad_c --> dhpppn_c + h_c + nadh_c,0.0,1000.0,{'c'},Y7U_RS13245
 DHCINDO,"2,3-dihydroxycinnamate 1,2-dioxygenase",dhcinnm_c + o2_c --> h_c + hkntd_c,0.0,1000.0,{'c'},Y7U_RS01795
 DHDPRy,Dihydrodipicolinate reductase (NADPH),23dhdp_c + h_c + nadph_c --> nadp_c + thdp_c,0.0,1000.0,{'c'},Y7U_RS00150
@@ -788,15 +788,15 @@ DAGK181,Diacylglycerol kinase (n-C18:1),12dgr181_c + atp_c --> adp_c + h_c + pa1
 DAPAL,"2,3-diaminopropionate amonnia lyase",23dappa_c + h2o_c --> 2.0 nh4_c + pyr_c,0.0,1000.0,{'c'},Y7U_RS14915
 DAPDC,Diaminopimelate decarboxylase,26dap__M_c + h_c --> co2_c + lys__L_c,0.0,1000.0,{'c'},Y7U_RS14750
 DAPE,Diaminopimelate epimerase,26dap_LL_c <=> 26dap__M_c,-1000.0,1000.0,{'c'},Y7U_RS18010
-DSBAO1,DsbA protein reoxidation reaction (aerobic),dsbard_p + q8_c --> dsbaox_p + q8h2_c,0.0,1000.0,"{'c', 'p'}",Y7U_RS17765 and Y7U_RS06180
+DSBAO1,DsbA protein reoxidation reaction (aerobic),dsbard_p + q8_c --> dsbaox_p + q8h2_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS17765 and Y7U_RS06180
 DMSOR1,Dimethyl sulfoxide reductase (Menaquinol 8),dmso_c + mql8_c --> dms_c + h2o_c + mqn8_c,0.0,1000.0,{'c'},Y7U_RS08320 and Y7U_RS08325 and Y7U_RS08330 and Y7U_RS08335
 DASYN120,CDP-diacylglycerol synthetase (n-C12:0),ctp_c + h_c + pa120_c --> cdpdddecg_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS00885
-DSBAO2,DsbA protein reoxidation reaction (anaerobic),dsbard_p + mqn8_c --> dsbaox_p + mql8_c,0.0,1000.0,"{'c', 'p'}",Y7U_RS17765 and Y7U_RS06180
+DSBAO2,DsbA protein reoxidation reaction (anaerobic),dsbard_p + mqn8_c --> dsbaox_p + mql8_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS17765 and Y7U_RS06180
 CAT,Catalase,2.0 h2o2_c --> 2.0 h2o_c + o2_c,0.0,0.0,{'c'},Y7U_RS09075 or Y7U_RS17325
 DSBCGT,DsbC:glutathione thiotransferase,dsbcox_p + 2.0 gthrd_p --> dsbcrd_p + gthox_p,0.0,1000.0,{'p'},Y7U_RS15030
 DASYN140,CDP-diacylglycerol synthetase (n-C14:0),ctp_c + h_c + pa140_c --> cdpdtdecg_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS00885
 DASYN141,CDP-diacylglycerol synthetase (n-C14:1),ctp_c + h_c + pa141_c --> cdpdtdec7eg_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS00885
-DMSOR1pp,Dimethyl sulfoxide reductase (Menaquinol 8) (periplasm),dmso_p + mql8_c --> dms_p + h2o_p + mqn8_c,0.0,1000.0,"{'c', 'p'}",Y7U_RS09830 and Y7U_RS09835
+DMSOR1pp,Dimethyl sulfoxide reductase (Menaquinol 8) (periplasm),dmso_p + mql8_c --> dms_p + h2o_p + mqn8_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS09830 and Y7U_RS09835
 CAt6pp,Calcium / sodium antiporter (1:1),ca2_c + na1_p <=> ca2_p + na1_c,-1000.0,1000.0,"{'p', 'c'}",Y7U_RS16555
 DMSOR2pp,Dimethyl sulfoxide reductase (Demethylmenaquinol 8) (periplasm),2dmmql8_c + dmso_p --> 2dmmq8_c + dms_p + h2o_p,0.0,1000.0,"{'p', 'c'}",Y7U_RS09830 and Y7U_RS09835
 DNTPPA,Dihydroneopterin triphosphate pyrophosphatase,ahdt_c + h2o_c --> dhpmp_c + h_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS00505 or Y7U_RS09795
@@ -893,14 +893,14 @@ FCLK,L-fuculokinase,atp_c + fcl__L_c --> adp_c + fc1p_c + h_c,0.0,1000.0,{'c'},Y
 FE3HOXR2,Fe(III)hydroxamate reductase,2.0 fe3hox_c + fmnh2_c --> 2.0 fe2_c + 2.0 fe3hox_un_c + fmn_c + 2.0 h_c,0.0,1000.0,{'c'},
 CDAPPA180,CDP-Diacylglycerol pyrophostatase (n-C18:0),cdpdodecg_c + h2o_c --> cmp_c + 2.0 h_c + pa180_c,0.0,1000.0,{'c'},Y7U_RS17450
 FE3HOXR3,Fe(III)hydroxamate reductase,2.0 fe3hox_c + rbflvrd_c --> 2.0 fe2_c + 2.0 fe3hox_un_c + 2.0 h_c + ribflv_c,0.0,1000.0,{'c'},
-FDH4pp,Formate dehydrogenase (quinone-8) (periplasm),for_p + 2.0 h_c + q8_c --> co2_p + h_p + q8h2_c,0.0,1000.0,"{'c', 'p'}",(Y7U_RS17590 and Y7U_RS17585 and Y7U_RS07745) or (Y7U_RS07745 and Y7U_RS07750 and Y7U_RS07755)
+FDH4pp,Formate dehydrogenase (quinone-8) (periplasm),for_p + 2.0 h_c + q8_c --> co2_p + h_p + q8h2_c,0.0,1000.0,"{'p', 'c'}",(Y7U_RS17590 and Y7U_RS17585 and Y7U_RS07745) or (Y7U_RS07745 and Y7U_RS07750 and Y7U_RS07755)
 FBA,Fructose-bisphosphate aldolase,fdp_c <=> dhap_c + g3p_c,-1000.0,1000.0,{'c'},Y7U_RS10955 or Y7U_RS09295 or Y7U_RS15185
 FE3HOXUtex,Fe(III)hydroxamate unloaded secretion,fe3hox_un_c + h_p --> fe3hox_un_p + h_c,0.0,1000.0,"{'p', 'c'}",
 FBP,Fructose-bisphosphatase,fdp_c + h2o_c --> f6p_c + pi_c,0.0,1000.0,{'c'},Y7U_RS17415 or Y7U_RS22010 or Y7U_RS15210
 CDAPPA181,CDP-Diacylglycerol pyrophostatase (n-C18:1),cdpdodec11eg_c + h2o_c --> cmp_c + 2.0 h_c + pa181_c,0.0,1000.0,{'c'},Y7U_RS17450
 FCI,L-fucose isomerase,fuc__L_c <=> fcl__L_c,-1000.0,1000.0,{'c'},Y7U_RS14560
 FACOAL100t2pp,Fatty-acid-CoA ligase (decanoate transport via vectoral Co-A coupling),atp_c + coa_c + dca_p + h_p --> amp_c + dcacoa_c + h_c + ppi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS09460 or Y7U_RS08915
-FE3HOXUtpp,Fe(III)hydroxamate unloaded secretion (extracellular),fe3hox_un_p + h_p --> fe3hox_un_e + h_c,0.0,1000.0,"{'e', 'c', 'p'}",
+FE3HOXUtpp,Fe(III)hydroxamate unloaded secretion (extracellular),fe3hox_un_p + h_p --> fe3hox_un_e + h_c,0.0,1000.0,"{'e', 'p', 'c'}",
 FE3HOXexs,Fe(III) hydroxamate Fe-loading reaction (spontaneaous),fe3_e + fe3hox_un_e --> fe3hox_e,0.0,1000.0,{'e'},s0001
 FE3abcpp,Iron (III) transport via ABC system (periplasm to cytoplasm),atp_c + fe3_p + h2o_c --> adp_c + fe3_c + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",
 FACOAL120t2pp,Fatty-acid-CoA ligase (dodecanoate transport via vectoral Co-A coupling),atp_c + coa_c + ddca_p + h_p --> amp_c + ddcacoa_c + h_c + ppi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS08915 or Y7U_RS09460
@@ -908,7 +908,7 @@ FECRMR1,Ferrichrome reductase,fadh2_c + 2.0 fecrm_c --> fad_c + 2.0 fe2_c + 2.0 
 CDGR,7-cyano-7-deazaguanine reductase,3.0 h_c + 2.0 nadph_c + preq0_c --> 2.0 nadp_c + preq1_c,0.0,1000.0,{'c'},Y7U_RS14520
 FECRMR2,Ferrichrome reductase,2.0 fecrm_c + fmnh2_c --> 2.0 fe2_c + 2.0 fecrm_un_c + fmn_c + 2.0 h_c,0.0,1000.0,{'c'},
 FECRMR3,Ferrichrome reductase,2.0 fecrm_c + rbflvrd_c --> 2.0 fe2_c + 2.0 fecrm_un_c + 2.0 h_c + ribflv_c,0.0,1000.0,{'c'},
-FECRMUtex,Ferrichrome (minus Fe) secretion (to extracellular),fecrm_un_p + h_p --> fecrm_un_e + h_c,0.0,1000.0,"{'e', 'c', 'p'}",
+FECRMUtex,Ferrichrome (minus Fe) secretion (to extracellular),fecrm_un_p + h_p --> fecrm_un_e + h_c,0.0,1000.0,"{'e', 'p', 'c'}",
 FECRMUtpp,Ferrichrome (minus Fe) secretion (to periplasm),fecrm_un_c + h_p --> fecrm_un_p + h_c,0.0,1000.0,"{'p', 'c'}",
 FACOAL140t2pp,Fatty-acid-CoA ligase (tetradecanoate transport via vectoral Co-A coupling),atp_c + coa_c + h_p + ttdca_p --> amp_c + h_c + ppi_c + tdcoa_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS08915 or Y7U_RS09460
 FACOAL141t2pp,Fatty-acid-CoA ligase (tetradecenoate transport via vectoral Co-A coupling),atp_c + coa_c + h_p + ttdcea_p --> amp_c + h_c + ppi_c + tdecoa_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS08915 or Y7U_RS09460
@@ -921,13 +921,13 @@ FEENTERR1,Fe-enterobactin reduction (Fe(III)-unloading),fadh2_c + 2.0 feenter_c 
 FCLPA,L-fuculose 1-phosphate aldolase,fc1p_c <=> dhap_c + lald__L_c,-1000.0,1000.0,{'c'},Y7U_RS14230 or Y7U_RS14550
 CDPMEK,4-(cytidine 5'-diphospho)-2-C-methyl-D-erythritol kinase,4c2me_c + atp_c --> 2p4c2me_c + adp_c + h_c,0.0,1000.0,{'c'},Y7U_RS06300
 FCLT,Ferrochelatase,fe2_c + ppp9_c --> 2.0 h_c + pheme_c,0.0,1000.0,{'c'},Y7U_RS02445
-FDH5pp,Formate Dehydrogenase (menaquinone-8) (periplasm),for_p + 2.0 h_c + mqn8_c --> co2_p + h_p + mql8_c,0.0,1000.0,"{'c', 'p'}",(Y7U_RS07745 and Y7U_RS07750 and Y7U_RS07755) or (Y7U_RS17590 and Y7U_RS17585 and Y7U_RS07745)
+FDH5pp,Formate Dehydrogenase (menaquinone-8) (periplasm),for_p + 2.0 h_c + mqn8_c --> co2_p + h_p + mql8_c,0.0,1000.0,"{'p', 'c'}",(Y7U_RS07745 and Y7U_RS07750 and Y7U_RS07755) or (Y7U_RS17590 and Y7U_RS17585 and Y7U_RS07745)
 FEENTERR2,Fe-enterobactin reduction (Fe(III)-unloading),2.0 feenter_c + fmnh2_c --> 2.0 enter_c + 2.0 fe2_c + fmn_c + 2.0 h_c,0.0,1000.0,{'c'},
 FEENTERR3,Fe-enterobactin reduction (Fe(III)-unloading),2.0 feenter_c + rbflvrd_c --> 2.0 enter_c + 2.0 fe2_c + 2.0 h_c + ribflv_c,0.0,1000.0,{'c'},
 FEENTERexs,Enterobactin Fe(III) binding (spontaneous),enter_e + fe3_e --> feenter_e,0.0,1000.0,{'e'},s0001
 FDMO,FMNH2-dependent monooxygenase,fmnh2_c + isetac_c + o2_c --> fmn_c + gcald_c + h2o_c + h_c + so3_c,0.0,1000.0,{'c'},Y7U_RS04855
 CFAS180E,"Cyclopropane fatty acid synthase (Phosphatidylethanolamine, n-C18:0)",2.0 amet_c + pe181_c --> 2.0 ahcys_c + cpe180_c + 2.0 h_c,0.0,1000.0,{'c'},Y7U_RS08710
-FEOXAMUtex,Ferroxamine (minus Fe3) secretion (to extracellular),feoxam_un_p + h_p --> feoxam_un_e + h_c,0.0,1000.0,"{'e', 'c', 'p'}",
+FEOXAMUtex,Ferroxamine (minus Fe3) secretion (to extracellular),feoxam_un_p + h_p --> feoxam_un_e + h_c,0.0,1000.0,"{'e', 'p', 'c'}",
 FEOXAMUtpp,Ferroxamine (minus Fe3) secretion (to periplasm),feoxam_un_c + h_p --> feoxam_un_p + h_c,0.0,1000.0,"{'p', 'c'}",
 CFAS180G,"Cyclopropane fatty acid synthase (Phosphatidylglycerol, n-C18:0)",2.0 amet_c + pg181_c --> 2.0 ahcys_c + cpg180_c + 2.0 h_c,0.0,1000.0,{'c'},Y7U_RS08710
 FEOXAMexs,Ferroxamine Fe3-loading reaction (spontaneous),fe3_e + feoxam_un_e --> feoxam_e,0.0,1000.0,{'e'},s0001
@@ -950,11 +950,11 @@ CFAS160G,"Cyclopropane fatty acid synthase (Phosphatidylglycerol, n-C16:0)",2.0 
 FMNAT,FMN adenylyltransferase,atp_c + fmn_c + h_c --> fad_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS00120
 FE2t3pp,Iron (Fe+2) transport out via proton antiport (periplasm),fe2_c + h_p --> fe2_p + h_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS17465
 FE2tpp,Iron (+2) transport in via permease (no H+),fe2_p --> fe2_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS15760
-FUSAtpp,Fusidic acid transport via TolC system,fusa_p + h_p --> fusa_e + h_c,0.0,1000.0,"{'e', 'c', 'p'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
+FUSAtpp,Fusidic acid transport via TolC system,fusa_p + h_p --> fusa_e + h_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
 CHLt2pp,Choline transport via proton symport (periplasm),chol_p + h_p --> chol_c + h_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS01625 or Y7U_RS09440
 FHL,Formate-hydrogen lyase,for_c + h_c --> co2_c + h2_c,0.0,0.0,{'c'},(Y7U_RS21205 and (Y7U_RS12940 and Y7U_RS12945 and Y7U_RS12950 and Y7U_RS12955 and Y7U_RS12960 and Y7U_RS12965 and Y7U_RS12970 and Y7U_RS12975 and Y7U_RS12980 and Y7U_RS12985)) or (Y7U_RS21205 and (Y7U_RS14130 and Y7U_RS14135 and Y7U_RS12970 and Y7U_RS14145 and Y7U_RS14150 and Y7U_RS14155))
 FLVRx,Flavin reductase (NAD),h_c + nadh_c + ribflv_c --> nad_c + rbflvrd_c,0.0,1000.0,{'c'},Y7U_RS17845
-FEENTERtex,Enterochelin transport (secretion periplasm),enter_p + h_p --> enter_e + h_c,0.0,1000.0,"{'e', 'c', 'p'}",Y7U_RS15735
+FEENTERtex,Enterochelin transport (secretion periplasm),enter_p + h_p --> enter_e + h_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS15735
 FMNRx,FMN reductase,fmn_c + h_c + nadh_c --> fmnh2_c + nad_c,0.0,1000.0,{'c'},Y7U_RS04865 or Y7U_RS17845
 CHLabcpp,Choline transport via ABC system (periplasm),atp_c + chol_p + h2o_c --> adp_c + chol_c + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS11120 and Y7U_RS11125 and Y7U_RS11130 and Y7U_RS11135
 FLDR2,Flavodoxin reductase (NADPH),2.0 flxso_c + nadph_c --> 2.0 flxr_c + h_c + nadp_c,0.0,1000.0,{'c'},(Y7U_RS03545 and Y7U_RS17420) or (Y7U_RS15040 and Y7U_RS17420)
@@ -975,13 +975,13 @@ FORt2pp,"Formate transport via proton symport (uptake only, periplasm)",for_p + 
 FORtppi,Formate transport via diffusion (cytoplasm to periplasm),for_c --> for_p,0.0,1000.0,"{'p', 'c'}",Y7U_RS04695 or Y7U_RS12995
 FE2abcpp,Iron (II) transport via ABC system (periplasm),atp_c + fe2_p + h2o_c --> adp_c + fe2_c + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS20150
 FE2t2pp,Iron (II) transport in via proton symport (periplasm),fe2_p + h_p --> fe2_c + h_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS12515
-FECRMtonex,Ferrichrome transport via ton system (extracellular),fecrm_e + h_p --> fecrm_p + h_c,0.0,1000.0,"{'e', 'c', 'p'}",Y7U_RS00765 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
+FECRMtonex,Ferrichrome transport via ton system (extracellular),fecrm_e + h_p --> fecrm_p + h_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS00765 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
 FRD2,Fumarate reductase,fum_c + mql8_c --> mqn8_c + succ_c,0.0,1000.0,{'c'},Y7U_RS21605 and Y7U_RS21610 and Y7U_RS21615 and Y7U_RS21620
 CHOLD,Choline dehydrogenase,chol_c + nad_c --> betald_c + h_c + nadh_c,0.0,1000.0,{'c'},Y7U_RS01610
 FRUK,Fructose-1-phosphate kinase,atp_c + f1p_c --> adp_c + fdp_c + h_c,0.0,1000.0,{'c'},Y7U_RS11330
 FRULYSK,Fructoselysine Kinase,atp_c + frulys_c --> adp_c + frulysp_c + h_c,0.0,1000.0,{'c'},Y7U_RS20330
 FRULYSDG,Fructoselysine phosphate deglycase,frulysp_c + h2o_c <=> g6p_c + lys__L_c,-1000.0,1000.0,{'c'},Y7U_RS20340
-FEENTERtonex,Fe-enterobactin transport via ton system (extracellular),feenter_e + h_p --> feenter_p + h_c,0.0,1000.0,"{'e', 'c', 'p'}",Y7U_RS03035 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
+FEENTERtonex,Fe-enterobactin transport via ton system (extracellular),feenter_e + h_p --> feenter_p + h_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS03035 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
 FE3DHBZSabcpp,"Ferric 2,3-dihydroxybenzoylserine transport via ABC system (periplasm)",atp_c + fe3dhbzs_p + h2o_c --> adp_c + fe3dhbzs_c + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS03080 and Y7U_RS03060 and Y7U_RS03070 and Y7U_RS03065
 FE3DCITabcpp,Iron transport from ferric-dicitrate via ABC system (periplasm),atp_c + fe3dcit_p + h2o_c --> adp_c + 2.0 cit_c + fe3_c + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS22300 and Y7U_RS22295 and Y7U_RS22290 and Y7U_RS22285
 FRULYSt2pp,Fructoselysine transport via proton symport (periplasm),frulys_p + h_p --> frulys_c + h_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS20345
@@ -1284,7 +1284,7 @@ LACZpp,B-galactosidase,h2o_p + lcts_p --> gal_p + glc__D_p,0.0,1000.0,{'p'},Y7U_
 LADGMDH,L-alanyl-gamma-D-glutamyl-meso-diaminopimelate hydrolase,LalaDgluMdap_c + h2o_c --> 26dap__M_c + LalaDglu_c,0.0,1000.0,{'c'},Y7U_RS06955
 KG6PDC,3-keto-L-gulonate 6-phosphate decarboxylase,3dhgulnp_c + h_c --> co2_c + xu5p__L_c,0.0,1000.0,{'c'},Y7U_RS21830 or Y7U_RS19225
 LCARS,"Lacaldehyde reductase (S-propane-1,2-diol forming)",h_c + lald__L_c + nadh_c <=> 12ppd__S_c + nad_c,-1000.0,1000.0,{'c'},Y7U_RS14545
-GLCDpp,Glucose dehydrogenase (ubiquinone-8 as acceptor) (periplasm),glc__D_p + h2o_p + q8_c --> glcn_p + h_p + q8h2_c,0.0,1000.0,"{'c', 'p'}",Y7U_RS00630 or Y7U_RS04350
+GLCDpp,Glucose dehydrogenase (ubiquinone-8 as acceptor) (periplasm),glc__D_p + h2o_p + q8_c --> glcn_p + h_p + q8h2_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS00630 or Y7U_RS04350
 LDH_D2,D-lactate dehydrogenase,lac__D_c + q8_c --> pyr_c + q8h2_c,0.0,1000.0,{'c'},Y7U_RS11145
 MACPD,Malonyl-ACP decarboxylase,h_c + malACP_c --> acACP_c + co2_c,0.0,1000.0,{'c'},Y7U_RS12165
 LYSTRS,Lysyl-tRNA synthetase,atp_c + lys__L_c + trnalys_c --> amp_c + lystrna_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS15015
@@ -1389,7 +1389,7 @@ MANAO,Mannonate oxidoreductase,mana_c + nad_c <=> fruur_c + h_c + nadh_c,-1000.0
 METTRS,Methionyl-tRNA synthetase,atp_c + met__L_c + trnamet_c --> amp_c + mettrna_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS11045
 GLUABUTt7pp,4-aminobutyrate/glutamate antiport (periplasm),4abut_c + glu__L_p <=> 4abut_p + glu__L_c,-1000.0,1000.0,"{'p', 'c'}",Y7U_RS07835
 MICITDr,2-methylisocitrate dehydratase,2mcacn_c + h2o_c <=> micit_c,-1000.0,1000.0,{'c'},Y7U_RS00600
-MINCYCtpp,Minocycline transport via TolC system,h_p + mincyc_p --> h_c + mincyc_e,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
+MINCYCtpp,Minocycline transport via TolC system,h_p + mincyc_p --> h_c + mincyc_e,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
 MANGLYCptspp,2-O-alpha-mannosyl-D-glycerate transport via PEP:Pyr PTS (periplasm),manglyc_p + pep_c --> man6pglyc_c + pyr_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS03795 and Y7U_RS12640 and Y7U_RS12645
 MANPGH,2-O-alpha-mannosyl-6-phosphate-D-glycerate hydrolase,h2o_c + man6pglyc_c --> glyc__R_c + man6p_c,0.0,1000.0,{'c'},Y7U_RS03800
 MCITL2,Methylisocitrate lyase,micit_c <=> pyr_c + succ_c,-1000.0,1000.0,{'c'},Y7U_RS01715
@@ -1548,9 +1548,9 @@ PA180abcpp,"Phosphatidate transport via ABC system (n-C18:0, periplasm)",atp_c +
 OHPHM,2-octaprenyl-6-hydroxyphenol methylase,2ohph_c + amet_c --> 2omph_c + ahcys_c + h_c,0.0,1000.0,{'c'},Y7U_RS11685
 NTPTP2,Nucleoside triphosphate tripolyhydrolase,gtp_c + h2o_c --> gsn_c + pppi_c,0.0,1000.0,{'c'},Y7U_RS00815
 OCTNLL,Octanoate non-lipoylated apo domain ligase,atp_c + h_c + octa_c --> amp_c + octapb_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS22865
-NTRIR3pp,"Nitrite Reductase (Ubiquinole-8, periplasm)",2.0 h_p + no2_p + 3.0 q8h2_c --> 2.0 h2o_p + nh4_p + 3.0 q8_c,0.0,1000.0,"{'c', 'p'}",Y7U_RS21160 and Y7U_RS21165 and Y7U_RS21170 and Y7U_RS21175
+NTRIR3pp,"Nitrite Reductase (Ubiquinole-8, periplasm)",2.0 h_p + no2_p + 3.0 q8h2_c --> 2.0 h2o_p + nh4_p + 3.0 q8_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS21160 and Y7U_RS21165 and Y7U_RS21170 and Y7U_RS21175
 NI2abcpp,Nickle (Ni+2) ABC transporter (periplasm),atp_c + h2o_c + ni2_c --> adp_c + h_c + ni2_p + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS19855
-NTRIR4pp,"Nitrite Reductase (Menaquinole-8, periplasm)",2.0 h_p + 3.0 mql8_c + no2_p --> 2.0 h2o_p + 3.0 mqn8_c + nh4_p,0.0,1000.0,"{'c', 'p'}",Y7U_RS21160 and Y7U_RS21165 and Y7U_RS21170 and Y7U_RS21175
+NTRIR4pp,"Nitrite Reductase (Menaquinole-8, periplasm)",2.0 h_p + 3.0 mql8_c + no2_p --> 2.0 h2o_p + 3.0 mqn8_c + nh4_p,0.0,1000.0,"{'p', 'c'}",Y7U_RS21160 and Y7U_RS21165 and Y7U_RS21170 and Y7U_RS21175
 OCTDPS,Octaprenyl pyrophosphate synthase,frdp_c + 5.0 ipdp_c --> octdp_c + 5.0 ppi_c,0.0,1000.0,{'c'},Y7U_RS16510
 OCBT,Ornithine carbamoyltransferase,cbp_c + orn_c <=> citr__L_c + h_c + pi_c,-1000.0,1000.0,{'c'},Y7U_RS22115 or Y7U_RS01410
 NI2t3pp,Nickle (Ni+2) transport out via proton antiport (periplasm),h_p + ni2_c --> h_c + ni2_p,0.0,1000.0,"{'p', 'c'}",Y7U_RS17465 or Y7U_RS03910
@@ -1567,7 +1567,7 @@ OMPHHX,2-octaprenyl-6-methoxyphenol hydroxylase,2omph_c + 0.5 o2_c --> 2ombzl_c,
 OP4ENH,2-oxopent-4-enoate hydratase,h2o_c + op4en_c --> 4h2opntn_c,0.0,1000.0,{'c'},Y7U_RS01805
 PAPA180,Phosphatidate phosphatase (n-C18:0),h2o_c + pa180_c --> 12dgr180_c + pi_c,0.0,1000.0,{'c'},Y7U_RS06700
 OPHHX,2-Octaprenylphenol hydroxylase,2oph_c + 0.5 o2_c --> 2ohph_c,0.0,1000.0,{'c'},Y7U_RS17880
-NOVBCNtpp,Novobiocin transport via TolC system,h_p + novbcn_p --> h_c + novbcn_e,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
+NOVBCNtpp,Novobiocin transport via TolC system,h_p + novbcn_p --> h_c + novbcn_e,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
 OPHBDC,Octaprenyl-hydroxybenzoate decarboxylase,3ophb_c + h_c --> 2oph_c + co2_c,0.0,1000.0,{'c'},Y7U_RS17850 and Y7U_RS12105
 PDX5PO2,Pyridoxine 5'-phosphate oxidase (anaerboic,nad_c + pdx5p_c --> h_c + nadh_c + pydx5p_c,0.0,1000.0,{'c'},
 ORNDC,Ornithine Decarboxylase,h_c + orn_c --> co2_c + ptrc_c,0.0,1000.0,{'c'},Y7U_RS15385
@@ -1706,7 +1706,7 @@ POAACR,Peroxyaminoacrylate reductase,nadh_c + poaac_c --> 3amac_c + h2o_c + nad_
 PYDXNK,Pyridoxine kinase,atp_c + pydxn_c --> adp_c + h_c + pdx5p_c,0.0,1000.0,{'c'},Y7U_RS12655
 PSERT,Phosphoserine transaminase,3php_c + glu__L_c --> akg_c + pser__L_c,0.0,1000.0,{'c'},Y7U_RS04710
 POR5,Pyruvate synthase,coa_c + 2.0 flxso_c + pyr_c <=> accoa_c + co2_c + 2.0 flxr_c + h_c,-1000.0,1000.0,{'c'},(Y7U_RS03545 and Y7U_RS07245) or (Y7U_RS15040 and Y7U_RS07245)
-NO3R2bpp,Nitrate reductase (Menaquinol-8) (periplasm),mql8_c + no3_p --> h2o_p + mqn8_c + no2_p,0.0,1000.0,"{'c', 'p'}",(Y7U_RS11510 and Y7U_RS11525) and Y7U_RS11505
+NO3R2bpp,Nitrate reductase (Menaquinol-8) (periplasm),mql8_c + no3_p --> h2o_p + mqn8_c + no2_p,0.0,1000.0,"{'p', 'c'}",(Y7U_RS11510 and Y7U_RS11525) and Y7U_RS11505
 PPC,Phosphoenolpyruvate carboxylase,co2_c + h2o_c + pep_c --> h_c + oaa_c + pi_c,0.0,1000.0,{'c'},Y7U_RS17255
 PPA,Inorganic diphosphatase,h2o_c + ppi_c --> h_c + 2.0 pi_c,0.0,1000.0,{'c'},Y7U_RS14265 or Y7U_RS21985 or Y7U_RS13045
 PPA2,Inorganic triphosphatase,h2o_c + pppi_c --> h_c + pi_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS13045 or Y7U_RS14265
@@ -1743,7 +1743,7 @@ PSSA180,Phosphatidylserine syntase (n-C18:0),cdpdodecg_c + ser__L_c --> cmp_c + 
 PPPNt2rpp,"3-phenylpropionate transport via proton symport, reversible (periplasm)",h_p + pppn_p <=> h_c + pppn_c,-1000.0,1000.0,"{'p', 'c'}",Y7U_RS13220
 PPTHpp,Phosphonate hydrogenase (periplasm),h2o_p + ppt_p --> h2_p + pi_p,0.0,1000.0,{'p'},Y7U_RS01975
 PSSA181,Phosphatidylserine syntase (n-C18:1),cdpdodec11eg_c + ser__L_c --> cmp_c + h_c + ps181_c,0.0,1000.0,{'c'},Y7U_RS13495
-NO3R1bpp,Nitrate reductase (Ubiquinol-8),no3_p + q8h2_c --> h2o_p + no2_p + q8_c,0.0,1000.0,"{'c', 'p'}",(Y7U_RS11510 and Y7U_RS11525) and Y7U_RS11505 and Y7U_RS11520 and Y7U_RS11515
+NO3R1bpp,Nitrate reductase (Ubiquinol-8),no3_p + q8h2_c --> h2o_p + no2_p + q8_c,0.0,1000.0,"{'p', 'c'}",(Y7U_RS11510 and Y7U_RS11525) and Y7U_RS11505 and Y7U_RS11520 and Y7U_RS11515
 PTA2,Phosphate acetyltransferase,pi_c + ppcoa_c --> coa_c + ppap_c,0.0,1000.0,{'c'},Y7U_RS12035
 PRAGSr,Phosphoribosylglycinamide synthase,atp_c + gly_c + pram_c <=> adp_c + gar_c + h_c + pi_c,-1000.0,1000.0,{'c'},Y7U_RS17000
 PRAIS,Phosphoribosylaminoimidazole synthase,atp_c + fpram_c --> adp_c + air_c + 2.0 h_c + pi_c,0.0,1000.0,{'c'},Y7U_RS13030
@@ -1777,7 +1777,7 @@ RMNtpp,L-rhamnose transport via proton symport (periplasm),h_p + rmn_p --> h_c +
 NTD11,5'-nucleotidase (IMP),h2o_c + imp_c --> ins_c + pi_c,0.0,1000.0,{'c'},Y7U_RS14265
 RNTR1c2,Ribonucleoside-triphosphate reductase (ATP) (flavodoxin),atp_c + 2.0 flxr_c + 2.0 h_c --> datp_c + 2.0 flxso_c + h2o_c,0.0,1000.0,{'c'},(Y7U_RS03545 and Y7U_RS17420 and Y7U_RS22040 and Y7U_RS22035) or (Y7U_RS15040 and Y7U_RS17420 and Y7U_RS22040 and Y7U_RS22035) or (Y7U_RS03545 and Y7U_RS22040) or (Y7U_RS15040 and Y7U_RS22040)
 RNDR3,Ribonucleoside-diphosphate reductase (CDP),cdp_c + trdrd_c --> dcdp_c + h2o_c + trdox_c,0.0,1000.0,{'c'},((Y7U_RS11700 and Y7U_RS11705) and Y7U_RS18160) or ((Y7U_RS11700 and Y7U_RS11705) and Y7U_RS13480)
-RFAMPtpp,Rifampin transport via TolC system,h_p + rfamp_p --> h_c + rfamp_e,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
+RFAMPtpp,Rifampin transport via TolC system,h_p + rfamp_p --> h_c + rfamp_e,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
 RNTR2c2,Ribonucleoside-triphosphate reductase (GTP) (flavodoxin),2.0 flxr_c + gtp_c + 2.0 h_c --> dgtp_c + 2.0 flxso_c + h2o_c,0.0,1000.0,{'c'},(Y7U_RS03545 and Y7U_RS17420 and Y7U_RS22040 and Y7U_RS22035) or (Y7U_RS15040 and Y7U_RS17420 and Y7U_RS22040 and Y7U_RS22035) or (Y7U_RS03545 and Y7U_RS22040) or (Y7U_RS15040 and Y7U_RS22040)
 SELGTHR,Selenate glutathione reductase,4.0 gthrd_c + 2.0 h_c + slnt_c --> dgslnt_c + gthox_c + 3.0 h2o_c,0.0,1000.0,{'c'},
 SELGTHR2,Selenate glutathione reductase II,dgslnt_c + h_c + nadph_c --> gslnt_c + gthrd_c + nadp_c,0.0,1000.0,{'c'},
@@ -1865,7 +1865,7 @@ SOTA,Succinylornithine transaminase,akg_c + sucorn_c --> glu__L_c + sucgsa_c,0.0
 UDCPPtppi,Undecaprenyl phosphate transport (cytoplasm to periplasm),udcpp_p --> udcpp_c,0.0,1000.0,"{'p', 'c'}",
 SPMS,Spermidine synthase,ametam_c + ptrc_c --> 5mta_c + h_c + spmd_c,0.0,1000.0,{'c'},Y7U_RS00615
 TRPTA,Tryptophan transaminase,akg_c + trp__L_c <=> glu__L_c + indpyr_c,-1000.0,1000.0,{'c'},Y7U_RS21075
-TMAOR1pp,Trimethylamine N-oxide reductase (menaquinol 8) (periplasm),h_p + mql8_c + tmao_p --> h2o_p + mqn8_c + tma_p,0.0,1000.0,"{'c', 'p'}",(Y7U_RS05185 and Y7U_RS05190) or (Y7U_RS09830 and Y7U_RS09835)
+TMAOR1pp,Trimethylamine N-oxide reductase (menaquinol 8) (periplasm),h_p + mql8_c + tmao_p --> h2o_p + mqn8_c + tma_p,0.0,1000.0,"{'p', 'c'}",(Y7U_RS05185 and Y7U_RS05190) or (Y7U_RS09830 and Y7U_RS09835)
 THFAT,Tetrahydrofolate aminomethyltransferase,h2o_c + methf_c --> 5fthf_c + h_c,0.0,1000.0,{'c'},Y7U_RS13295
 THRA2,L-allo-Threonine Aldolase,athr__L_c --> acald_c + gly_c,0.0,1000.0,{'c'},Y7U_RS13295 or Y7U_RS04520
 THRabcpp,L-threonine transport via ABC system (periplasm),atp_c + h2o_c + thr__L_p --> adp_c + h_c + pi_c + thr__L_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS19935 and Y7U_RS19930 and Y7U_RS19920 and Y7U_RS19900 and Y7U_RS19925
@@ -1878,8 +1878,8 @@ TMAOR1,Trimethylamine N-oxide reductase (menaquinol 8),h_c + mql8_c + tmao_c -->
 SUCCt2_2pp,Succinate transport via proton symport (2 H) (periplasm),2.0 h_p + succ_p --> 2.0 h_c + succ_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS19525
 TMAOR2pp,Trimethylamine N-oxide reductase (demethylmenaquinol 8) (periplasm),2dmmql8_c + h_p + tmao_p --> 2dmmq8_c + h2o_p + tma_p,0.0,1000.0,"{'p', 'c'}",(Y7U_RS05185 and Y7U_RS05190) or (Y7U_RS09830 and Y7U_RS09835)
 TMDPP,Thymidine phosphorylase,pi_c + thymd_c <=> 2dr1p_c + thym_c,-1000.0,1000.0,{'c'},Y7U_RS22845
-TDSR1,Thiol:disulfide reductase (DsbC),dsbcox_p + dsbdrd_c --> dsbcrd_p + dsbdox_c,0.0,1000.0,"{'c', 'p'}",Y7U_RS15030 and Y7U_RS21520
-TTRCYCtpp,Tetracycline transport via TolC system,h_p + ttrcyc_p --> h_c + ttrcyc_e,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
+TDSR1,Thiol:disulfide reductase (DsbC),dsbcox_p + dsbdrd_c --> dsbcrd_p + dsbdox_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS15030 and Y7U_RS21520
+TTRCYCtpp,Tetracycline transport via TolC system,h_p + ttrcyc_p --> h_c + ttrcyc_e,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
 TRPAS2,Tryptophanase (L-tryptophan),h2o_c + trp__L_c <=> indole_c + nh4_c + pyr_c,-1000.0,1000.0,{'c'},Y7U_RS18530
 TTDCAtexi,Tetradecanoate transport via facilitated irreversible diffusion (extracellular to periplasm),ttdca_e --> ttdca_p,0.0,1000.0,"{'e', 'p'}",Y7U_RS12265
 TTDCEAtexi,Tetradecenoate transport via facilitated irreversible diffusion (extracellular to periplasm),ttdcea_e --> ttdcea_p,0.0,1000.0,"{'e', 'p'}",Y7U_RS12265
@@ -2056,7 +2056,7 @@ TDPDRR,DTDP-4-dehydrorhamnose reductase,dtdp4d6dm_c + h_c + nadph_c --> dtdprmn_
 ZN2t3pp,Zinc (Zn+2) transport out via proton antiport (periplasm),h_p + zn2_c --> h_c + zn2_p,0.0,1000.0,"{'p', 'c'}",Y7U_RS17465 or Y7U_RS03910
 TARTD,L(+)-tartrate dehydratase,tartr__L_c --> h2o_c + oaa_c,0.0,1000.0,{'c'},Y7U_RS15885 and Y7U_RS15890
 ZN2tpp,Zinc transport in via permease (no H+),zn2_p --> zn2_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS15760
-SALCHS4FEtonex,Salmochelin S4 Fe III transport via ton system extracellular ,h_p + salchs4fe_e --> h_c + salchs4fe_p,0.0,1000.0,"{'p', 'e', 'c'}",(Y7U_RS03035 or Y7U_RS11265) and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
+SALCHS4FEtonex,Salmochelin S4 Fe III transport via ton system extracellular ,h_p + salchs4fe_e --> h_c + salchs4fe_p,0.0,1000.0,"{'e', 'p', 'c'}",(Y7U_RS03035 or Y7U_RS11265) and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
 SALCHS4FEabcpp,Salmochelin S4 Fe III transport via ABC system periplasm ,atp_c + h2o_c + salchs4fe_p --> adp_c + h_c + pi_c + salchs4fe_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS03080 and Y7U_RS03060 and Y7U_RS03070 and Y7U_RS03065
 LYSAM,"Lysine 2,3-aminomutase",lys__L_c --> 36dahx_c,0.0,1000.0,{'c'},Y7U_RS21570
 TARTRt7pp,Tartrate/succinate antiporter (periplasm),succ_c + tartr__L_p <=> succ_p + tartr__L_c,-1000.0,1000.0,"{'p', 'c'}",Y7U_RS15895
@@ -2158,12 +2158,12 @@ EX_4hoxpac_e,4 hydroxy phenylacetic acid exhcnage,4hoxpac_e --> ,0.0,1000.0,{'e'
 DM_lipidA_core_e_p,Core lipidA exhcnage,lipidA_core_e_p --> ,0.0,1000.0,{'p'},
 2PGtex,D Glycerate 2 phosphate transport via diffusion extracellular to periplasm ,2pg_e <=> 2pg_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
 CITt7pp,Citrate transport via succinate antiport (periplasm),cit_p + succ_c --> cit_c + succ_p,0.0,1000.0,"{'p', 'c'}",Y7U_RS03185
-FE3DHBZStonex,"Ferric 2,3-dihydroxybenzoylserine transport via ton system (extracellular)",fe3dhbzs_e + h_p --> fe3dhbzs_p + h_c,0.0,1000.0,"{'e', 'c', 'p'}",(Y7U_RS04185 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)) or (Y7U_RS11265 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590))
+FE3DHBZStonex,"Ferric 2,3-dihydroxybenzoylserine transport via ton system (extracellular)",fe3dhbzs_e + h_p --> fe3dhbzs_p + h_c,0.0,1000.0,"{'e', 'p', 'c'}",(Y7U_RS04185 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)) or (Y7U_RS11265 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590))
 PHACOAOR,Phenylacetyl-CoA oxygenase/reductase,h2_c + o2_c + phaccoa_c --> 2dhphaccoa_c,0.0,1000.0,{'c'},Y7U_RS07310 and Y7U_RS07320 and Y7U_RS07305 and Y7U_RS07315 and Y7U_RS07300
 EX_3ntym_e,3ntyramine Exchange reaction,3ntym_e --> ,0.0,1000.0,{'e'},
 PRASCSi_copy2,Phosphoribosylaminoimidazolesuccinocarboxamide synthase,5aizc_c + asp__L_c + atp_c <=> 25aics_c + adp_c + h_c + pi_c,-1000.0,1000.0,{'c'},Y7U_RS12910
 AGMPTRCtpp,Agmatine/putrescine antiporter (periplasm),agm_p + ptrc_c <=> agm_c + ptrc_p,-1000.0,1000.0,"{'p', 'c'}",Y7U_RS02985
-FEOXAMtonex,Ferroxamine transport via ton system (extracellular),feoxam_e + h_p --> feoxam_p + h_c,0.0,1000.0,"{'e', 'c', 'p'}",Y7U_RS00765 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
+FEOXAMtonex,Ferroxamine transport via ton system (extracellular),feoxam_e + h_p --> feoxam_p + h_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS00765 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
 APG3PAT180,Acyl-phosphate:glycerol-3-phosphate acyltransferase (C18:0),glyc3p_c + ocdcap_c --> 1odecg3p_c + h_c + pi_c,0.0,1000.0,{'c'},Y7U_RS15875
 EX_6apa_e,6 amino penicillanic acid exchange,6apa_e --> ,0.0,1000.0,{'e'},
 APG3PAT181,Acyl-phosphate:glycerol-3-phosphate acyltransferase (C18:1),glyc3p_c + ocdceap_c --> 1odec11eg3p_c + h_c + pi_c,0.0,1000.0,{'c'},Y7U_RS15875
@@ -2174,8 +2174,8 @@ URIDK2r,Uridylate kinase (dUMP),atp_c + dump_c <=> adp_c + dudp_c,-1000.0,1000.0
 EX_peng_e,Penicillin G exchange,peng_e --> ,0.0,1000.0,{'e'},
 UPLA4NT,Undecaprenyl phosphate 4-amino-4-deoxy L-arabinose synthase,udcpp_c + udpLa4n_c --> uLa4n_c + udp_c,0.0,1000.0,{'c'},Y7U_RS11805
 PSUDS,Pseudouridylate synthase,2.0 h_c + r5p_c + ura_c --> h2o_c + psd5p_c,0.0,1000.0,{'c'},Y7U_RS13545
-FE3DCITtonex,Ferric-dicitrate transport via ton system (extracellular),fe3dcit_e + h_p --> fe3dcit_p + h_c,0.0,1000.0,"{'e', 'c', 'p'}",Y7U_RS22305 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
-FE3HOXtonex,Fe(III)hydroxamine transport via ton system (extracellular),fe3hox_e + h_p --> fe3hox_p + h_c,0.0,1000.0,"{'e', 'c', 'p'}",Y7U_RS00765 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
+FE3DCITtonex,Ferric-dicitrate transport via ton system (extracellular),fe3dcit_e + h_p --> fe3dcit_p + h_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS22305 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
+FE3HOXtonex,Fe(III)hydroxamine transport via ton system (extracellular),fe3hox_e + h_p --> fe3hox_p + h_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS00765 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
 PAPSR2,Phosphoadenylyl-sulfate reductase (glutaredoxin),grxrd_c + paps_c --> grxox_c + 2.0 h_c + pap_c + so3_c,0.0,1000.0,{'c'},(Y7U_RS14355 and Y7U_RS04410) or (Y7U_RS14355 and Y7U_RS05560) or (Y7U_RS14355 and Y7U_RS08670) or (Y7U_RS14355 and Y7U_RS19065)
 FOAMtex,Formamide transport via diffusion extracellular to periplasm ,frmd_e <=> frmd_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
 BSORx,Biotin sulfoxide reductase,btnso_c + h_c + nadh_c --> btn_c + h2o_c + nad_c,0.0,1000.0,{'c'},Y7U_RS19390
@@ -2482,7 +2482,7 @@ CLt3_2pp,Chloride transport out via proton antiport (2:1) (periplasm),2.0 cl_p +
 DCMPtex,DCMP transport via diffusion (extracellular to periplasm),dcmp_e <=> dcmp_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 ECOAH7,3-hydroxyacyl-CoA dehydratase (3-hydroxyhexadecanoyl-CoA),3hhdcoa_c <=> h2o_c + hdd2coa_c,-1000.0,1000.0,{'c'},Y7U_RS17835 or Y7U_RS12250
 4PHACTE,Phenylacetyl CoA thioesterase,h2o_c + hphaccoa_c --> 4hphac_c + coa_c,0.0,1000.0,{'c'},Y7U_RS07340
-CMtpp,Chloramphenicol transport via TolC system,cm_p + h_p --> cm_e + h_c,0.0,1000.0,"{'e', 'c', 'p'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
+CMtpp,Chloramphenicol transport via TolC system,cm_p + h_p --> cm_e + h_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
 COBALT2tpp,Cobalt transport in via permease (no H+),cobalt2_p --> cobalt2_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS15760 or Y7U_RS17975
 H2tex,Hydrogen transport via diffusion (extracellular to periplasm),h2_e <=> h2_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 3PEPTtex,LalaDgluMdap (tripeptide) transport via diffusion (extracellular to periplasm),LalaDgluMdap_e <=> LalaDgluMdap_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
@@ -2528,7 +2528,7 @@ UMPtex,UMP transport via diffusion (extracellular to periplasm),ump_e <=> ump_p,
 HG2tex,Mercury (Hg+2) transport via diffusion (extracellular to periplasm),hg2_e <=> hg2_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 MALTabcpp,Maltose transport via ABC system (periplasm),atp_c + h2o_c + malt_p --> adp_c + h_c + malt_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS20965 and Y7U_RS20960 and Y7U_RS20955 and Y7U_RS20975
 PA181abcpp,"Phosphatidate transport via ABC system (n-C18:1, periplasm)",atp_c + h2o_c + pa181_c --> adp_c + h_c + pa181_p + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS04745
-CPGNtonex,Coprogen transport via ton system (extracellular),cpgn_e + h_p --> cpgn_p + h_c,0.0,1000.0,"{'e', 'c', 'p'}",Y7U_RS05750 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
+CPGNtonex,Coprogen transport via ton system (extracellular),cpgn_e + h_p --> cpgn_p + h_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS05750 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
 2AGPE140tipp,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C14:0) transporter via facilitated diffusion (periplasm),2agpe140_p --> 2agpe140_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS14735
 CPH4S,"6-carboxy-5,6,7,8-tetrahydropterin synthase",ahdt_c + h2o_c --> acald_c + cph4_c + h_c + pppi_c,0.0,1000.0,{'c'},Y7U_RS14370
 ENLIPIDAt2ex,Phosphoethanolamine lipid IVa transport via vector periplasm to extracellular,enlipidA_LptA_p --> LptA_p + enlipidA_e,0.0,1000.0,"{'e', 'p'}",Y7U_RS00280 and Y7U_RS03340
