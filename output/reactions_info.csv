@@ -18,8 +18,8 @@ DM_amob_c,Sink needed to allow S-Adenosyl-4-methylthio-2-oxobutanoate to leave s
 DM_mththf_c,"Sink needed to allow (2R,4S)-2-methyl-2,3,3,4-tetrahydroxytetrahydrofuran to leave system",mththf_c --> ,0.0,1000.0,{'c'},
 DM_oxam_c,Sink needed to allow oxamate to leave system,oxam_c --> ,0.0,1000.0,{'c'},
 EX_acgal1p_e,N-Acetyl-D-galactosamine 1-phosphate exchange,acgal1p_e --> ,0.0,1000.0,{'e'},
-BIOMASS_Ec_iJO1366_WT_53p95M,E. coli biomass objective function (iJO1366) - WT - with 53.95 GAM estimate,0.000223 10fthf_c + 0.000223 2dmmql8_c + 2.5e-05 2fe2s_c + 0.000248 4fe4s_c + 0.000223 5mthf_c + 0.000279 accoa_c + 0.000223 adocbl_c + 0.499149 ala__L_c + 0.000223 amet_c + 0.28742 arg__L_c + 0.234232 asn__L_c + 0.234232 asp__L_c + 54.119975 atp_c + 0.000116 bmocogdp_c + 2e-06 btn_c + 0.004952 ca2_c + 0.000223 chor_c + 0.004952 cl_c + 0.002944 clpn160_p + 0.00229 clpn161_p + 0.00118 clpn181_p + 0.000168 coa_c + 2.4e-05 cobalt2_c + 0.008151 colipa_e + 0.129799 ctp_c + 0.000674 cu2_c + 0.088988 cys__L_c + 0.024805 datp_c + 0.025612 dctp_c + 0.025612 dgtp_c + 0.024805 dttp_c + 0.000223 enter_c + 0.000223 fad_c + 0.006388 fe2_c + 0.007428 fe3_c + 0.255712 gln__L_c + 0.255712 glu__L_c + 0.595297 gly_c + 0.154187 glycogen_c + 0.000223 gthrd_c + 0.209121 gtp_c + 48.752916 h2o_c + 0.000223 hemeO_c + 0.092056 his__L_c + 0.282306 ile__L_c + 0.18569 k_c + 0.437778 leu__L_c + 3e-06 lipopb_c + 0.333448 lys__L_c + 3.1e-05 malcoa_c + 0.149336 met__L_c + 0.008253 mg2_c + 0.000223 mlthf_c + 0.000658 mn2_c + 7e-06 mobd_c + 7e-06 mococdp_c + 7e-06 mocogdp_c + 0.000223 mql8_c + 0.001345 murein3p3p_p + 0.000605 murein3px4p_p + 0.005381 murein4p4p_p + 0.005448 murein4px4p_p + 0.000673 murein4px4px4p_p + 0.001787 nad_c + 4.5e-05 nadh_c + 0.000112 nadp_c + 0.000335 nadph_c + 0.012379 nh4_c + 0.000307 ni2_c + 0.012366 pe160_c + 0.031798 pe160_p + 0.009618 pe161_c + 0.024732 pe161_p + 0.004957 pe181_c + 0.012747 pe181_p + 0.005707 pg160_c + 0.004892 pg160_p + 0.004439 pg161_c + 0.003805 pg161_p + 0.002288 pg181_c + 0.001961 pg181_p + 0.180021 phe__L_c + 0.000223 pheme_c + 0.214798 pro__L_c + 0.03327 ptrc_c + 0.000223 pydx5p_c + 0.000223 q8h2_c + 0.000223 ribflv_c + 0.209684 ser__L_c + 0.000223 sheme_c + 0.004126 so4_c + 0.006744 spmd_c + 9.8e-05 succoa_c + 0.000223 thf_c + 0.000223 thmpp_c + 0.246506 thr__L_c + 0.055234 trp__L_c + 0.133993 tyr__L_c + 5.5e-05 udcpdp_c + 0.140101 utp_c + 0.411184 val__L_c + 0.000324 zn2_c --> 53.95 adp_c + 53.95 h_c + 53.945874 pi_c + 0.749831 ppi_c,0.0,1000.0,"{'e', 'p', 'c'}",
-BIOMASS_Ec_iJO1366_core_53p95M,E. coli biomass objective function (iJO1366) - core - with 53.95 GAM estimate,0.000223 10fthf_c + 2.6e-05 2fe2s_c + 0.000223 2ohph_c + 0.00026 4fe4s_c + 0.513689 ala__L_c + 0.000223 amet_c + 0.295792 arg__L_c + 0.241055 asn__L_c + 0.241055 asp__L_c + 54.124831 atp_c + 0.000122 bmocogdp_c + 2e-06 btn_c + 0.005205 ca2_c + 0.005205 cl_c + 0.000576 coa_c + 2.5e-05 cobalt2_c + 0.133508 ctp_c + 0.000709 cu2_c + 0.09158 cys__L_c + 0.026166 datp_c + 0.027017 dctp_c + 0.027017 dgtp_c + 0.026166 dttp_c + 0.000223 fad_c + 0.006715 fe2_c + 0.007808 fe3_c + 0.26316 gln__L_c + 0.26316 glu__L_c + 0.612638 gly_c + 0.215096 gtp_c + 48.601527 h2o_c + 0.094738 his__L_c + 0.290529 ile__L_c + 0.195193 k_c + 0.019456 kdo2lipid4_e + 0.450531 leu__L_c + 0.343161 lys__L_c + 0.153686 met__L_c + 0.008675 mg2_c + 0.000223 mlthf_c + 0.000691 mn2_c + 7e-06 mobd_c + 0.013894 murein5px4p_p + 0.001831 nad_c + 0.000447 nadp_c + 0.013013 nh4_c + 0.000323 ni2_c + 0.017868 pe160_c + 0.045946 pe160_p + 0.054154 pe161_c + 0.02106 pe161_p + 0.185265 phe__L_c + 0.000223 pheme_c + 0.221055 pro__L_c + 0.000223 pydx5p_c + 0.000223 ribflv_c + 0.215792 ser__L_c + 0.000223 sheme_c + 0.004338 so4_c + 0.000223 thf_c + 0.000223 thmpp_c + 0.253687 thr__L_c + 0.056843 trp__L_c + 0.137896 tyr__L_c + 5.5e-05 udcpdp_c + 0.144104 utp_c + 0.423162 val__L_c + 0.000341 zn2_c --> 53.95 adp_c + 53.95 h_c + 53.945662 pi_c + 0.773903 ppi_c,0.0,1000.0,"{'e', 'p', 'c'}",
+BIOMASS_Ec_iJO1366_WT_53p95M,E. coli biomass objective function (iJO1366) - WT - with 53.95 GAM estimate,0.000223 10fthf_c + 0.000223 2dmmql8_c + 2.5e-05 2fe2s_c + 0.000248 4fe4s_c + 0.000223 5mthf_c + 0.000279 accoa_c + 0.000223 adocbl_c + 0.499149 ala__L_c + 0.000223 amet_c + 0.28742 arg__L_c + 0.234232 asn__L_c + 0.234232 asp__L_c + 54.119975 atp_c + 0.000116 bmocogdp_c + 2e-06 btn_c + 0.004952 ca2_c + 0.000223 chor_c + 0.004952 cl_c + 0.002944 clpn160_p + 0.00229 clpn161_p + 0.00118 clpn181_p + 0.000168 coa_c + 2.4e-05 cobalt2_c + 0.008151 colipa_e + 0.129799 ctp_c + 0.000674 cu2_c + 0.088988 cys__L_c + 0.024805 datp_c + 0.025612 dctp_c + 0.025612 dgtp_c + 0.024805 dttp_c + 0.000223 enter_c + 0.000223 fad_c + 0.006388 fe2_c + 0.007428 fe3_c + 0.255712 gln__L_c + 0.255712 glu__L_c + 0.595297 gly_c + 0.154187 glycogen_c + 0.000223 gthrd_c + 0.209121 gtp_c + 48.752916 h2o_c + 0.000223 hemeO_c + 0.092056 his__L_c + 0.282306 ile__L_c + 0.18569 k_c + 0.437778 leu__L_c + 3e-06 lipopb_c + 0.333448 lys__L_c + 3.1e-05 malcoa_c + 0.149336 met__L_c + 0.008253 mg2_c + 0.000223 mlthf_c + 0.000658 mn2_c + 7e-06 mobd_c + 7e-06 mococdp_c + 7e-06 mocogdp_c + 0.000223 mql8_c + 0.001345 murein3p3p_p + 0.000605 murein3px4p_p + 0.005381 murein4p4p_p + 0.005448 murein4px4p_p + 0.000673 murein4px4px4p_p + 0.001787 nad_c + 4.5e-05 nadh_c + 0.000112 nadp_c + 0.000335 nadph_c + 0.012379 nh4_c + 0.000307 ni2_c + 0.012366 pe160_c + 0.031798 pe160_p + 0.009618 pe161_c + 0.024732 pe161_p + 0.004957 pe181_c + 0.012747 pe181_p + 0.005707 pg160_c + 0.004892 pg160_p + 0.004439 pg161_c + 0.003805 pg161_p + 0.002288 pg181_c + 0.001961 pg181_p + 0.180021 phe__L_c + 0.000223 pheme_c + 0.214798 pro__L_c + 0.03327 ptrc_c + 0.000223 pydx5p_c + 0.000223 q8h2_c + 0.000223 ribflv_c + 0.209684 ser__L_c + 0.000223 sheme_c + 0.004126 so4_c + 0.006744 spmd_c + 9.8e-05 succoa_c + 0.000223 thf_c + 0.000223 thmpp_c + 0.246506 thr__L_c + 0.055234 trp__L_c + 0.133993 tyr__L_c + 5.5e-05 udcpdp_c + 0.140101 utp_c + 0.411184 val__L_c + 0.000324 zn2_c --> 53.95 adp_c + 53.95 h_c + 53.945874 pi_c + 0.749831 ppi_c,0.0,1000.0,"{'p', 'e', 'c'}",
+BIOMASS_Ec_iJO1366_core_53p95M,E. coli biomass objective function (iJO1366) - core - with 53.95 GAM estimate,0.000223 10fthf_c + 2.6e-05 2fe2s_c + 0.000223 2ohph_c + 0.00026 4fe4s_c + 0.513689 ala__L_c + 0.000223 amet_c + 0.295792 arg__L_c + 0.241055 asn__L_c + 0.241055 asp__L_c + 54.124831 atp_c + 0.000122 bmocogdp_c + 2e-06 btn_c + 0.005205 ca2_c + 0.005205 cl_c + 0.000576 coa_c + 2.5e-05 cobalt2_c + 0.133508 ctp_c + 0.000709 cu2_c + 0.09158 cys__L_c + 0.026166 datp_c + 0.027017 dctp_c + 0.027017 dgtp_c + 0.026166 dttp_c + 0.000223 fad_c + 0.006715 fe2_c + 0.007808 fe3_c + 0.26316 gln__L_c + 0.26316 glu__L_c + 0.612638 gly_c + 0.215096 gtp_c + 48.601527 h2o_c + 0.094738 his__L_c + 0.290529 ile__L_c + 0.195193 k_c + 0.019456 kdo2lipid4_e + 0.450531 leu__L_c + 0.343161 lys__L_c + 0.153686 met__L_c + 0.008675 mg2_c + 0.000223 mlthf_c + 0.000691 mn2_c + 7e-06 mobd_c + 0.013894 murein5px4p_p + 0.001831 nad_c + 0.000447 nadp_c + 0.013013 nh4_c + 0.000323 ni2_c + 0.017868 pe160_c + 0.045946 pe160_p + 0.054154 pe161_c + 0.02106 pe161_p + 0.185265 phe__L_c + 0.000223 pheme_c + 0.221055 pro__L_c + 0.000223 pydx5p_c + 0.000223 ribflv_c + 0.215792 ser__L_c + 0.000223 sheme_c + 0.004338 so4_c + 0.000223 thf_c + 0.000223 thmpp_c + 0.253687 thr__L_c + 0.056843 trp__L_c + 0.137896 tyr__L_c + 5.5e-05 udcpdp_c + 0.144104 utp_c + 0.423162 val__L_c + 0.000341 zn2_c --> 53.95 adp_c + 53.95 h_c + 53.945662 pi_c + 0.773903 ppi_c,0.0,1000.0,"{'p', 'e', 'c'}",
 EX_acgam_e,N-Acetyl-D-glucosamine exchange,acgam_e --> ,0.0,1000.0,{'e'},
 EX_eca4colipa_e,(enterobacterial common antigen)x4 core oligosaccharide lipid A exchange,eca4colipa_e --> ,0.0,1000.0,{'e'},
 EX_acgam1p_e,N-Acetyl-D-glucosamine 1-phosphate exchange,acgam1p_e --> ,0.0,1000.0,{'e'},
@@ -345,7 +345,7 @@ BTNt2ipp,Biotin transport via proton symport (periplasm),btn_p + h_p --> btn_c +
 3HAD160,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C16:0),3hpalmACP_c --> h2o_c + tpalm2eACP_c,0.0,1000.0,{'c'},Y7U_RS04950 or Y7U_RS00910
 14GLUCANabcpp,"1,4-alpha-D-glucan transport via ABC system (periplasm)",14glucan_p + atp_c + h2o_c --> 14glucan_c + adp_c + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS20965 and Y7U_RS20960 and Y7U_RS20955 and Y7U_RS20975
 3HAD161,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C16:1),3hcpalm9eACP_c --> h2o_c + t3c9palmeACP_c,0.0,1000.0,{'c'},Y7U_RS00910 or Y7U_RS04950
-14GLUCANtexi,"1,4-alpha-D-glucan transport via diffusion (extracellular to periplasm) irreversible",14glucan_e --> 14glucan_p,0.0,1000.0,"{'e', 'p'}",Y7U_RS20980
+14GLUCANtexi,"1,4-alpha-D-glucan transport via diffusion (extracellular to periplasm) irreversible",14glucan_e --> 14glucan_p,0.0,1000.0,"{'p', 'e'}",Y7U_RS20980
 3HAD180,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C18:0),3hoctaACP_c --> h2o_c + toctd2eACP_c,0.0,1000.0,{'c'},Y7U_RS04950 or Y7U_RS00910
 EX_cl_e,Chloride exchange,cl_e <=> ,-1000.0,1000.0,{'e'},
 3HAD181,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C18:1),3hcvac11eACP_c --> h2o_c + t3c11vaceACP_c,0.0,1000.0,{'c'},Y7U_RS04950 or Y7U_RS00910
@@ -459,7 +459,7 @@ AACPS2,Acyl-[acyl-carrier-protein] synthetase  (n-C14:1),ACP_c + atp_c + ttdcea_
 AACPS4,Acyl-[acyl-carrier-protein] synthetase  (n-C16:1),ACP_c + atp_c + hdcea_c --> amp_c + hdeACP_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS14740 and Y7U_RS05710
 AACPS5,Acyl-[acyl-carrier-protein] synthetase  (n-C18:1),ACP_c + atp_c + ocdcea_c --> amp_c + octeACP_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS14740 and Y7U_RS05710
 AACPS6,Acyl-[acyl-carrier-protein] synthetase  (n-C18:0),ACP_c + atp_c + ocdca_c --> amp_c + ocdcaACP_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS14740 and Y7U_RS05710
-ACNAMtex,N-acetylneuraminate transport via diffusion (extracellular to periplasm),acnam_e <=> acnam_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS22440 or Y7U_RS04825 or Y7U_RS11575
+ACNAMtex,N-acetylneuraminate transport via diffusion (extracellular to periplasm),acnam_e <=> acnam_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS22440 or Y7U_RS04825 or Y7U_RS11575
 ACONIs,Aconitate isomerase (spontaneous),acon_T_c <=> acon_C_c,-1000.0,1000.0,{'c'},s0001
 ACt2rpp,Acetate reversible transport via proton symport (periplasm),ac_p + h_p <=> ac_c + h_c,-1000.0,1000.0,"{'p', 'c'}",
 ACONMT,Trans-aconitate methyltransferase,acon_T_c + amet_c --> aconm_c + ahcys_c,0.0,1000.0,{'c'},Y7U_RS07975
@@ -487,7 +487,7 @@ EX_dad_2_e,Deoxyadenosine exchange,dad_2_e --> ,0.0,1000.0,{'e'},
 ALCD2x,Alcohol dehydrogenase (ethanol),etoh_c + nad_c <=> acald_c + h_c + nadh_c,-1000.0,1000.0,{'c'},Y7U_RS07765 or Y7U_RS06480 or Y7U_RS01835
 AGM4PH,"N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl-tetrapeptide beta -1,4-N-acetylglucosaminidase",anhgm4p_c + h2o_c --> acgam_c + anhm4p_c,0.0,1000.0,{'c'},Y7U_RS05775
 ACODA,Acetylornithine deacetylase,acorn_c + h2o_c --> ac_c + orn_c,0.0,1000.0,{'c'},Y7U_RS17245
-ACOLIPAabctex,Arabinose modified core oligosaccharide lipid A transport via ABC system (periplasm to extracellular),acolipa_p + atp_c + h2o_c --> acolipa_e + adp_c + h_c + pi_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS16575 and Y7U_RS16580 and Y7U_RS16570 and Y7U_RS22150 and Y7U_RS22155
+ACOLIPAabctex,Arabinose modified core oligosaccharide lipid A transport via ABC system (periplasm to extracellular),acolipa_p + atp_c + h2o_c --> acolipa_e + adp_c + h_c + pi_c,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS16575 and Y7U_RS16580 and Y7U_RS16570 and Y7U_RS22150 and Y7U_RS22155
 ACOTA,Acetylornithine transaminase,acorn_c + akg_c <=> acg5sa_c + glu__L_c,-1000.0,1000.0,{'c'},Y7U_RS09160 or Y7U_RS20400
 ACPPAT120,Acyl-(acyl carrier protein):phosphate acyltransferase (C12:0),ddcaACP_c + h_c + pi_c --> ACP_c + ddcap_c,0.0,1000.0,{'c'},Y7U_RS05710 and Y7U_RS05690
 AGMH,"N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl beta -1,4-N-acetylglucosaminidase",anhgm_c + h2o_c --> acgam_c + anhm_c,0.0,1000.0,{'c'},Y7U_RS05775
@@ -531,7 +531,7 @@ ALAGLUE,L-alanyl-gamma-glutamate epimerase,LalaDglu_c <=> LalaLglu_c,-1000.0,100
 ADNt2pp_copy2,Adenosine transport in via proton symport (periplasm),adn_p + h_p <=> adn_c + h_c,-1000.0,1000.0,"{'p', 'c'}",Y7U_RS12590
 EX_dcyt_e,Deoxycytidine exchange,dcyt_e --> ,0.0,1000.0,{'e'},
 ADNt2pp_copy1,Adenosine transport in via proton symport (periplasm),adn_p + h_p --> adn_c + h_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS15380 or Y7U_RS12520
-ADNtex,Adenosine transport via diffusion (extracellular to periplasm),adn_e <=> adn_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS02120
+ADNtex,Adenosine transport via diffusion (extracellular to periplasm),adn_e <=> adn_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS02120
 ADOCBLS,Adenosylcobalamin 5'-phosphate synthase,agdpcbi_c + rdmbzi_c --> adocbl_c + gmp_c + h_c,0.0,1000.0,{'c'},Y7U_RS10415
 AKGt2rpp,2-oxoglutarate reversible transport via symport (periplasm),akg_p + h_p <=> akg_c + h_c,-1000.0,1000.0,"{'p', 'c'}",Y7U_RS13505
 ALAALAD,D-alanine-D-alanine dipeptidase,alaala_c + h2o_c --> 2.0 ala__D_c,0.0,1000.0,{'c'},Y7U_RS07815
@@ -542,7 +542,7 @@ ALATRS,Alanyl-tRNA synthetase,ala__L_c + atp_c + trnaala_c --> alatrna_c + amp_c
 ALAR,Alanine racemase,ala__L_c <=> ala__D_c,-1000.0,1000.0,{'c'},Y7U_RS06205 or Y7U_RS21070
 ADOCBLabcpp,Adenosylcobalamin transport via ABC system (periplasm),adocbl_p + atp_c + h2o_c --> adocbl_c + adp_c + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS08970 and Y7U_RS08960 and Y7U_RS00805
 ADPT,Adenine phosphoribosyltransferase,ade_c + prpp_c --> amp_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS02415
-ADOCBLtonex,Adenosylcobalimin transport via ton system (extermal),adocbl_e + h_p --> adocbl_p + h_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS17200 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
+ADOCBLtonex,Adenosylcobalimin transport via ton system (extermal),adocbl_e + h_p --> adocbl_p + h_c,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS17200 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
 ADPRDP,ADPribose diphosphatase,adprib_c + h2o_c --> amp_c + 2.0 h_c + r5p_c,0.0,1000.0,{'c'},Y7U_RS20215 or Y7U_RS15730
 ALATA_L,L-alanine transaminase,akg_c + ala__L_c <=> glu__L_c + pyr_c,-1000.0,1000.0,{'c'},Y7U_RS11995 or Y7U_RS12450
 ALATA_D2,D-alanine transaminase,ala__D_c + pydx5p_c --> pyam5p_c + pyr_c,0.0,1000.0,{'c'},Y7U_RS13295 or Y7U_RS04520
@@ -588,8 +588,8 @@ ASNabcpp,L-asparagine transport via ABC system (periplasm),asn__L_p + atp_c + h2
 ARBTNR2,Aerobactin reductase,2.0 arbtn_fe3_c + fmnh2_c --> 2.0 arbtn_c + 2.0 fe2_c + fmn_c + 2.0 h_c,0.0,1000.0,{'c'},
 ARBTNR3,Aerobactin reductase,2.0 arbtn_fe3_c + rbflvrd_c --> 2.0 arbtn_c + 2.0 fe2_c + 2.0 h_c + ribflv_c,0.0,1000.0,{'c'},
 ARBTNexs,Aerobactin Fe-loading reaction (spontaneous),arbtn_e + fe3_e --> arbtn_fe3_e,0.0,1000.0,{'e'},s0001
-ARBTNtex,Aerobactin secretion (to extracellular),arbtn_p + h_p --> arbtn_e + h_c,0.0,1000.0,"{'e', 'p', 'c'}",
-ARBTNtonex,Aerobactin transport via ton system (extracellular),arbtn_fe3_e + h_p --> arbtn_fe3_p + h_c,0.0,1000.0,"{'e', 'p', 'c'}",
+ARBTNtex,Aerobactin secretion (to extracellular),arbtn_p + h_p --> arbtn_e + h_c,0.0,1000.0,"{'p', 'e', 'c'}",
+ARBTNtonex,Aerobactin transport via ton system (extracellular),arbtn_fe3_e + h_p --> arbtn_fe3_p + h_c,0.0,1000.0,"{'p', 'e', 'c'}",
 ARBTNtpp,Aerobactin secretion (to periplasm),arbtn_c + h_p --> arbtn_p + h_c,0.0,1000.0,"{'p', 'c'}",
 ASPt2pp_copy2,L-aspartate transport in via proton symport (periplasm),asp__L_p + h_p <=> asp__L_c + h_c,-1000.0,1000.0,"{'p', 'c'}",
 ATPHs,ATP amine hydrolysis (spontaneous),atp_c + h2o_c + h_c --> itp_c + nh4_c,0.0,1000.0,{'c'},s0001
@@ -704,7 +704,7 @@ CYSDabcpp,D-cysteine uptake via ABC system (periplasm),atp_c + cys__D_p + h2o_c 
 CLPNH160pp,"Cardiolipin hydrolase (periplasm, n-C16:0)",clpn160_p + h2o_p --> h_p + pa160_p + pg160_p,0.0,1000.0,{'p'},
 CYSabcpp,L-cysteine uptake via ABC system (periplasm),atp_c + cys__L_p + h2o_c --> adp_c + cys__L_c + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",
 CLPNH161pp,"Cardiolipin hydrolase (periplasm, n-C16:1)",clpn161_p + h2o_p --> h_p + pa161_p + pg161_p,0.0,1000.0,{'p'},
-CBL1tonex,Cob(1)alamin transport via ton system (extermal),cbl1_e + h_p --> cbl1_p + h_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS17200 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
+CBL1tonex,Cob(1)alamin transport via ton system (extermal),cbl1_e + h_p --> cbl1_p + h_c,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS17200 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
 CLPNH180pp,"Cardiolipin hydrolase (periplasm, n-C18:0)",clpn180_p + h2o_p --> h_p + pa180_p + pg180_p,0.0,1000.0,{'p'},
 CLPNH181pp,"Cardiolipin hydrolase (periplasm, n-C18:1)",clpn181_p + h2o_p --> h_p + pa181_p + pg181_p,0.0,1000.0,{'p'},
 CUt3,Copper transport out via proton antiport,cu_c + h_e --> cu_e + h_c,0.0,1000.0,"{'e', 'c'}",Y7U_RS02965 and Y7U_RS02970 and Y7U_RS02975 and Y7U_RS02980
@@ -720,7 +720,7 @@ CTBTCAL2,Crotonobetaine-CoA Ligase,atp_c + coa_c + ctbt_c --> adp_c + ctbtcoa_c 
 CPGNR1,Coprogen(Fe(III)) reductase,2.0 cpgn_c + fadh2_c --> 2.0 cpgn_un_c + fad_c + 2.0 fe2_c + 2.0 h_c,0.0,1000.0,{'c'},
 CPGNR2,Coprogen(Fe(III)) reductase,2.0 cpgn_c + fmnh2_c --> 2.0 cpgn_un_c + 2.0 fe2_c + fmn_c + 2.0 h_c,0.0,1000.0,{'c'},
 CPGNR3,Coprogen(Fe(III)) reductase,2.0 cpgn_c + rbflvrd_c --> 2.0 cpgn_un_c + 2.0 fe2_c + 2.0 h_c + ribflv_c,0.0,1000.0,{'c'},
-CPGNUtex,Coprogen unloaded secretion (extracellular),cpgn_un_p + h_p --> cpgn_un_e + h_c,0.0,1000.0,"{'e', 'p', 'c'}",
+CPGNUtex,Coprogen unloaded secretion (extracellular),cpgn_un_p + h_p --> cpgn_un_e + h_c,0.0,1000.0,"{'p', 'e', 'c'}",
 CTBTabcpp,Crotonobetaine transport via ABC system (periplasm),atp_c + ctbt_p + h2o_c --> adp_c + ctbt_c + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS13920 and Y7U_RS13925 and Y7U_RS13930
 BWCOS,Tungsten bispterin cofactor synthase,mptamp_c + wco_c --> amp_c + bwco_c + cu2_c,0.0,1000.0,{'c'},Y7U_RS04300
 CRNDabcpp,D-carnitine transport via ABC system (periplasm),atp_c + crn__D_p + h2o_c --> adp_c + crn__D_c + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS13920 and Y7U_RS13925 and Y7U_RS13930
@@ -728,12 +728,12 @@ CRNabcpp,L-carnitine transport via ABC system (periplasm),atp_c + crn_p + h2o_c 
 CRNDt2rpp,D-carnitine outward transport (H+ antiport),crn__D_p + h_p <=> crn__D_c + h_c,-1000.0,1000.0,"{'p', 'c'}",Y7U_RS21375
 CPGNUtpp,Coprogen unloaded secretion,cpgn_un_c + h_p --> cpgn_un_p + h_c,0.0,1000.0,"{'p', 'c'}",
 CPGNexs,Coprogen Fe-loading reaction (spontaneaous),cpgn_un_e + fe3_e --> cpgn_e,0.0,1000.0,{'e'},s0001
-COLIPAPabctex,Core oligosaccharide lipid A diphosphate transport via ABC system (periplasm to extracellular),atp_c + colipap_p + h2o_c --> adp_c + colipap_e + h_c + pi_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS16575 and Y7U_RS16580 and Y7U_RS16570 and Y7U_RS22150 and Y7U_RS22155
-COLIPAabctex,Core oligosaccharide lipid A transport via ABC system (periplasm to extracellular),atp_c + colipa_p + h2o_c --> adp_c + colipa_e + h_c + pi_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS16575 and Y7U_RS16580 and Y7U_RS16570 and Y7U_RS22150 and Y7U_RS22155
+COLIPAPabctex,Core oligosaccharide lipid A diphosphate transport via ABC system (periplasm to extracellular),atp_c + colipap_p + h2o_c --> adp_c + colipap_e + h_c + pi_c,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS16575 and Y7U_RS16580 and Y7U_RS16570 and Y7U_RS22150 and Y7U_RS22155
+COLIPAabctex,Core oligosaccharide lipid A transport via ABC system (periplasm to extracellular),atp_c + colipa_p + h2o_c --> adp_c + colipa_e + h_c + pi_c,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS16575 and Y7U_RS16580 and Y7U_RS16570 and Y7U_RS22150 and Y7U_RS22155
 CRNt2rpp,L-carnitine outward transport (H+ antiport),crn_p + h_p <=> crn_c + h_c,-1000.0,1000.0,"{'p', 'c'}",Y7U_RS21375
-CLIPAabctex,Cold lipid A transport via ABC system (periplasm to extracellular),atp_c + h2o_c + lipa_cold_p --> adp_c + h_c + lipa_cold_e + pi_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS16575 and Y7U_RS16580 and Y7U_RS16570 and Y7U_RS22150 and Y7U_RS22155
+CLIPAabctex,Cold lipid A transport via ABC system (periplasm to extracellular),atp_c + h2o_c + lipa_cold_p --> adp_c + h_c + lipa_cold_e + pi_c,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS16575 and Y7U_RS16580 and Y7U_RS16570 and Y7U_RS22150 and Y7U_RS22155
 CTBTt2rpp,Cronobetaine outward transport (H+ antiport),ctbt_p + h_p <=> ctbt_c + h_c,-1000.0,1000.0,"{'p', 'c'}",Y7U_RS21375
-CBItonex,Cobinamide transport via ton system (extermal),cbi_e + h_p --> cbi_p + h_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS17200 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
+CBItonex,Cobinamide transport via ton system (extermal),cbi_e + h_p --> cbi_p + h_c,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS17200 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
 COBALT2abcpp,Cobalt (Co+2) ABC transporter (periplasm),atp_c + cobalt2_c + h2o_c --> adp_c + cobalt2_p + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS19855
 CPGNabcpp,Coprogen transport via ABC system (periplasm),atp_c + cpgn_p + h2o_c --> adp_c + cpgn_c + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS00780 and Y7U_RS00770 and Y7U_RS00775
 CA2t3pp,Calcium (Ca+2) transport out via proton antiport (periplasm),ca2_c + h_p --> ca2_p + h_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS06355
@@ -763,8 +763,8 @@ DINSt2pp,Deoxyinosine transport in via proton symport (periplasm),din_p + h_p --
 BTS5,Biotin synthase,2fe2s_c + amet_c + dtbt_c --> 2fe1s_c + btn_c + dad_5_c + h_c + met__L_c,0.0,1000.0,{'c'},Y7U_RS04030
 DSERt2pp,D-serine transport in via proton symport (periplasm),h_p + ser__D_p --> h_c + ser__D_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS21895
 DHPPDA2,Diaminohydroxyphosphoribosylaminopryrimidine deaminase (25drapp),25drapp_c + h2o_c + h_c --> 5apru_c + nh4_c,0.0,1000.0,{'c'},Y7U_RS02135
-DADNtex,Deoxyadenosine transport via diffusion (extracellular to periplasm),dad_2_e <=> dad_2_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS02120
-DCYTtex,Deoxycytidine transport via diffusion (extracellular to periplasm),dcyt_e <=> dcyt_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS02120
+DADNtex,Deoxyadenosine transport via diffusion (extracellular to periplasm),dad_2_e <=> dad_2_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS02120
+DCYTtex,Deoxycytidine transport via diffusion (extracellular to periplasm),dcyt_e <=> dcyt_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS02120
 DALAt2pp,D-alanine transport in via proton symport (periplasm),ala__D_p + h_p --> ala__D_c + h_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS21895
 DKGLCNR1,"2,5-diketo-D-gluconate reductase",25dkglcn_c + h_c + nadph_c --> 2dhguln_c + nadp_c,0.0,1000.0,{'c'},Y7U_RS01050 or Y7U_RS15625
 CADVtpp,Lysine/Cadaverine antiporter (periplasm),15dap_c + h_p + lys__L_p --> 15dap_p + h_c + lys__L_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS21500
@@ -777,7 +777,7 @@ CBLAT,Cob(I)alamin adenosyltransferase,atp_c + cbl1_c + h_c <=> adocbl_c + pppi_
 DAGK140,Diacylglycerol kinase (n-C14:0),12dgr140_c + atp_c --> adp_c + h_c + pa140_c,0.0,1000.0,{'c'},Y7U_RS21015
 DAGK161,Diacylglycerol kinase (n-C16:1),12dgr161_c + atp_c --> adp_c + h_c + pa161_c,0.0,1000.0,{'c'},Y7U_RS21015
 DMQMT,3-Dimethylubiquinonol 3-methyltransferase,2omhmbl_c + amet_c --> ahcys_c + h_c + q8h2_c,0.0,1000.0,{'c'},Y7U_RS11685
-DOXRBCNtpp,Doxorubicin transport via TolC system,doxrbcn_p + h_p --> doxrbcn_e + h_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
+DOXRBCNtpp,Doxorubicin transport via TolC system,doxrbcn_p + h_p --> doxrbcn_e + h_c,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
 DHPPD,"2,3-dihydroxyphenylpropionate dehydrogenase",cechddd_c + nad_c --> dhpppn_c + h_c + nadh_c,0.0,1000.0,{'c'},Y7U_RS13245
 DHCINDO,"2,3-dihydroxycinnamate 1,2-dioxygenase",dhcinnm_c + o2_c --> h_c + hkntd_c,0.0,1000.0,{'c'},Y7U_RS01795
 DHDPRy,Dihydrodipicolinate reductase (NADPH),23dhdp_c + h_c + nadph_c --> nadp_c + thdp_c,0.0,1000.0,{'c'},Y7U_RS00150
@@ -803,11 +803,11 @@ DNTPPA,Dihydroneopterin triphosphate pyrophosphatase,ahdt_c + h2o_c --> dhpmp_c 
 CBIAT,Cobinamide adenyltransferase,atp_c + cbi_c + h_c <=> adocbi_c + pppi_c,-1000.0,1000.0,{'c'},Y7U_RS06635
 DOGULNR,"2,3 dioxo-L-gulonate reductase",23doguln_c + h_c + nadh_c --> 3dhguln_c + nad_c,0.0,1000.0,{'c'},Y7U_RS19255
 DPCOAK,Dephospho-CoA kinase,atp_c + dpcoa_c --> adp_c + coa_c + h_c,0.0,1000.0,{'c'},Y7U_RS00525
-ENLIPAabctex,Phosphoethanolamine lipid A transport via ABC system (periplasm to extracellular),atp_c + enlipa_p + h2o_c --> adp_c + enlipa_e + h_c + pi_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS16575 and Y7U_RS16580 and Y7U_RS16570 and Y7U_RS22150 and Y7U_RS22155
+ENLIPAabctex,Phosphoethanolamine lipid A transport via ABC system (periplasm to extracellular),atp_c + enlipa_p + h2o_c --> adp_c + enlipa_e + h_c + pi_c,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS16575 and Y7U_RS16580 and Y7U_RS16570 and Y7U_RS22150 and Y7U_RS22155
 CBMKr,Carbamate kinase,atp_c + co2_c + nh4_c <=> adp_c + cbp_c + 2.0 h_c,-1000.0,1000.0,{'c'},Y7U_RS02670 or Y7U_RS01675 or Y7U_RS14930
 DPR,2-dehydropantoate 2-reductase,2dhp_c + h_c + nadph_c --> nadp_c + pant__R_c,0.0,1000.0,{'c'},Y7U_RS02190 or Y7U_RS18190
 DRPA,Deoxyribose-phosphate aldolase,2dr5p_c --> acald_c + g3p_c,0.0,1000.0,{'c'},Y7U_RS22840
-DURItex,Deoxyuridine transport via diffusion (extracellular to periplasm),duri_e <=> duri_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS02120
+DURItex,Deoxyuridine transport via diffusion (extracellular to periplasm),duri_e <=> duri_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS02120
 CD2abcpp,Cadmium (Cd+2) ABC transporter (periplasm),atp_c + cd2_c + h2o_c --> adp_c + cd2_p + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS19855
 DURIt2pp,Deoxyuridine transport in via proton symport (periplasm),duri_p + h_p --> duri_c + h_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS15380 or Y7U_RS12520
 EDTXS1,Endotoxin Synthesis (lauroyl transferase),ddcaACP_c + kdo2lipid4_c --> ACP_c + kdo2lipid4L_c,0.0,1000.0,{'c'},Y7U_RS05510
@@ -900,7 +900,7 @@ FBP,Fructose-bisphosphatase,fdp_c + h2o_c --> f6p_c + pi_c,0.0,1000.0,{'c'},Y7U_
 CDAPPA181,CDP-Diacylglycerol pyrophostatase (n-C18:1),cdpdodec11eg_c + h2o_c --> cmp_c + 2.0 h_c + pa181_c,0.0,1000.0,{'c'},Y7U_RS17450
 FCI,L-fucose isomerase,fuc__L_c <=> fcl__L_c,-1000.0,1000.0,{'c'},Y7U_RS14560
 FACOAL100t2pp,Fatty-acid-CoA ligase (decanoate transport via vectoral Co-A coupling),atp_c + coa_c + dca_p + h_p --> amp_c + dcacoa_c + h_c + ppi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS09460 or Y7U_RS08915
-FE3HOXUtpp,Fe(III)hydroxamate unloaded secretion (extracellular),fe3hox_un_p + h_p --> fe3hox_un_e + h_c,0.0,1000.0,"{'e', 'p', 'c'}",
+FE3HOXUtpp,Fe(III)hydroxamate unloaded secretion (extracellular),fe3hox_un_p + h_p --> fe3hox_un_e + h_c,0.0,1000.0,"{'p', 'e', 'c'}",
 FE3HOXexs,Fe(III) hydroxamate Fe-loading reaction (spontaneaous),fe3_e + fe3hox_un_e --> fe3hox_e,0.0,1000.0,{'e'},s0001
 FE3abcpp,Iron (III) transport via ABC system (periplasm to cytoplasm),atp_c + fe3_p + h2o_c --> adp_c + fe3_c + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",
 FACOAL120t2pp,Fatty-acid-CoA ligase (dodecanoate transport via vectoral Co-A coupling),atp_c + coa_c + ddca_p + h_p --> amp_c + ddcacoa_c + h_c + ppi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS08915 or Y7U_RS09460
@@ -908,7 +908,7 @@ FECRMR1,Ferrichrome reductase,fadh2_c + 2.0 fecrm_c --> fad_c + 2.0 fe2_c + 2.0 
 CDGR,7-cyano-7-deazaguanine reductase,3.0 h_c + 2.0 nadph_c + preq0_c --> 2.0 nadp_c + preq1_c,0.0,1000.0,{'c'},Y7U_RS14520
 FECRMR2,Ferrichrome reductase,2.0 fecrm_c + fmnh2_c --> 2.0 fe2_c + 2.0 fecrm_un_c + fmn_c + 2.0 h_c,0.0,1000.0,{'c'},
 FECRMR3,Ferrichrome reductase,2.0 fecrm_c + rbflvrd_c --> 2.0 fe2_c + 2.0 fecrm_un_c + 2.0 h_c + ribflv_c,0.0,1000.0,{'c'},
-FECRMUtex,Ferrichrome (minus Fe) secretion (to extracellular),fecrm_un_p + h_p --> fecrm_un_e + h_c,0.0,1000.0,"{'e', 'p', 'c'}",
+FECRMUtex,Ferrichrome (minus Fe) secretion (to extracellular),fecrm_un_p + h_p --> fecrm_un_e + h_c,0.0,1000.0,"{'p', 'e', 'c'}",
 FECRMUtpp,Ferrichrome (minus Fe) secretion (to periplasm),fecrm_un_c + h_p --> fecrm_un_p + h_c,0.0,1000.0,"{'p', 'c'}",
 FACOAL140t2pp,Fatty-acid-CoA ligase (tetradecanoate transport via vectoral Co-A coupling),atp_c + coa_c + h_p + ttdca_p --> amp_c + h_c + ppi_c + tdcoa_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS08915 or Y7U_RS09460
 FACOAL141t2pp,Fatty-acid-CoA ligase (tetradecenoate transport via vectoral Co-A coupling),atp_c + coa_c + h_p + ttdcea_p --> amp_c + h_c + ppi_c + tdecoa_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS08915 or Y7U_RS09460
@@ -927,7 +927,7 @@ FEENTERR3,Fe-enterobactin reduction (Fe(III)-unloading),2.0 feenter_c + rbflvrd_
 FEENTERexs,Enterobactin Fe(III) binding (spontaneous),enter_e + fe3_e --> feenter_e,0.0,1000.0,{'e'},s0001
 FDMO,FMNH2-dependent monooxygenase,fmnh2_c + isetac_c + o2_c --> fmn_c + gcald_c + h2o_c + h_c + so3_c,0.0,1000.0,{'c'},Y7U_RS04855
 CFAS180E,"Cyclopropane fatty acid synthase (Phosphatidylethanolamine, n-C18:0)",2.0 amet_c + pe181_c --> 2.0 ahcys_c + cpe180_c + 2.0 h_c,0.0,1000.0,{'c'},Y7U_RS08710
-FEOXAMUtex,Ferroxamine (minus Fe3) secretion (to extracellular),feoxam_un_p + h_p --> feoxam_un_e + h_c,0.0,1000.0,"{'e', 'p', 'c'}",
+FEOXAMUtex,Ferroxamine (minus Fe3) secretion (to extracellular),feoxam_un_p + h_p --> feoxam_un_e + h_c,0.0,1000.0,"{'p', 'e', 'c'}",
 FEOXAMUtpp,Ferroxamine (minus Fe3) secretion (to periplasm),feoxam_un_c + h_p --> feoxam_un_p + h_c,0.0,1000.0,"{'p', 'c'}",
 CFAS180G,"Cyclopropane fatty acid synthase (Phosphatidylglycerol, n-C18:0)",2.0 amet_c + pg181_c --> 2.0 ahcys_c + cpg180_c + 2.0 h_c,0.0,1000.0,{'c'},Y7U_RS08710
 FEOXAMexs,Ferroxamine Fe3-loading reaction (spontaneous),fe3_e + feoxam_un_e --> feoxam_e,0.0,1000.0,{'e'},s0001
@@ -950,11 +950,11 @@ CFAS160G,"Cyclopropane fatty acid synthase (Phosphatidylglycerol, n-C16:0)",2.0 
 FMNAT,FMN adenylyltransferase,atp_c + fmn_c + h_c --> fad_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS00120
 FE2t3pp,Iron (Fe+2) transport out via proton antiport (periplasm),fe2_c + h_p --> fe2_p + h_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS17465
 FE2tpp,Iron (+2) transport in via permease (no H+),fe2_p --> fe2_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS15760
-FUSAtpp,Fusidic acid transport via TolC system,fusa_p + h_p --> fusa_e + h_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
+FUSAtpp,Fusidic acid transport via TolC system,fusa_p + h_p --> fusa_e + h_c,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
 CHLt2pp,Choline transport via proton symport (periplasm),chol_p + h_p --> chol_c + h_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS01625 or Y7U_RS09440
 FHL,Formate-hydrogen lyase,for_c + h_c --> co2_c + h2_c,0.0,0.0,{'c'},(Y7U_RS21205 and (Y7U_RS12940 and Y7U_RS12945 and Y7U_RS12950 and Y7U_RS12955 and Y7U_RS12960 and Y7U_RS12965 and Y7U_RS12970 and Y7U_RS12975 and Y7U_RS12980 and Y7U_RS12985)) or (Y7U_RS21205 and (Y7U_RS14130 and Y7U_RS14135 and Y7U_RS12970 and Y7U_RS14145 and Y7U_RS14150 and Y7U_RS14155))
 FLVRx,Flavin reductase (NAD),h_c + nadh_c + ribflv_c --> nad_c + rbflvrd_c,0.0,1000.0,{'c'},Y7U_RS17845
-FEENTERtex,Enterochelin transport (secretion periplasm),enter_p + h_p --> enter_e + h_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS15735
+FEENTERtex,Enterochelin transport (secretion periplasm),enter_p + h_p --> enter_e + h_c,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS15735
 FMNRx,FMN reductase,fmn_c + h_c + nadh_c --> fmnh2_c + nad_c,0.0,1000.0,{'c'},Y7U_RS04865 or Y7U_RS17845
 CHLabcpp,Choline transport via ABC system (periplasm),atp_c + chol_p + h2o_c --> adp_c + chol_c + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS11120 and Y7U_RS11125 and Y7U_RS11130 and Y7U_RS11135
 FLDR2,Flavodoxin reductase (NADPH),2.0 flxso_c + nadph_c --> 2.0 flxr_c + h_c + nadp_c,0.0,1000.0,{'c'},(Y7U_RS03545 and Y7U_RS17420) or (Y7U_RS15040 and Y7U_RS17420)
@@ -975,13 +975,13 @@ FORt2pp,"Formate transport via proton symport (uptake only, periplasm)",for_p + 
 FORtppi,Formate transport via diffusion (cytoplasm to periplasm),for_c --> for_p,0.0,1000.0,"{'p', 'c'}",Y7U_RS04695 or Y7U_RS12995
 FE2abcpp,Iron (II) transport via ABC system (periplasm),atp_c + fe2_p + h2o_c --> adp_c + fe2_c + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS20150
 FE2t2pp,Iron (II) transport in via proton symport (periplasm),fe2_p + h_p --> fe2_c + h_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS12515
-FECRMtonex,Ferrichrome transport via ton system (extracellular),fecrm_e + h_p --> fecrm_p + h_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS00765 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
+FECRMtonex,Ferrichrome transport via ton system (extracellular),fecrm_e + h_p --> fecrm_p + h_c,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS00765 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
 FRD2,Fumarate reductase,fum_c + mql8_c --> mqn8_c + succ_c,0.0,1000.0,{'c'},Y7U_RS21605 and Y7U_RS21610 and Y7U_RS21615 and Y7U_RS21620
 CHOLD,Choline dehydrogenase,chol_c + nad_c --> betald_c + h_c + nadh_c,0.0,1000.0,{'c'},Y7U_RS01610
 FRUK,Fructose-1-phosphate kinase,atp_c + f1p_c --> adp_c + fdp_c + h_c,0.0,1000.0,{'c'},Y7U_RS11330
 FRULYSK,Fructoselysine Kinase,atp_c + frulys_c --> adp_c + frulysp_c + h_c,0.0,1000.0,{'c'},Y7U_RS20330
 FRULYSDG,Fructoselysine phosphate deglycase,frulysp_c + h2o_c <=> g6p_c + lys__L_c,-1000.0,1000.0,{'c'},Y7U_RS20340
-FEENTERtonex,Fe-enterobactin transport via ton system (extracellular),feenter_e + h_p --> feenter_p + h_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS03035 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
+FEENTERtonex,Fe-enterobactin transport via ton system (extracellular),feenter_e + h_p --> feenter_p + h_c,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS03035 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
 FE3DHBZSabcpp,"Ferric 2,3-dihydroxybenzoylserine transport via ABC system (periplasm)",atp_c + fe3dhbzs_p + h2o_c --> adp_c + fe3dhbzs_c + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS03080 and Y7U_RS03060 and Y7U_RS03070 and Y7U_RS03065
 FE3DCITabcpp,Iron transport from ferric-dicitrate via ABC system (periplasm),atp_c + fe3dcit_p + h2o_c --> adp_c + 2.0 cit_c + fe3_c + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS22300 and Y7U_RS22295 and Y7U_RS22290 and Y7U_RS22285
 FRULYSt2pp,Fructoselysine transport via proton symport (periplasm),frulys_p + h_p --> frulys_c + h_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS20345
@@ -1016,7 +1016,7 @@ GAMptspp,D-glucosamine transport via PEP:Pyr PTS (periplasm),gam_p + pep_c --> g
 G3PAT161,Glycerol-3-phosphate acyltransferase (C16:1),glyc3p_c + hdeACP_c --> 1hdec9eg3p_c + ACP_c,0.0,1000.0,{'c'},Y7U_RS05710 and Y7U_RS21010
 G3PT,Glycerol-3-phosphatase,glyc3p_c + h2o_c --> glyc_c + pi_c,0.0,1000.0,{'c'},Y7U_RS04275
 G3PAT180,Glycerol-3-phosphate acyltransferase (C18:0),glyc3p_c + ocdcaACP_c --> 1odecg3p_c + ACP_c,0.0,1000.0,{'c'},Y7U_RS05710 and Y7U_RS21010
-GLCtex_copy2,Glucose transport via diffusion (extracellular to periplasm),glc__D_e --> glc__D_p,0.0,1000.0,"{'e', 'p'}",Y7U_RS20980
+GLCtex_copy2,Glucose transport via diffusion (extracellular to periplasm),glc__D_e --> glc__D_p,0.0,1000.0,"{'p', 'e'}",Y7U_RS20980
 G3PAT181,Glycerol-3-phosphate acyltransferase (C18:1),glyc3p_c + octeACP_c --> 1odec11eg3p_c + ACP_c,0.0,1000.0,{'c'},Y7U_RS05710 and Y7U_RS21010
 G6PP,Glucose-6-phosphate phosphatase,g6p_c + h2o_c --> glc__D_c + pi_c,0.0,1000.0,{'c'},Y7U_RS04275
 G6Pt6_2pp,Glucose-6-phosphate transport via phosphate antiport (periplasm),g6p_p + 2.0 pi_c --> g6p_c + 2.0 pi_p,0.0,1000.0,"{'p', 'c'}",Y7U_RS18770
@@ -1093,7 +1093,7 @@ GMPR,GMP reductase,gmp_c + 2.0 h_c + nadph_c --> imp_c + nadp_c + nh4_c,0.0,1000
 GLYCLTDy,Glycolate dehydrogenase (NADP),glx_c + h_c + nadph_c --> glyclt_c + nadp_c,0.0,1000.0,{'c'},Y7U_RS05380 or Y7U_RS19380
 GLYTRS,Glycyl-tRNA synthetase,atp_c + gly_c + trnagly_c --> amp_c + glytrna_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS19345 and Y7U_RS19340
 GSNt2pp,Guanosine transport in via proton symport (periplasm),gsn_p + h_p --> gsn_c + h_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS15380
-GUAtex,Guanine transport via diffusion (extracellular to periplasm),gua_e <=> gua_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS02120
+GUAtex,Guanine transport via diffusion (extracellular to periplasm),gua_e <=> gua_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS02120
 GTHPi_copy1,Glutathione peridoxase,2.0 gthrd_c + h2o2_c --> gthox_c + 2.0 h2o_c,0.0,1000.0,{'c'},Y7U_RS08965
 GTPDPK,GTP diphosphokinase,atp_c + gtp_c --> amp_c + gdptp_c + h_c,0.0,1000.0,{'c'},Y7U_RS14465
 GPDDA2,Glycerophosphodiester phosphodiesterase (Glycerophosphoethanolamine),g3pe_c + h2o_c --> etha_c + glyc3p_c + h_c,0.0,1000.0,{'c'},Y7U_RS19965
@@ -1140,7 +1140,7 @@ GLCURt2rpp,"D-glucuronate transport via proton symport, reversible (periplasm)",
 HEMEOS,Heme O synthase,frdp_c + h2o_c + pheme_c --> hemeO_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS02205
 GSPMDA,Glutathionylspermidine amidase,gtspmd_c + h2o_c --> gthrd_c + spmd_c,0.0,1000.0,{'c'},Y7U_RS15505
 GSPMDS,Glutathionylspermidine synthetase,atp_c + gthrd_c + spmd_c --> adp_c + gtspmd_c + h_c + pi_c,0.0,1000.0,{'c'},Y7U_RS15505
-HDCEAtexi,Hexadecenoate transport via facilitated irreversible diffusion (extracellular to periplasm),hdcea_e --> hdcea_p,0.0,1000.0,"{'e', 'p'}",Y7U_RS12265
+HDCEAtexi,Hexadecenoate transport via facilitated irreversible diffusion (extracellular to periplasm),hdcea_e --> hdcea_p,0.0,1000.0,"{'p', 'e'}",Y7U_RS12265
 GTHOr,Glutathione oxidoreductase,gthox_c + h_c + nadph_c <=> 2.0 gthrd_c + nadp_c,-1000.0,1000.0,{'c'},Y7U_RS19690
 GCALDD,Glycolaldehyde dehydrogenase,gcald_c + h2o_c + nad_c --> glyclt_c + 2.0 h_c + nadh_c,0.0,1000.0,{'c'},Y7U_RS07435
 GTHRDabcpp,Reduced glutathione via ABC system (periplasm),atp_c + gthrd_p + h2o_c --> adp_c + gthrd_c + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS04310 and Y7U_RS04315 and Y7U_RS04320 and Y7U_RS04325
@@ -1155,7 +1155,7 @@ HKNDDH,"2-hydroxy-6-ketonona-2,4-dienedioic acid hydrolase",h2o_c + hkndd_c --> 
 GLCabcpp,D-glucose transport via ABC system (periplasm),atp_c + glc__D_p + h2o_c --> adp_c + glc__D_c + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS11225 and Y7U_RS11230 and Y7U_RS11220
 HG2abcpp,Mercury (Hg+2) ABC transporter (periplasm),atp_c + h2o_c + hg2_c --> adp_c + h_c + hg2_p + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS19855
 HG2t3pp,Mercury (Hg+2) transport out via proton antiport (periplasm),h_p + hg2_c --> h_c + hg2_p,0.0,1000.0,"{'p', 'c'}",Y7U_RS17465
-HDCAtexi,Hexadecanoate transport via facilitated irreversible diffusion (extracellular to periplasm),hdca_e --> hdca_p,0.0,1000.0,"{'e', 'p'}",Y7U_RS12265
+HDCAtexi,Hexadecanoate transport via facilitated irreversible diffusion (extracellular to periplasm),hdca_e --> hdca_p,0.0,1000.0,"{'p', 'e'}",Y7U_RS12265
 HPPPNDO,"2,3-dihydroxypheylpropionate 1,2-dioxygenase",dhpppn_c + o2_c --> h_c + hkndd_c,0.0,1000.0,{'c'},Y7U_RS01795
 HPYRRx,Hydroxypyruvate reductase (NADH),h_c + hpyr_c + nadh_c --> glyc__R_c + nad_c,0.0,1000.0,{'c'},Y7U_RS05380 or Y7U_RS19380
 GTPCII2,GTP cyclohydrolase II (25drapp),gtp_c + 3.0 h2o_c --> 25drapp_c + for_c + 2.0 h_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS06695
@@ -1176,7 +1176,7 @@ GGPTRCO,Gamma glutamyl putrescine oxidase,ggptrc_c + h2o_c + o2_c --> ggbutal_c 
 HEPK1,LPS heptose kinase I (LPS core synthesis),atp_c + hhlipa_c --> adp_c + h_c + phhlipa_c,0.0,1000.0,{'c'},Y7U_RS18965
 GDPTPDP,Guanosine 3'-diphosphate 5'-triphosphate 3'-diphosphatase,gdptp_c + h2o_c --> gtp_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS18865
 HEPK2,LPS heptose kinase II (LPS core synthesis),atp_c + hphhlipa_c --> adp_c + h_c + phphhlipa_c,0.0,1000.0,{'c'},Y7U_RS18990
-K2L4Aabctex,KDO(2)-lipid IV A transport via ABC system (periplasm to extracellular),atp_c + h2o_c + kdo2lipid4_p --> adp_c + h_c + kdo2lipid4_e + pi_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS16575 and Y7U_RS16580 and Y7U_RS16570 and Y7U_RS22150 and Y7U_RS22155
+K2L4Aabctex,KDO(2)-lipid IV A transport via ABC system (periplasm to extracellular),atp_c + h2o_c + kdo2lipid4_p --> adp_c + h_c + kdo2lipid4_e + pi_c,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS16575 and Y7U_RS16580 and Y7U_RS16570 and Y7U_RS22150 and Y7U_RS22155
 HEPT1,Heptosyltransferase I (LPS core synthesis),adphep_LD_c + lipa_c --> adp_c + h_c + hlipa_c,0.0,1000.0,{'c'},Y7U_RS19010
 GDPDPK,GDP diphosphokinase,atp_c + gdp_c --> amp_c + h_c + ppgpp_c,0.0,1000.0,{'c'},Y7U_RS14465 or Y7U_RS18865
 KAS14,Beta-ketoacyl-ACP synthase,acACP_c + h_c + malACP_c --> ACP_c + actACP_c + co2_c,0.0,1000.0,{'c'},Y7U_RS12165 or Y7U_RS05715
@@ -1186,7 +1186,7 @@ GDPMNH,GDP-mannose mannosyl hydrolase,gdpmann_c + h2o_c --> gdp_c + h_c + man_c,
 KAS15,Beta-ketoacyl-ACP synthase (2),accoa_c + h_c + malACP_c --> actACP_c + co2_c + coa_c,0.0,1000.0,{'c'},Y7U_RS05695
 INSH,Inosine hydrolase,h2o_c + ins_c --> hxan_c + rib__D_c,0.0,1000.0,{'c'},Y7U_RS00145
 INSt2pp_copy1,Inosine transport in via proton symport (periplasm),h_p + ins_p --> h_c + ins_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS15380
-INStex,Inosine transport via diffusion (extracellular to periplasm),ins_e <=> ins_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS02120
+INStex,Inosine transport via diffusion (extracellular to periplasm),ins_e <=> ins_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS02120
 HEPT3,Heptosyltransferase III (LPS core synthesis),adphep_LD_c + phhlipa_c --> adp_c + h_c + hphhlipa_c,0.0,1000.0,{'c'},Y7U_RS18955
 HEPT4,Heptosyltransferase IV (LPS core synthesis),adphep_LD_c + gggagicolipa_c --> adp_c + colipa_c + h_c,0.0,1000.0,{'c'},Y7U_RS19000
 HETZK,Hydroxyethylthiazole kinase,4mhetz_c + atp_c --> 4mpetz_c + adp_c + h_c,0.0,1000.0,{'c'},Y7U_RS10990
@@ -1245,7 +1245,7 @@ IDOND2,L-indonate 5-dehydrogenase (NADP),5dglcn_c + h_c + nadph_c --> idon__L_c 
 LIPOt2pp,Lipoate transport via proton symport (periplasm),h_p + lipoate_p --> h_c + lipoate_c,0.0,1000.0,"{'p', 'c'}",
 GLBRAN2,"1,4-alpha-glucan branching enzyme (glycogen -> bglycogen)",glycogen_c --> bglycogen_c,0.0,1000.0,{'c'},Y7U_RS20040
 LALDO2x,D-Lactaldehyde:NAD+ 1-oxidoreductase,h_c + mthgxl_c + nadh_c --> lald__D_c + nad_c,0.0,1000.0,{'c'},Y7U_RS17305
-LIPAabctex,Lipid A transport via ABC system (periplasm to extracellular),atp_c + h2o_c + lipa_p --> adp_c + h_c + lipa_e + pi_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS16575 and Y7U_RS16580 and Y7U_RS16570 and Y7U_RS22150 and Y7U_RS22155
+LIPAabctex,Lipid A transport via ABC system (periplasm to extracellular),atp_c + h2o_c + lipa_p --> adp_c + h_c + lipa_e + pi_c,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS16575 and Y7U_RS16580 and Y7U_RS16570 and Y7U_RS22150 and Y7U_RS22155
 ILETRS,Isoleucyl-tRNA synthetase,atp_c + ile__L_c + trnaile_c --> amp_c + iletrna_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS00125
 IG3PS,Imidazole-glycerol-3-phosphate synthase,gln__L_c + prlp_c --> aicar_c + eig3p_c + glu__L_c + h_c,0.0,1000.0,{'c'},Y7U_RS10580 and Y7U_RS10590
 IGPS,Indole-3-glycerol-phosphate synthase,2cpr5p_c + h_c --> 3ig3p_c + co2_c + h2o_c,0.0,1000.0,{'c'},Y7U_RS06600
@@ -1343,12 +1343,12 @@ LYSt2pp,L-lysine transport in via proton symport (periplasm),h_p + lys__L_p --> 
 LYXI,Lyxose isomerase,lyx__L_c --> xylu__L_c,0.0,1000.0,{'c'},Y7U_RS17530
 LYXt2pp,L-Lyxose transport via proton symport (periplasm),h_p + lyx__L_p --> h_c + lyx__L_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS17505
 MALt3pp,L-malate transport out via proton antiport (periplasm),h_p + mal__L_c --> h_c + mal__L_p,0.0,1000.0,"{'p', 'c'}",
-MALTHXtexi,Maltohexaose transport via diffusion (extracellular to periplasm) irreversible,malthx_e --> malthx_p,0.0,1000.0,"{'e', 'p'}",Y7U_RS20980
-MALTPTtexi,MaltopentaoseMaltotriose transport via diffusion (extracellular to periplasm) irreversible,maltpt_e --> maltpt_p,0.0,1000.0,"{'e', 'p'}",Y7U_RS20980
+MALTHXtexi,Maltohexaose transport via diffusion (extracellular to periplasm) irreversible,malthx_e --> malthx_p,0.0,1000.0,"{'p', 'e'}",Y7U_RS20980
+MALTPTtexi,MaltopentaoseMaltotriose transport via diffusion (extracellular to periplasm) irreversible,maltpt_e --> maltpt_p,0.0,1000.0,"{'p', 'e'}",Y7U_RS20980
 M1PD,Mannitol-1-phosphate 5-dehydrogenase,mnl1p_c + nad_c <=> f6p_c + h_c + nadh_c,-1000.0,1000.0,{'c'},Y7U_RS19120
-MALTTRtexi,Maltotriose transport via diffusion (extracellular to periplasm) irreversible,malttr_e --> malttr_p,0.0,1000.0,"{'e', 'p'}",Y7U_RS20980
+MALTTRtexi,Maltotriose transport via diffusion (extracellular to periplasm) irreversible,malttr_e --> malttr_p,0.0,1000.0,"{'p', 'e'}",Y7U_RS20980
 GLGC,Glucose-1-phosphate adenylyltransferase,atp_c + g1p_c + h_c --> adpglc_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS20050
-MALTTTRtexi,MaltotetraoseMaltotriose transport via diffusion (extracellular to periplasm) irreversible,maltttr_e --> maltttr_p,0.0,1000.0,"{'e', 'p'}",Y7U_RS20980
+MALTTTRtexi,MaltotetraoseMaltotriose transport via diffusion (extracellular to periplasm) irreversible,maltttr_e --> maltttr_p,0.0,1000.0,"{'p', 'e'}",Y7U_RS20980
 MALTHXabcpp,Maltohexaose transport via ABC system (periplasm),atp_c + h2o_c + malthx_p --> adp_c + h_c + malthx_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS20965 and Y7U_RS20960 and Y7U_RS20955 and Y7U_RS20975
 MALTPTabcpp,Maltopentaose transport via ABC system (periplasm),atp_c + h2o_c + maltpt_p --> adp_c + h_c + maltpt_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS20965 and Y7U_RS20960 and Y7U_RS20955 and Y7U_RS20975
 MALCOAMT,Malonyl-CoA methyltransferase,amet_c + malcoa_c --> ahcys_c + malcoame_c,0.0,1000.0,{'c'},Y7U_RS04040
@@ -1356,7 +1356,7 @@ MALDDH,Malate decarboxylating oxidoreductase (decarboxylating),mal__D_c + nad_c 
 MALTTRabcpp,Maltotriose transport via ABC system (periplasm),atp_c + h2o_c + malttr_p --> adp_c + h_c + malttr_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS20965 and Y7U_RS20960 and Y7U_RS20955 and Y7U_RS20975
 GLNS,Glutamine synthetase,atp_c + glu__L_c + nh4_c --> adp_c + gln__L_c + h_c + pi_c,0.0,1000.0,{'c'},Y7U_RS17710 or Y7U_RS06810
 MALTTTRabcpp,Maltotetraose transport via ABC system (periplasm),atp_c + h2o_c + maltttr_p --> adp_c + h_c + maltttr_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS20965 and Y7U_RS20960 and Y7U_RS20955 and Y7U_RS20975
-MALTtexi,MaltoseMaltotriose transport via diffusion (extracellular to periplasm) irreversible,malt_e --> malt_p,0.0,1000.0,"{'e', 'p'}",Y7U_RS20980
+MALTtexi,MaltoseMaltotriose transport via diffusion (extracellular to periplasm) irreversible,malt_e --> malt_p,0.0,1000.0,"{'p', 'e'}",Y7U_RS20980
 MEOHtrpp,Methanol reversible transport via diffusion (periplasm),meoh_p <=> meoh_c,-1000.0,1000.0,"{'p', 'c'}",s0001
 METOX1s,Methionine oxidation (spontaneous),h2o2_c + met__L_c --> h2o_c + metsox_S__L_c,0.0,1000.0,{'c'},s0001
 METOX2s,Methionine oxidation 2 (spontaneous),h2o2_c + met__L_c --> h2o_c + metsox_R__L_c,0.0,1000.0,{'c'},s0001
@@ -1373,7 +1373,7 @@ MCITD,2-methylcitrate dehydratase,2mcit_c --> 2mcacn_c + h2o_c,0.0,1000.0,{'c'},
 MALt2_3pp,Malate transport via proton symport (3 H) (periplasm),3.0 h_p + mal__L_p --> 3.0 h_c + mal__L_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS21445 or Y7U_RS21530
 MALTptspp,Maltose transport via PEP:Pyr PTS (periplasm),malt_p + pep_c --> malt6p_c + pyr_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS12650 and Y7U_RS08495 and Y7U_RS12640 and Y7U_RS12645
 MG2t3_2pp,Magnesium (Mg+2) transport in/out via proton antiport (periplasm),2.0 h_c + mg2_p <=> 2.0 h_p + mg2_c,-1000.0,1000.0,"{'p', 'c'}",
-MINOHPtexi,Myo-inositol phosphate transport via diffusion (extracellular to periplasm),minohp_e --> minohp_p,0.0,1000.0,"{'e', 'p'}",
+MINOHPtexi,Myo-inositol phosphate transport via diffusion (extracellular to periplasm),minohp_e --> minohp_p,0.0,1000.0,"{'p', 'e'}",
 MLDCP1App,"Murein L,D-carboxypeptidase (murein5px4p) (periplasm)",h2o_p + murein5px4p_p --> alaala_p + murein3px4p_p,0.0,1000.0,{'p'},
 MLDCP1Bpp,"Murein L,D-carboxypeptidase (murein4p4p) (periplasm)",h2o_p + murein4p4p_p --> ala__D_p + murein4p3p_p,0.0,1000.0,{'p'},
 MLDCP2App,"Murein L,D-carboxypeptidase (murein5p5p) (periplasm)",h2o_p + murein5p5p_p --> alaala_p + murein5p3p_p,0.0,1000.0,{'p'},
@@ -1389,7 +1389,7 @@ MANAO,Mannonate oxidoreductase,mana_c + nad_c <=> fruur_c + h_c + nadh_c,-1000.0
 METTRS,Methionyl-tRNA synthetase,atp_c + met__L_c + trnamet_c --> amp_c + mettrna_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS11045
 GLUABUTt7pp,4-aminobutyrate/glutamate antiport (periplasm),4abut_c + glu__L_p <=> 4abut_p + glu__L_c,-1000.0,1000.0,"{'p', 'c'}",Y7U_RS07835
 MICITDr,2-methylisocitrate dehydratase,2mcacn_c + h2o_c <=> micit_c,-1000.0,1000.0,{'c'},Y7U_RS00600
-MINCYCtpp,Minocycline transport via TolC system,h_p + mincyc_p --> h_c + mincyc_e,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
+MINCYCtpp,Minocycline transport via TolC system,h_p + mincyc_p --> h_c + mincyc_e,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
 MANGLYCptspp,2-O-alpha-mannosyl-D-glycerate transport via PEP:Pyr PTS (periplasm),manglyc_p + pep_c --> man6pglyc_c + pyr_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS03795 and Y7U_RS12640 and Y7U_RS12645
 MANPGH,2-O-alpha-mannosyl-6-phosphate-D-glycerate hydrolase,h2o_c + man6pglyc_c --> glyc__R_c + man6p_c,0.0,1000.0,{'c'},Y7U_RS03800
 MCITL2,Methylisocitrate lyase,micit_c <=> pyr_c + succ_c,-1000.0,1000.0,{'c'},Y7U_RS01715
@@ -1450,7 +1450,7 @@ MOAT2,3-deoxy-D-manno-octulosonic acid transferase,ckdo_c + kdolipid4_c --> cmp_
 MMM,Methylmalonyl-CoA mutase,succoa_c --> mmcoa__S_c,0.0,1000.0,{'c'},Y7U_RS15145
 MNLptspp,Mannitol transport via PEP:Pyr PTS (periplasm),mnl_p + pep_c --> mnl1p_c + pyr_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS19125 and Y7U_RS12640 and Y7U_RS12645
 MOAT3C,3-deoxy-D-manno-octulosonic acid transferase III (LPS core biosynthesis),ckdo_c + phphhlipa_c --> cmp_c + h_c + kphphhlipa_c,0.0,1000.0,{'c'},Y7U_RS18995
-NOVBCNtex,Novobiocin transport via diffusion (extracellular to periplasm),novbcn_e <=> novbcn_p,-1000.0,1000.0,"{'e', 'p'}",s0001
+NOVBCNtex,Novobiocin transport via diffusion (extracellular to periplasm),novbcn_e <=> novbcn_p,-1000.0,1000.0,"{'p', 'e'}",s0001
 MOCDS,Molybdopterin cytidine dinucleotide synthase,ctp_c + h_c + moco_c --> mococdp_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS14945
 MOBDabcpp,Molybdate transport via ABC system (periplasm),atp_c + h2o_c + mobd_p --> adp_c + h_c + mobd_c + pi_c,0.0,1000.0,"{'p', 'c'}",(Y7U_RS03970 and Y7U_RS03975 and Y7U_RS03980) or (Y7U_RS12675 and Y7U_RS12685 and Y7U_RS12680 and Y7U_RS17455) or (Y7U_RS12675 and Y7U_RS12690 and Y7U_RS12685 and Y7U_RS12680)
 MLTGY1pp,Murein lytic transglycosylase (murein4p4p) (periplasm),murein4p4p_p --> 2.0 anhgm4p_p,0.0,1000.0,{'p'},Y7U_RS13330 or Y7U_RS15375 or Y7U_RS22900 or Y7U_RS14615 or Y7U_RS14040 or Y7U_RS06220
@@ -1475,7 +1475,7 @@ NADH10,NADH dehydrogenase (menaquinone-8 & 0 protons),h_c + mqn8_c + nadh_c --> 
 NNATr,Nicotinate-nucleotide adenylyltransferase,atp_c + h_c + nicrnt_c <=> dnad_c + ppi_c,-1000.0,1000.0,{'c'},Y7U_RS03330
 NADH5,NADH dehydrogenase (ubiquinone-8 ),h_c + nadh_c + q8_c --> nad_c + q8h2_c,0.0,1000.0,{'c'},Y7U_RS05785
 NADH16pp,NADH dehydrogenase (ubiquinone-8 & 3 protons) (periplasm),4.0 h_c + nadh_c + q8_c --> 3.0 h_p + nad_c + q8h2_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS11920 and Y7U_RS11925 and Y7U_RS11930 and Y7U_RS11935 and Y7U_RS11940 and Y7U_RS11945 and Y7U_RS11950 and Y7U_RS11955 and Y7U_RS11960 and Y7U_RS11965 and Y7U_RS11970 and Y7U_RS11975 and Y7U_RS11980
-O16A4COLIPAabctex,O16 antigen (x4) core oligosaccharide lipid A transport via ABC system (periplasm to extracellular),atp_c + h2o_c + o16a4colipa_p --> adp_c + h_c + o16a4colipa_e + pi_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS16575 and Y7U_RS16580 and Y7U_RS16570 and Y7U_RS22150 and Y7U_RS22155
+O16A4COLIPAabctex,O16 antigen (x4) core oligosaccharide lipid A transport via ABC system (periplasm to extracellular),atp_c + h2o_c + o16a4colipa_p --> adp_c + h_c + o16a4colipa_e + pi_c,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS16575 and Y7U_RS16580 and Y7U_RS16570 and Y7U_RS22150 and Y7U_RS22155
 NTPP9,Nucleoside triphosphate pyrophosphorylase (itp),h2o_c + itp_c --> h_c + imp_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS15325
 NTPP10,Nucleoside triphosphate pyrophosphorylase (ditp),ditp_c + h2o_c --> dimp_c + h_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS15325
 NADH17pp,NADH dehydrogenase (menaquinone-8 & 3 protons) (periplasm),4.0 h_c + mqn8_c + nadh_c --> 3.0 h_p + mql8_c + nad_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS11920 and Y7U_RS11925 and Y7U_RS11930 and Y7U_RS11935 and Y7U_RS11940 and Y7U_RS11945 and Y7U_RS11950 and Y7U_RS11955 and Y7U_RS11960 and Y7U_RS11965 and Y7U_RS11970 and Y7U_RS11975 and Y7U_RS11980
@@ -1567,7 +1567,7 @@ OMPHHX,2-octaprenyl-6-methoxyphenol hydroxylase,2omph_c + 0.5 o2_c --> 2ombzl_c,
 OP4ENH,2-oxopent-4-enoate hydratase,h2o_c + op4en_c --> 4h2opntn_c,0.0,1000.0,{'c'},Y7U_RS01805
 PAPA180,Phosphatidate phosphatase (n-C18:0),h2o_c + pa180_c --> 12dgr180_c + pi_c,0.0,1000.0,{'c'},Y7U_RS06700
 OPHHX,2-Octaprenylphenol hydroxylase,2oph_c + 0.5 o2_c --> 2ohph_c,0.0,1000.0,{'c'},Y7U_RS17880
-NOVBCNtpp,Novobiocin transport via TolC system,h_p + novbcn_p --> h_c + novbcn_e,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
+NOVBCNtpp,Novobiocin transport via TolC system,h_p + novbcn_p --> h_c + novbcn_e,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
 OPHBDC,Octaprenyl-hydroxybenzoate decarboxylase,3ophb_c + h_c --> 2oph_c + co2_c,0.0,1000.0,{'c'},Y7U_RS17850 and Y7U_RS12105
 PDX5PO2,Pyridoxine 5'-phosphate oxidase (anaerboic,nad_c + pdx5p_c --> h_c + nadh_c + pydx5p_c,0.0,1000.0,{'c'},
 ORNDC,Ornithine Decarboxylase,h_c + orn_c --> co2_c + ptrc_c,0.0,1000.0,{'c'},Y7U_RS15385
@@ -1610,7 +1610,7 @@ PDH,Pyruvate dehydrogenase,coa_c + nad_c + pyr_c --> accoa_c + co2_c + nadh_c,0.
 PDX5POi,Pyridoxine 5'-phosphate oxidase,o2_c + pdx5p_c --> h2o2_c + pydx5p_c,0.0,1000.0,{'c'},Y7U_RS08590
 NADTRHD,NAD transhydrogenase,nad_c + nadph_c --> nadh_c + nadp_c,0.0,1000.0,{'c'},Y7U_RS17220 or (Y7U_RS08400 and Y7U_RS08405)
 PGCD,Phosphoglycerate dehydrogenase,3pg_c + nad_c --> 3php_c + h_c + nadh_c,0.0,1000.0,{'c'},Y7U_RS15125
-PHEMEtiex,Protoheme transport irreversible out via diffusion (periplasm to extracellular),pheme_p --> pheme_e,0.0,1000.0,"{'e', 'p'}",
+PHEMEtiex,Protoheme transport irreversible out via diffusion (periplasm to extracellular),pheme_p --> pheme_e,0.0,1000.0,"{'p', 'e'}",
 PDX5PS,Pyridoxine 5'-phosphate synthase,dxyl5p_c + nad_c + phthr_c --> co2_c + 2.0 h2o_c + h_c + nadh_c + pdx5p_c + pi_c,0.0,1000.0,{'c'},Y7U_RS00270 and Y7U_RS13375
 NAMNPP,Nicotinic acid mononucleotide pyrophosphorylase,atp_c + h2o_c + nac_c + prpp_c --> adp_c + nicrnt_c + pi_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS04835
 PDXPP,Pyridoxine 5-phosphate phosphatase,h2o_c + pdx5p_c --> pi_c + pydxn_c,0.0,1000.0,{'c'},Y7U_RS03985
@@ -1768,7 +1768,7 @@ NTD10pp,5'-nucleotidase (XMP),h2o_p + xmp_p --> pi_p + xtsn_p,0.0,1000.0,{'p'},Y
 PUNP5,Purine-nucleoside phosphorylase (Inosine),ins_c + pi_c <=> hxan_c + r1p_c,-1000.0,1000.0,{'c'},Y7U_RS12595 or Y7U_RS22855
 PUNP6,Purine-nucleoside phosphorylase (Deoxyinosine),din_c + pi_c <=> 2dr1p_c + hxan_c,-1000.0,1000.0,{'c'},Y7U_RS12595 or Y7U_RS22855
 R1PK,Ribose 1-phosphokinase,atp_c + r1p_c --> adp_c + h_c + r15bp_c,0.0,1000.0,{'c'},
-RFAMPtex,Rifampin transport via diffusion (extracellular to periplasm),rfamp_e <=> rfamp_p,-1000.0,1000.0,"{'e', 'p'}",s0001
+RFAMPtex,Rifampin transport via diffusion (extracellular to periplasm),rfamp_e <=> rfamp_p,-1000.0,1000.0,"{'p', 'e'}",s0001
 RMI,L-rhamnose isomerase,rmn_c <=> rml_c,-1000.0,1000.0,{'c'},Y7U_RS17530
 QMO2,Quinol monooxygenase (Ubiquinol-8),2.0 o2_c + q8h2_c --> 2.0 h_c + 2.0 o2s_c + q8_c,0.0,1000.0,{'c'},Y7U_RS15705
 NTD10,5'-nucleotidase (XMP),h2o_c + xmp_c --> pi_c + xtsn_c,0.0,1000.0,{'c'},Y7U_RS14265
@@ -1777,7 +1777,7 @@ RMNtpp,L-rhamnose transport via proton symport (periplasm),h_p + rmn_p --> h_c +
 NTD11,5'-nucleotidase (IMP),h2o_c + imp_c --> ins_c + pi_c,0.0,1000.0,{'c'},Y7U_RS14265
 RNTR1c2,Ribonucleoside-triphosphate reductase (ATP) (flavodoxin),atp_c + 2.0 flxr_c + 2.0 h_c --> datp_c + 2.0 flxso_c + h2o_c,0.0,1000.0,{'c'},(Y7U_RS03545 and Y7U_RS17420 and Y7U_RS22040 and Y7U_RS22035) or (Y7U_RS15040 and Y7U_RS17420 and Y7U_RS22040 and Y7U_RS22035) or (Y7U_RS03545 and Y7U_RS22040) or (Y7U_RS15040 and Y7U_RS22040)
 RNDR3,Ribonucleoside-diphosphate reductase (CDP),cdp_c + trdrd_c --> dcdp_c + h2o_c + trdox_c,0.0,1000.0,{'c'},((Y7U_RS11700 and Y7U_RS11705) and Y7U_RS18160) or ((Y7U_RS11700 and Y7U_RS11705) and Y7U_RS13480)
-RFAMPtpp,Rifampin transport via TolC system,h_p + rfamp_p --> h_c + rfamp_e,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
+RFAMPtpp,Rifampin transport via TolC system,h_p + rfamp_p --> h_c + rfamp_e,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
 RNTR2c2,Ribonucleoside-triphosphate reductase (GTP) (flavodoxin),2.0 flxr_c + gtp_c + 2.0 h_c --> dgtp_c + 2.0 flxso_c + h2o_c,0.0,1000.0,{'c'},(Y7U_RS03545 and Y7U_RS17420 and Y7U_RS22040 and Y7U_RS22035) or (Y7U_RS15040 and Y7U_RS17420 and Y7U_RS22040 and Y7U_RS22035) or (Y7U_RS03545 and Y7U_RS22040) or (Y7U_RS15040 and Y7U_RS22040)
 SELGTHR,Selenate glutathione reductase,4.0 gthrd_c + 2.0 h_c + slnt_c --> dgslnt_c + gthox_c + 3.0 h2o_c,0.0,1000.0,{'c'},
 SELGTHR2,Selenate glutathione reductase II,dgslnt_c + h_c + nadph_c --> gslnt_c + gthrd_c + nadp_c,0.0,1000.0,{'c'},
@@ -1879,10 +1879,10 @@ SUCCt2_2pp,Succinate transport via proton symport (2 H) (periplasm),2.0 h_p + su
 TMAOR2pp,Trimethylamine N-oxide reductase (demethylmenaquinol 8) (periplasm),2dmmql8_c + h_p + tmao_p --> 2dmmq8_c + h2o_p + tma_p,0.0,1000.0,"{'p', 'c'}",(Y7U_RS05185 and Y7U_RS05190) or (Y7U_RS09830 and Y7U_RS09835)
 TMDPP,Thymidine phosphorylase,pi_c + thymd_c <=> 2dr1p_c + thym_c,-1000.0,1000.0,{'c'},Y7U_RS22845
 TDSR1,Thiol:disulfide reductase (DsbC),dsbcox_p + dsbdrd_c --> dsbcrd_p + dsbdox_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS15030 and Y7U_RS21520
-TTRCYCtpp,Tetracycline transport via TolC system,h_p + ttrcyc_p --> h_c + ttrcyc_e,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
+TTRCYCtpp,Tetracycline transport via TolC system,h_p + ttrcyc_p --> h_c + ttrcyc_e,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
 TRPAS2,Tryptophanase (L-tryptophan),h2o_c + trp__L_c <=> indole_c + nh4_c + pyr_c,-1000.0,1000.0,{'c'},Y7U_RS18530
-TTDCAtexi,Tetradecanoate transport via facilitated irreversible diffusion (extracellular to periplasm),ttdca_e --> ttdca_p,0.0,1000.0,"{'e', 'p'}",Y7U_RS12265
-TTDCEAtexi,Tetradecenoate transport via facilitated irreversible diffusion (extracellular to periplasm),ttdcea_e --> ttdcea_p,0.0,1000.0,"{'e', 'p'}",Y7U_RS12265
+TTDCAtexi,Tetradecanoate transport via facilitated irreversible diffusion (extracellular to periplasm),ttdca_e --> ttdca_p,0.0,1000.0,"{'p', 'e'}",Y7U_RS12265
+TTDCEAtexi,Tetradecenoate transport via facilitated irreversible diffusion (extracellular to periplasm),ttdcea_e --> ttdcea_p,0.0,1000.0,"{'p', 'e'}",Y7U_RS12265
 THMabcpp,Thiamine transport via ABC system (periplasm),atp_c + h2o_c + thm_p --> adp_c + h_c + pi_c + thm_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS00345 and Y7U_RS00340 and Y7U_RS00335
 SPMDAT1,Spermidine acetyltransferase,accoa_c + spmd_c --> N1aspmd_c + coa_c + h_c,0.0,1000.0,{'c'},Y7U_RS08305
 TKT2,Transketolase,e4p_c + xu5p__D_c <=> f6p_c + g3p_c,-1000.0,1000.0,{'c'},Y7U_RS12845
@@ -1967,7 +1967,7 @@ URIt2pp_copy2,Uridine transport in via proton symport (periplasm),h_p + uri_p <=
 URIt2pp_copy1,Uridine transport in via proton symport (periplasm),h_p + uri_p --> h_c + uri_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS12520 or Y7U_RS15380
 SPMDt3pp,Spermidine transport out via proton antiport (periplasm),h_p + spmd_c --> h_c + spmd_p,0.0,1000.0,"{'p', 'c'}",Y7U_RS08385 and Y7U_RS08390
 XTSNt2rpp,Xanthosine transport via proton symport (periplasm),h_p + xtsn_p <=> h_c + xtsn_c,-1000.0,1000.0,"{'p', 'c'}",Y7U_RS12590
-URItex,Uridine transport via diffusion (extracellular to periplasm),uri_e <=> uri_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS02120
+URItex,Uridine transport via diffusion (extracellular to periplasm),uri_e <=> uri_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS02120
 EX_4hphac_e,4 hydroxyphenylacetate exchange,4hphac_e --> ,0.0,1000.0,{'e'},
 SUCBZL,O-succinylbenzoate-CoA ligase,atp_c + coa_c + sucbz_c --> amp_c + ppi_c + sbzcoa_c,0.0,1000.0,{'c'},Y7U_RS11840
 URIK2,Uridine kinase (GTP:Uridine),gtp_c + uri_c --> gdp_c + h_c + ump_c,0.0,1000.0,{'c'},Y7U_RS10795
@@ -2056,7 +2056,7 @@ TDPDRR,DTDP-4-dehydrorhamnose reductase,dtdp4d6dm_c + h_c + nadph_c --> dtdprmn_
 ZN2t3pp,Zinc (Zn+2) transport out via proton antiport (periplasm),h_p + zn2_c --> h_c + zn2_p,0.0,1000.0,"{'p', 'c'}",Y7U_RS17465 or Y7U_RS03910
 TARTD,L(+)-tartrate dehydratase,tartr__L_c --> h2o_c + oaa_c,0.0,1000.0,{'c'},Y7U_RS15885 and Y7U_RS15890
 ZN2tpp,Zinc transport in via permease (no H+),zn2_p --> zn2_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS15760
-SALCHS4FEtonex,Salmochelin S4 Fe III transport via ton system extracellular ,h_p + salchs4fe_e --> h_c + salchs4fe_p,0.0,1000.0,"{'e', 'p', 'c'}",(Y7U_RS03035 or Y7U_RS11265) and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
+SALCHS4FEtonex,Salmochelin S4 Fe III transport via ton system extracellular ,h_p + salchs4fe_e --> h_c + salchs4fe_p,0.0,1000.0,"{'p', 'e', 'c'}",(Y7U_RS03035 or Y7U_RS11265) and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
 SALCHS4FEabcpp,Salmochelin S4 Fe III transport via ABC system periplasm ,atp_c + h2o_c + salchs4fe_p --> adp_c + h_c + pi_c + salchs4fe_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS03080 and Y7U_RS03060 and Y7U_RS03070 and Y7U_RS03065
 LYSAM,"Lysine 2,3-aminomutase",lys__L_c --> 36dahx_c,0.0,1000.0,{'c'},Y7U_RS21570
 TARTRt7pp,Tartrate/succinate antiporter (periplasm),succ_c + tartr__L_p <=> succ_p + tartr__L_c,-1000.0,1000.0,"{'p', 'c'}",Y7U_RS15895
@@ -2067,7 +2067,7 @@ SLCYSS,O-acetyl-L-serine sulfhydrylase,acser_c + tsul_c --> ac_c + scys__L_c,0.0
 CHITPH,Chitobiose-6-phosphate hydrolase,chit6p_c + h2o_c --> acgam6p_c + acgam_c,0.0,0.0,{'c'},Y7U_RS09085
 EX_frmd_e,Formamide exchange,frmd_e --> ,0.0,1000.0,{'e'},
 EX_cellb_e,Cellobiose exchange,cellb_e --> ,0.0,1000.0,{'e'},
-TCBt2ex,Tricarballylate transport into periplasm,tcb_e --> tcb_p,0.0,1000.0,"{'e', 'p'}",
+TCBt2ex,Tricarballylate transport into periplasm,tcb_e --> tcb_p,0.0,1000.0,"{'p', 'e'}",
 EX_colipaOA_e,Membrane LPS mixture Exchange,colipaOA_e --> ,0.0,1000.0,{'e'},
 EX_salchsx_e,Salmochelin SX exchange,salchsx_e --> ,0.0,1000.0,{'e'},
 EX_AEP_e,AEP exchange,2ameph_e --> ,0.0,1000.0,{'e'},
@@ -2103,8 +2103,8 @@ EX_rbt_e,Ribitol exchange,rbt_e --> ,0.0,1000.0,{'e'},
 EX_udcpo5_e,Undecaprenyl diphosphate galactose-rhamnose-mannose-abequose-acetyl Exchange,udcpo5_e --> ,0.0,1000.0,{'e'},
 EX_guln__L_e,L-gulonate Exchange,guln__L_e --> ,0.0,1000.0,{'e'},
 EX_feroxG_e,Ferrioxamine G exchange,feroxG_e --> ,0.0,1000.0,{'e'},
-DRIBtex,Deoxyribose transport via diffusion extracellular to periplasm ,drib_e <=> drib_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
-3PGtex,3 Phospho D glycerate transport via diffusion extracellular to periplasm ,3pg_e <=> 3pg_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
+DRIBtex,Deoxyribose transport via diffusion extracellular to periplasm ,drib_e <=> drib_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
+3PGtex,3 Phospho D glycerate transport via diffusion extracellular to periplasm ,3pg_e <=> 3pg_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
 RNDR3b,Ribonucleoside-diphosphate reductase (CDP) (glutaredoxin),cdp_c + grxrd_c --> dcdp_c + grxox_c + h2o_c,0.0,1000.0,{'c'},(Y7U_RS04410 and (Y7U_RS13910 and Y7U_RS13915)) or (Y7U_RS19065 and (Y7U_RS13910 and Y7U_RS13915)) or (Y7U_RS08670 and (Y7U_RS13910 and Y7U_RS13915)) or (Y7U_RS05560 and (Y7U_RS13910 and Y7U_RS13915))
 ADOCBLPS,Adenosylcobalamin phosphate synthase,5prdmbz_c + agdpcbi_c --> adocblp_c + gmp_c + h_c,0.0,1000.0,{'c'},Y7U_RS10415
 OAAt2_2pp,Oxaloacetate transport via proton symport 2 H  periplasm ,2.0 h_p + oaa_p --> 2.0 h_c + oaa_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS19525
@@ -2114,7 +2114,7 @@ RNDR1b,Ribonucleoside-diphosphate reductase (ADP) (glutaredoxin),adp_c + grxrd_c
 EX_13ppd_e,"1,3-Propanediol exchange",13ppd_e --> ,0.0,1000.0,{'e'},
 APG3PAT161,Acyl-phosphate:glycerol-3-phosphate acyltransferase (C16:1),glyc3p_c + hdceap_c --> 1hdec9eg3p_c + h_c + pi_c,0.0,1000.0,{'c'},Y7U_RS15875
 EX_abt__D_e,D-Arabitol exchange,abt__D_e --> ,0.0,1000.0,{'e'},
-ECA4COLIPAabctex,Enterobacterial common antigen (x4) core oligosaccharide lipid A transport via ABC system (periplasm to extracellular),atp_c + eca4colipa_p + h2o_c --> adp_c + eca4colipa_e + h_c + pi_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS16575 and Y7U_RS16580 and Y7U_RS16570 and Y7U_RS22150 and Y7U_RS22155
+ECA4COLIPAabctex,Enterobacterial common antigen (x4) core oligosaccharide lipid A transport via ABC system (periplasm to extracellular),atp_c + eca4colipa_p + h2o_c --> adp_c + eca4colipa_e + h_c + pi_c,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS16575 and Y7U_RS16580 and Y7U_RS16570 and Y7U_RS22150 and Y7U_RS22155
 CTECOAI8_copy2,3-cis-2-trans-enoyl-CoA isomerase,odecoa_c --> od2coa_c,0.0,1000.0,{'c'},Y7U_RS17835
 SALCHS2FEabcpp,Salmochelin s2 Fe III transport via ABC system periplasm,atp_c + h2o_c + salchs2fe_p --> adp_c + h_c + pi_c + salchs2fe_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS03080 and Y7U_RS03060 and Y7U_RS03070 and Y7U_RS03065
 EX_fe_e,Fe[e] Exchange,fe_e --> ,0.0,1000.0,{'e'},
@@ -2129,41 +2129,41 @@ CTECOAI6_copy2,3-cis-2-trans-enoyl-CoA isomerase,tdecoa_c --> td2coa_c,0.0,1000.
 VPAMTr_copy2,Valine-pyruvate aminotransferase,3mob_c + ala__L_c --> pyr_c + val__L_c,0.0,1000.0,{'c'},Y7U_RS19275
 CITL,Citrate lyase,cit_c --> ac_c + oaa_c,0.0,1000.0,{'c'},(Y7U_RS03200 and Y7U_RS03205 and Y7U_RS03210) and Y7U_RS03195
 EX_kokdolipidA_e,KO-KDO-LipidA Exchange,kokdolipidA_e --> ,0.0,1000.0,{'e'},
-DXYLUDtex,1-deoxy-d-xyluose transport,dxyl_e <=> dxyl_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
-SALCHSXtex,Salmochelin SX via diffusion extracellular to periplasm ,salchsx_e <=> salchsx_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
+DXYLUDtex,1-deoxy-d-xyluose transport,dxyl_e <=> dxyl_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
+SALCHSXtex,Salmochelin SX via diffusion extracellular to periplasm ,salchsx_e <=> salchsx_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
 HACD1i,3-hydroxyacyl-CoA dehydrogenase (acetoacetyl-CoA),3hbcoa_c + nad_c --> aacoa_c + h_c + nadh_c,0.0,1000.0,{'c'},Y7U_RS17835 or Y7U_RS12250
 HACD8i,3-hydroxyacyl-CoA dehydrogenase (3-oxooctadecanoyl-CoA),3hodcoa_c + nad_c --> 3ohodcoa_c + h_c + nadh_c,0.0,1000.0,{'c'},Y7U_RS17835 or Y7U_RS12250
 HACD6i,3-hydroxyacyl-CoA dehydrogenase (3-oxotetradecanoyl-CoA),3htdcoa_c + nad_c --> 3otdcoa_c + h_c + nadh_c,0.0,1000.0,{'c'},Y7U_RS17835 or Y7U_RS12250
 HACD7i,3-hydroxyacyl-CoA dehydrogenase (3-oxohexadecanoyl-CoA),3hhdcoa_c + nad_c --> 3ohdcoa_c + h_c + nadh_c,0.0,1000.0,{'c'},Y7U_RS17835 or Y7U_RS12250
 ENTERH,Enterobactin hydrolase,enter_c + h2o_c --> 23dhbzs3_c,0.0,1000.0,{'c'},Y7U_RS03040
-GULNLtex,L-gulonate transport,guln__L_e <=> guln__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
-ICITtex,Citrate transport via diffusion extracellular to periplasm ,icit_e <=> icit_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
+GULNLtex,L-gulonate transport,guln__L_e <=> guln__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
+ICITtex,Citrate transport via diffusion extracellular to periplasm ,icit_e <=> icit_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
 LEUt4rpp,L-leucine transport in via sodium symport,leu__L_p + na1_p <=> leu__L_c + na1_c,-1000.0,1000.0,"{'p', 'c'}",Y7U_RS02065
-CYSItex,L cystine transport via diffusion extracellular to periplasm ,cysi__L_e <=> cysi__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
+CYSItex,L cystine transport via diffusion extracellular to periplasm ,cysi__L_e <=> cysi__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
 EX_3hoxpac_e,3 hydroxy phenylacetic acid exhcnage,3hoxpac_e --> ,0.0,1000.0,{'e'},
 GTHPi_copy2,Glutathione peridoxase,2.0 gthrd_c + h2o2_c --> gthox_c + 2.0 h2o_c,0.0,1000.0,{'c'},Y7U_RS08965
 4HTHRK,4-Hydroxy-L-threonine kinase,4hthr_c + atp_c --> adp_c + h_c + phthr_c,0.0,1000.0,{'c'},Y7U_RS00015
-OAAtex,Oxaloacetate transport via diffusion extracellular to periplasm ,oaa_e <=> oaa_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS07240 or Y7U_RS01230 or Y7U_RS11575
+OAAtex,Oxaloacetate transport via diffusion extracellular to periplasm ,oaa_e <=> oaa_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS07240 or Y7U_RS01230 or Y7U_RS11575
 EX_o6a4colipa_e, O6 antigen x4 core oligosaccharide lipid A exchange,o6a4colipa_e --> ,0.0,1000.0,{'e'},
-TETtex,Tetrathionate transport via diffusion extracellular to periplasm ,tet_e <=> tet_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
-TAGtex,D Tagatose transport via diffusion extracellular to periplasm ,tag__D_e <=> tag__D_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
+TETtex,Tetrathionate transport via diffusion extracellular to periplasm ,tet_e <=> tet_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
+TAGtex,D Tagatose transport via diffusion extracellular to periplasm ,tag__D_e <=> tag__D_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
 MECDPDH2,"2C-methyl-D-erythritol 2,4 cyclodiphosphate dehydratase",2mecdp_c + nadh_c --> h2mb4p_c + h2o_c + nad_c,0.0,1000.0,{'c'},Y7U_RS13115
 RNMK,Ribosylnicotinamide kinase,atp_c + rnam_c --> adp_c + h_c + nmn_c,0.0,1000.0,{'c'},Y7U_RS22885
 PFOR,Pyruvate flavodoxin oxidoreductase,coa_c + fldox_c + h_c + pyr_c --> accoa_c + co2_c + fldrd_c,0.0,1000.0,{'c'},(Y7U_RS03545 and Y7U_RS07245) or (Y7U_RS15040 and Y7U_RS07245)
-ACONCtex,Cisaconitat transport via diffusion extracellular to periplasm ,acon_C_e <=> acon_C_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
-AIRStex,Aminoimidazole riboside transport via diffusion extracellular to periplasm ,airs_e <=> airs_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
-AEPtex,AEP transport via diffusion extracellular to periplasm ,2ameph_e <=> 2ameph_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
+ACONCtex,Cisaconitat transport via diffusion extracellular to periplasm ,acon_C_e <=> acon_C_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
+AIRStex,Aminoimidazole riboside transport via diffusion extracellular to periplasm ,airs_e <=> airs_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
+AEPtex,AEP transport via diffusion extracellular to periplasm ,2ameph_e <=> 2ameph_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
 EX_4hoxpac_e,4 hydroxy phenylacetic acid exhcnage,4hoxpac_e --> ,0.0,1000.0,{'e'},
-4HTHRtex,4-hydroxy-L-threonine transport,4hthr_e <=> 4hthr_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
+4HTHRtex,4-hydroxy-L-threonine transport,4hthr_e <=> 4hthr_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
 DM_lipidA_core_e_p,Core lipidA exhcnage,lipidA_core_e_p --> ,0.0,1000.0,{'p'},
-2PGtex,D Glycerate 2 phosphate transport via diffusion extracellular to periplasm ,2pg_e <=> 2pg_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
+2PGtex,D Glycerate 2 phosphate transport via diffusion extracellular to periplasm ,2pg_e <=> 2pg_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
 CITt7pp,Citrate transport via succinate antiport (periplasm),cit_p + succ_c --> cit_c + succ_p,0.0,1000.0,"{'p', 'c'}",Y7U_RS03185
-FE3DHBZStonex,"Ferric 2,3-dihydroxybenzoylserine transport via ton system (extracellular)",fe3dhbzs_e + h_p --> fe3dhbzs_p + h_c,0.0,1000.0,"{'e', 'p', 'c'}",(Y7U_RS04185 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)) or (Y7U_RS11265 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590))
+FE3DHBZStonex,"Ferric 2,3-dihydroxybenzoylserine transport via ton system (extracellular)",fe3dhbzs_e + h_p --> fe3dhbzs_p + h_c,0.0,1000.0,"{'p', 'e', 'c'}",(Y7U_RS04185 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)) or (Y7U_RS11265 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590))
 PHACOAOR,Phenylacetyl-CoA oxygenase/reductase,h2_c + o2_c + phaccoa_c --> 2dhphaccoa_c,0.0,1000.0,{'c'},Y7U_RS07310 and Y7U_RS07320 and Y7U_RS07305 and Y7U_RS07315 and Y7U_RS07300
 EX_3ntym_e,3ntyramine Exchange reaction,3ntym_e --> ,0.0,1000.0,{'e'},
 PRASCSi_copy2,Phosphoribosylaminoimidazolesuccinocarboxamide synthase,5aizc_c + asp__L_c + atp_c <=> 25aics_c + adp_c + h_c + pi_c,-1000.0,1000.0,{'c'},Y7U_RS12910
 AGMPTRCtpp,Agmatine/putrescine antiporter (periplasm),agm_p + ptrc_c <=> agm_c + ptrc_p,-1000.0,1000.0,"{'p', 'c'}",Y7U_RS02985
-FEOXAMtonex,Ferroxamine transport via ton system (extracellular),feoxam_e + h_p --> feoxam_p + h_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS00765 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
+FEOXAMtonex,Ferroxamine transport via ton system (extracellular),feoxam_e + h_p --> feoxam_p + h_c,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS00765 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
 APG3PAT180,Acyl-phosphate:glycerol-3-phosphate acyltransferase (C18:0),glyc3p_c + ocdcap_c --> 1odecg3p_c + h_c + pi_c,0.0,1000.0,{'c'},Y7U_RS15875
 EX_6apa_e,6 amino penicillanic acid exchange,6apa_e --> ,0.0,1000.0,{'e'},
 APG3PAT181,Acyl-phosphate:glycerol-3-phosphate acyltransferase (C18:1),glyc3p_c + ocdceap_c --> 1odec11eg3p_c + h_c + pi_c,0.0,1000.0,{'c'},Y7U_RS15875
@@ -2174,347 +2174,347 @@ URIDK2r,Uridylate kinase (dUMP),atp_c + dump_c <=> adp_c + dudp_c,-1000.0,1000.0
 EX_peng_e,Penicillin G exchange,peng_e --> ,0.0,1000.0,{'e'},
 UPLA4NT,Undecaprenyl phosphate 4-amino-4-deoxy L-arabinose synthase,udcpp_c + udpLa4n_c --> uLa4n_c + udp_c,0.0,1000.0,{'c'},Y7U_RS11805
 PSUDS,Pseudouridylate synthase,2.0 h_c + r5p_c + ura_c --> h2o_c + psd5p_c,0.0,1000.0,{'c'},Y7U_RS13545
-FE3DCITtonex,Ferric-dicitrate transport via ton system (extracellular),fe3dcit_e + h_p --> fe3dcit_p + h_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS22305 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
-FE3HOXtonex,Fe(III)hydroxamine transport via ton system (extracellular),fe3hox_e + h_p --> fe3hox_p + h_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS00765 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
+FE3DCITtonex,Ferric-dicitrate transport via ton system (extracellular),fe3dcit_e + h_p --> fe3dcit_p + h_c,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS22305 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
+FE3HOXtonex,Fe(III)hydroxamine transport via ton system (extracellular),fe3hox_e + h_p --> fe3hox_p + h_c,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS00765 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
 PAPSR2,Phosphoadenylyl-sulfate reductase (glutaredoxin),grxrd_c + paps_c --> grxox_c + 2.0 h_c + pap_c + so3_c,0.0,1000.0,{'c'},(Y7U_RS14355 and Y7U_RS04410) or (Y7U_RS14355 and Y7U_RS05560) or (Y7U_RS14355 and Y7U_RS08670) or (Y7U_RS14355 and Y7U_RS19065)
-FOAMtex,Formamide transport via diffusion extracellular to periplasm ,frmd_e <=> frmd_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
+FOAMtex,Formamide transport via diffusion extracellular to periplasm ,frmd_e <=> frmd_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS07240 or Y7U_RS11575
 BSORx,Biotin sulfoxide reductase,btnso_c + h_c + nadh_c --> btn_c + h2o_c + nad_c,0.0,1000.0,{'c'},Y7U_RS19390
 BSORy,Biotin sulfoxide reductase,btnso_c + h_c + nadph_c --> btn_c + h2o_c + nadp_c,0.0,1000.0,{'c'},Y7U_RS19390
 GLUSy,Glutamate synthase (NADPH),akg_c + gln__L_c + h_c + nadph_c --> 2.0 glu__L_c + nadp_c,0.0,1000.0,{'c'},Y7U_RS16635 and Y7U_RS16640
 EX_pac_e,Phenylacetic acid exchange,pac_e --> ,0.0,1000.0,{'e'},
 EX_salcn_e,Salicin exchange,salcn_e --> ,0.0,1000.0,{'e'},
-ABUTtex,4-aminobutyrate transport via diffusion (extracellular to periplasm),4abut_e <=> 4abut_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+ABUTtex,4-aminobutyrate transport via diffusion (extracellular to periplasm),4abut_e <=> 4abut_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 EX_galam_e,D Galactosamine exchange,galam_e --> ,0.0,1000.0,{'e'},
-PACALDtex,Phenethylacetaldehyde transport via diffusion (extracellular to periplasm),pacald_e <=> pacald_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-HIStex,L-histidine transport via diffusion (extracellular to periplasm),his__L_e <=> his__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+PACALDtex,Phenethylacetaldehyde transport via diffusion (extracellular to periplasm),pacald_e <=> pacald_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+HIStex,L-histidine transport via diffusion (extracellular to periplasm),his__L_e <=> his__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 EX_raffin_e,Raffinose exchange,raffin_e --> ,0.0,1000.0,{'e'},
-URAtex,Uracil transport via diffusion (extracellular to periplasm),ura_e <=> ura_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+URAtex,Uracil transport via diffusion (extracellular to periplasm),ura_e <=> ura_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 EX_arab__D_e,D Arabinose exchange,arab__D_e --> ,0.0,1000.0,{'e'},
-UREAtex,Urea transport via diffusion (extracellular to periplasm),urea_e <=> urea_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-HOMtex,L-homoserine transport via diffusion (extracellular to periplasm),hom__L_e <=> hom__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+UREAtex,Urea transport via diffusion (extracellular to periplasm),urea_e <=> urea_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+HOMtex,L-homoserine transport via diffusion (extracellular to periplasm),hom__L_e <=> hom__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 3NTYROXDApp,3 Nitrotyramine oxygen oxidoreductase deaminating  flavin containing   periplasm ,3ntym_p + h2o_p + o2_p --> 4h3npacald_p + h2o2_p + nh4_p,0.0,1000.0,{'p'},Y7U_RS07290
-ACACtex,Acetoacetate transport via diffusion (extracellular to periplasm),acac_e <=> acac_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-ACALDtex,Acetaldehyde transport via diffusion (extracellular to periplasm),acald_e <=> acald_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-DIMPtex,DIMP transport via diffusion (extracellular to periplasm),dimp_e <=> dimp_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-VALtex,L-valine transport via diffusion (extracellular to periplasm),val__L_e <=> val__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-DMSOtex,Dimethyl sulfoxide transport via diffusion (extracellular to periplasm),dmso_e <=> dmso_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-ACGAtex,N-Acetyl-D-glucosamine transport via diffusion (extracellular to periplasm),acgam_e <=> acgam_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-DMStex,Dimethyl sulfide transport via diffusion (extracellular to periplasm),dms_e <=> dms_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-HYXNtex,Hypoxanthine transport via diffusion (extracellular to periplasm),hxan_e <=> hxan_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-HPPPNtex,3-(3-hydroxyphenyl)propionate transport via diffusion (extracellular to periplasm),3hpppn_e <=> 3hpppn_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230
-DINStex,Deoxyinosine transport via diffusion (extracellular to periplasm),din_e <=> din_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-ACGAL1Ptex,N-acetyl-D-galactosamine 1-phosphate transport via diffusion (extracellular to periplasm),acgal1p_e <=> acgal1p_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-ACGALtex,N-acetyl-D-galactosamine transport via diffusion (extracellular to periplasm),acgal_e <=> acgal_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-HXAtex,Hexanoate transport via diffusion (extracellular to periplasm),hxa_e <=> hxa_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS11575 or Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240
-XANtex,Xanthine transport via diffusion (extracellular to periplasm),xan_e <=> xan_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-Htex,Proton transport via diffusion (extracellular to periplasm),h_e <=> h_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230
-DOPAtex,Dopamine transport via diffusion (extracellular to periplasm),dopa_e <=> dopa_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-DOXRBCNtex,Doxorubicin transport via diffusion (extracellular to periplasm),doxrbcn_e <=> doxrbcn_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS04825 or Y7U_RS01230
-XMPtex,XMP transport via diffusion (extracellular to periplasm),xmp_e <=> xmp_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-ACGAM1Ptex,N-acetyl-D-glucosamine 1-phosphate transport via diffusion (extracellular to periplasm),acgam1p_e <=> acgam1p_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-XTSNtex,Xanthosine transport via diffusion (extracellular to periplasm),xtsn_e <=> xtsn_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+ACACtex,Acetoacetate transport via diffusion (extracellular to periplasm),acac_e <=> acac_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+ACALDtex,Acetaldehyde transport via diffusion (extracellular to periplasm),acald_e <=> acald_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+DIMPtex,DIMP transport via diffusion (extracellular to periplasm),dimp_e <=> dimp_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+VALtex,L-valine transport via diffusion (extracellular to periplasm),val__L_e <=> val__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+DMSOtex,Dimethyl sulfoxide transport via diffusion (extracellular to periplasm),dmso_e <=> dmso_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+ACGAtex,N-Acetyl-D-glucosamine transport via diffusion (extracellular to periplasm),acgam_e <=> acgam_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+DMStex,Dimethyl sulfide transport via diffusion (extracellular to periplasm),dms_e <=> dms_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+HYXNtex,Hypoxanthine transport via diffusion (extracellular to periplasm),hxan_e <=> hxan_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+HPPPNtex,3-(3-hydroxyphenyl)propionate transport via diffusion (extracellular to periplasm),3hpppn_e <=> 3hpppn_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230
+DINStex,Deoxyinosine transport via diffusion (extracellular to periplasm),din_e <=> din_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+ACGAL1Ptex,N-acetyl-D-galactosamine 1-phosphate transport via diffusion (extracellular to periplasm),acgal1p_e <=> acgal1p_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+ACGALtex,N-acetyl-D-galactosamine transport via diffusion (extracellular to periplasm),acgal_e <=> acgal_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+HXAtex,Hexanoate transport via diffusion (extracellular to periplasm),hxa_e <=> hxa_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS11575 or Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240
+XANtex,Xanthine transport via diffusion (extracellular to periplasm),xan_e <=> xan_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+Htex,Proton transport via diffusion (extracellular to periplasm),h_e <=> h_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230
+DOPAtex,Dopamine transport via diffusion (extracellular to periplasm),dopa_e <=> dopa_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+DOXRBCNtex,Doxorubicin transport via diffusion (extracellular to periplasm),doxrbcn_e <=> doxrbcn_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS04825 or Y7U_RS01230
+XMPtex,XMP transport via diffusion (extracellular to periplasm),xmp_e <=> xmp_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+ACGAM1Ptex,N-acetyl-D-glucosamine 1-phosphate transport via diffusion (extracellular to periplasm),acgam1p_e <=> acgam1p_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+XTSNtex,Xanthosine transport via diffusion (extracellular to periplasm),xtsn_e <=> xtsn_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 DADK_copy2,Deoxyadenylate kinase,atp_c + damp_c <=> adp_c + dadp_c,-1000.0,1000.0,{'c'},Y7U_RS02440
-ACMANAtex,N-acetyl-D-mannosamine transport via diffusion (extracellular to periplasm),acmana_e <=> acmana_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+ACMANAtex,N-acetyl-D-mannosamine transport via diffusion (extracellular to periplasm),acmana_e <=> acmana_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 34DHALDD,Aldehyde dehydrogenase  3 4 dihydroxyphenylacetaldehyde  NAD ,34dhpac_c + h2o_c + nad_c --> 34dhpha_c + 2.0 h_c + nadh_c,0.0,1000.0,{'c'},Y7U_RS07285
-PEAMNtex,Phenethylamine transport via diffusion (extracellular to periplasm),peamn_e <=> peamn_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-ACMUMtex,N-acetylmuramate transport via diffusion (extracellular to periplasm),acmum_e --> acmum_p,0.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+PEAMNtex,Phenethylamine transport via diffusion (extracellular to periplasm),peamn_e <=> peamn_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+ACMUMtex,N-acetylmuramate transport via diffusion (extracellular to periplasm),acmum_e --> acmum_p,0.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 CLPNS120pp,"Cardiolipin synthase (periplasmic, n-C12:0)",2.0 pg120_p <=> clpn120_p + glyc_p,-1000.0,1000.0,{'p'},Y7U_RS04105 or Y7U_RS06530
-XYLUtex,L-xylulose transport via diffusion (extracellular to periplasm),xylu__L_e <=> xylu__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+XYLUtex,L-xylulose transport via diffusion (extracellular to periplasm),xylu__L_e <=> xylu__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 4H3NALDD,Aldehyde dehydrogenase  4 hydroxy 3 nitrophenylacetaldehyde  NAD ,4h3npacald_c + h2o_c + nad_c --> 4h3npac_c + 2.0 h_c + nadh_c,0.0,1000.0,{'c'},Y7U_RS07285
-XYLtex,D-xylose transport via diffusion (extracellular to periplasm),xyl__D_e <=> xyl__D_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+XYLtex,D-xylose transport via diffusion (extracellular to periplasm),xyl__D_e <=> xyl__D_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 ENLIPIDAt1ex,Phosphoethanolamine lipid IVa transport via vector periplasm to extracellular,LptA_p + enlipidA_p --> enlipidA_LptA_p,0.0,1000.0,{'p'},(Y7U_RS16580 and Y7U_RS22150 and Y7U_RS22155) or (Y7U_RS16580 and Y7U_RS22150 and Y7U_RS22155 and Y7U_RS16570)
-ALLTNtex,Allantoin transport via diffusion (extracellular to periplasm),alltn_e <=> alltn_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-DSERtex,D-serine transport via diffusion (extracellular to periplasm),ser__D_e <=> ser__D_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-Zn2tex,Zinc (Zn+2) transport via diffusion (extracellular to periplasm),zn2_e <=> zn2_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-IDONtex,L-idonate transport via diffusion (extracellular to periplasm),idon__L_e <=> idon__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-DTMPtex,DTMP transport via diffusion (extracellular to periplasm),dtmp_e <=> dtmp_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-DUMPtex,DUMP transport via diffusion (extracellular to periplasm),dump_e <=> dump_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-ILEtex,L-isoleucine transport via diffusion (extracellular to periplasm),ile__L_e <=> ile__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-ALLtex,Allose transport via diffusion (extracellular to periplasm),all__D_e <=> all__D_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-FE2tex,Iron (II) transport via diffusion (extracellular to periplasm),fe2_e <=> fe2_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-PPPNtex,3-phenylpropionate transport via diffusion (extracellular to periplasm),pppn_e <=> pppn_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-PPTtex,Phosphonate transport via diffusion (extracellular to periplasm),ppt_e <=> ppt_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-AMPtex,AMP transport via diffusion (extracellular to periplasm),amp_e <=> amp_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS11575 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS01230
-IMPtex,IMP transport via diffusion (extracellular to periplasm),imp_e <=> imp_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-INDOLEtex,Indole transport via diffusion (extracellular to periplasm),indole_e <=> indole_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-INSTtex,Inositol transport via diffusion (extracellular to periplasm),inost_e <=> inost_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-ANHGMtex,GlcNAc-anhMurNAc transport via diffusion (extracellular to periplasm),anhgm_e <=> anhgm_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+ALLTNtex,Allantoin transport via diffusion (extracellular to periplasm),alltn_e <=> alltn_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+DSERtex,D-serine transport via diffusion (extracellular to periplasm),ser__D_e <=> ser__D_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+Zn2tex,Zinc (Zn+2) transport via diffusion (extracellular to periplasm),zn2_e <=> zn2_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+IDONtex,L-idonate transport via diffusion (extracellular to periplasm),idon__L_e <=> idon__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+DTMPtex,DTMP transport via diffusion (extracellular to periplasm),dtmp_e <=> dtmp_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+DUMPtex,DUMP transport via diffusion (extracellular to periplasm),dump_e <=> dump_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+ILEtex,L-isoleucine transport via diffusion (extracellular to periplasm),ile__L_e <=> ile__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+ALLtex,Allose transport via diffusion (extracellular to periplasm),all__D_e <=> all__D_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+FE2tex,Iron (II) transport via diffusion (extracellular to periplasm),fe2_e <=> fe2_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+PPPNtex,3-phenylpropionate transport via diffusion (extracellular to periplasm),pppn_e <=> pppn_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+PPTtex,Phosphonate transport via diffusion (extracellular to periplasm),ppt_e <=> ppt_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+AMPtex,AMP transport via diffusion (extracellular to periplasm),amp_e <=> amp_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS11575 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS01230
+IMPtex,IMP transport via diffusion (extracellular to periplasm),imp_e <=> imp_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+INDOLEtex,Indole transport via diffusion (extracellular to periplasm),indole_e <=> indole_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+INSTtex,Inositol transport via diffusion (extracellular to periplasm),inost_e <=> inost_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+ANHGMtex,GlcNAc-anhMurNAc transport via diffusion (extracellular to periplasm),anhgm_e <=> anhgm_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 4HALDD,Aldehyde dehydrogenase  4 hydroxyphenylacetaldehyde  NAD ,4hoxpacd_c + h2o_c + nad_c --> 4hphac_c + 2.0 h_c + nadh_c,0.0,1000.0,{'c'},Y7U_RS07285
-CLBtex,Cellobiose transport transport via diffusion extracellular to periplasm ,cellb_e <=> cellb_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-PROGLYtex,L-Prolinylglycine transport via diffusion (extracellular to periplasm),progly_e <=> progly_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-ACSERtex,O-Acetyl-L-serine transport via diffusion (extracellular to periplasm),acser_e <=> acser_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230 or Y7U_RS04825
-ACtex,Acetate transport via diffusion (extracellular to periplasm),ac_e <=> ac_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-ISETACtex,Isethionate transport via diffusion (extracellular to periplasm),isetac_e <=> isetac_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-ADEtex,Adenine transport via diffusion (extracellular to periplasm),ade_e <=> ade_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-FE3tex,Iron (III) transport via diffusion (extracellular to periplasm),fe3_e <=> fe3_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-PENGt1,Penicillin transport via outer membrane porin,peng_e <=> peng_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-Ktex,Potassium transport via diffusion (extracellular to periplasm),k_e <=> k_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+CLBtex,Cellobiose transport transport via diffusion extracellular to periplasm ,cellb_e <=> cellb_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+PROGLYtex,L-Prolinylglycine transport via diffusion (extracellular to periplasm),progly_e <=> progly_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+ACSERtex,O-Acetyl-L-serine transport via diffusion (extracellular to periplasm),acser_e <=> acser_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230 or Y7U_RS04825
+ACtex,Acetate transport via diffusion (extracellular to periplasm),ac_e <=> ac_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+ISETACtex,Isethionate transport via diffusion (extracellular to periplasm),isetac_e <=> isetac_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+ADEtex,Adenine transport via diffusion (extracellular to periplasm),ade_e <=> ade_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+FE3tex,Iron (III) transport via diffusion (extracellular to periplasm),fe3_e <=> fe3_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+PENGt1,Penicillin transport via outer membrane porin,peng_e <=> peng_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+Ktex,Potassium transport via diffusion (extracellular to periplasm),k_e <=> k_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 URFGTT,UDP-L-rhamnose:flavonol-3-O-D-glucoside L-rhamnosyltransferase,2ombz_c + amet_c --> 2ommb_c + ahcys_c + h_c,0.0,1000.0,{'c'},Y7U_RS17890
-L_LACtex,L-lactate transport via diffusion (extracellular to periplasm),lac__L_e <=> lac__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230
-PHEtex,L-phenylalanine transport via diffusion (extracellular to periplasm),phe__L_e <=> phe__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-PItex,Phosphate transport via diffusion (extracellular to periplasm),pi_e <=> pi_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-LALADGLUtex,L-alanyl-D-glutamate transport via diffusion (extracellular to periplasm),LalaDglu_e <=> LalaDglu_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS11575 or Y7U_RS07240 or Y7U_RS01230 or Y7U_RS04825
-LALALGLUtex,L-alanyl-L-glutamate transport via diffusion (extracellular to periplasm),LalaLglu_e <=> LalaLglu_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS11575 or Y7U_RS07240 or Y7U_RS01230 or Y7U_RS04825
-LCTStex,Lactose transport via diffusion (extracellular to periplasm),lcts_e <=> lcts_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-LYStex,L-lysine transport via diffusion (extracellular to periplasm),lys__L_e <=> lys__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-PROtex,L-proline transport via diffusion (extracellular to periplasm),pro__L_e <=> pro__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230 or Y7U_RS04825
-3hoxpactex,3 hydroxyphenylacetic acid transport via diffusion extracellular to periplasm ,3hoxpac_e <=> 3hoxpac_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-LYXtex,L-Lyxose transport via diffusion (extracellular to periplasm),lyx__L_e <=> lyx__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-PSCLYStex,Psicoselysine transporter via diffusion (extracellular),psclys_e <=> psclys_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS11575 or Y7U_RS07240 or Y7U_RS01230 or Y7U_RS04825
-6APAt1,6 aminopenicillanic acid transport via outer membrane porin,6apa_e <=> 6apa_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-GALAMtex,D Galactosamine transport transport via diffusion extracellular to periplasm ,galam_e <=> galam_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-MALDtex,D-Malate transport via diffusion (extracellular to periplasm),mal__D_e <=> mal__D_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS11575 or Y7U_RS07240 or Y7U_RS01230 or Y7U_RS04825
-SALCNtex,Salicin transport transport via diffusion extracellular to periplasm ,salcn_e <=> salcn_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-PSERtex,Phospho-L-serine transport via diffusion (extracellular to periplasm),pser__L_e <=> pser__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-AGMtex,Agmatine transport via diffusion (extracellular to periplasm),agm_e <=> agm_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-ETHAtex,Ethanolamine transport via diffusion (extracellular),etha_e <=> etha_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-ETHSO3tex,Ethanesulfonate transport via diffusion (extracellular to periplasm),ethso3_e <=> ethso3_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-ETOHtex,Ethanol transport via diffusion (extracellular to periplasm),etoh_e <=> etoh_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-PACt1,Phenylacetic acid transport via outer membrane porin,pac_e <=> pac_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+L_LACtex,L-lactate transport via diffusion (extracellular to periplasm),lac__L_e <=> lac__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230
+PHEtex,L-phenylalanine transport via diffusion (extracellular to periplasm),phe__L_e <=> phe__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+PItex,Phosphate transport via diffusion (extracellular to periplasm),pi_e <=> pi_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+LALADGLUtex,L-alanyl-D-glutamate transport via diffusion (extracellular to periplasm),LalaDglu_e <=> LalaDglu_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS11575 or Y7U_RS07240 or Y7U_RS01230 or Y7U_RS04825
+LALALGLUtex,L-alanyl-L-glutamate transport via diffusion (extracellular to periplasm),LalaLglu_e <=> LalaLglu_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS11575 or Y7U_RS07240 or Y7U_RS01230 or Y7U_RS04825
+LCTStex,Lactose transport via diffusion (extracellular to periplasm),lcts_e <=> lcts_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+LYStex,L-lysine transport via diffusion (extracellular to periplasm),lys__L_e <=> lys__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+PROtex,L-proline transport via diffusion (extracellular to periplasm),pro__L_e <=> pro__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230 or Y7U_RS04825
+3hoxpactex,3 hydroxyphenylacetic acid transport via diffusion extracellular to periplasm ,3hoxpac_e <=> 3hoxpac_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+LYXtex,L-Lyxose transport via diffusion (extracellular to periplasm),lyx__L_e <=> lyx__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+PSCLYStex,Psicoselysine transporter via diffusion (extracellular),psclys_e <=> psclys_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS11575 or Y7U_RS07240 or Y7U_RS01230 or Y7U_RS04825
+6APAt1,6 aminopenicillanic acid transport via outer membrane porin,6apa_e <=> 6apa_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+GALAMtex,D Galactosamine transport transport via diffusion extracellular to periplasm ,galam_e <=> galam_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+MALDtex,D-Malate transport via diffusion (extracellular to periplasm),mal__D_e <=> mal__D_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS11575 or Y7U_RS07240 or Y7U_RS01230 or Y7U_RS04825
+SALCNtex,Salicin transport transport via diffusion extracellular to periplasm ,salcn_e <=> salcn_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+PSERtex,Phospho-L-serine transport via diffusion (extracellular to periplasm),pser__L_e <=> pser__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+AGMtex,Agmatine transport via diffusion (extracellular to periplasm),agm_e <=> agm_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+ETHAtex,Ethanolamine transport via diffusion (extracellular),etha_e <=> etha_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+ETHSO3tex,Ethanesulfonate transport via diffusion (extracellular to periplasm),ethso3_e <=> ethso3_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+ETOHtex,Ethanol transport via diffusion (extracellular to periplasm),etoh_e <=> etoh_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+PACt1,Phenylacetic acid transport via outer membrane porin,pac_e <=> pac_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 AMMQT8_2,S-adenosylmethione:2-demethylmenaquinone methyltransferase,2dmmq8_c + amet_c --> ahcys_c + h_c + mqn8_c,0.0,1000.0,{'c'},Y7U_RS17890
-ARBTtex,Arbutin transport via diffusion (extracellular to periplasm),arbt_e --> arbt_p,0.0,1000.0,"{'e', 'p'}",Y7U_RS11575 or Y7U_RS07240 or Y7U_RS01230 or Y7U_RS04825
-MALtex,Malate transport via diffusion (extracellular to periplasm),mal__L_e <=> mal__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-RAFFtex,Raffinose transport transport via diffusion extracellular to periplasm ,raffin_e <=> raffin_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-ARBtex,L-arabinose transport via diffusion (extracellular to periplasm),arab__L_e <=> arab__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-MAN6Ptex,Mannose 6-phosphate transport via diffusion (extracellular to periplasm),man6p_e <=> man6p_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-PTRCtex,Putrescine transport via diffusion (extracellular to periplasm),ptrc_e <=> ptrc_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-LEUtex,L-leucine transport via diffusion (extracellular to periplasm),leu__L_e <=> leu__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-F6Ptex,Fructose 6-phosphate transport via diffusion (extracellular to periplasm),f6p_e <=> f6p_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-AKGtex,Alpha-ketoglutarate transport via diffusion (extracellular to periplasm),akg_e <=> akg_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-LIPOtex,Lipoate transport via diffusion (extracellular to periplasm),lipoate_e <=> lipoate_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS04825 or Y7U_RS01230
-ALAALAtex,D-alanyl-D-alanine (DalaDala) transport via diffusion (extracellular to periplasm),alaala_e <=> alaala_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-ALAtex,L-alanine transport via diffusion (extracellular to periplasm),ala__L_e <=> ala__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-HPAtex,4-hydroxyphenylacetate transport via diffusion (extracellular to periplasm),4hphac_e <=> 4hphac_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-MANGLYCtex,2-O-alpha-mannosyl-D-glycerate transport via diffusion (extracellular to periplasm),manglyc_e <=> manglyc_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+ARBTtex,Arbutin transport via diffusion (extracellular to periplasm),arbt_e --> arbt_p,0.0,1000.0,"{'p', 'e'}",Y7U_RS11575 or Y7U_RS07240 or Y7U_RS01230 or Y7U_RS04825
+MALtex,Malate transport via diffusion (extracellular to periplasm),mal__L_e <=> mal__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+RAFFtex,Raffinose transport transport via diffusion extracellular to periplasm ,raffin_e <=> raffin_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+ARBtex,L-arabinose transport via diffusion (extracellular to periplasm),arab__L_e <=> arab__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+MAN6Ptex,Mannose 6-phosphate transport via diffusion (extracellular to periplasm),man6p_e <=> man6p_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+PTRCtex,Putrescine transport via diffusion (extracellular to periplasm),ptrc_e <=> ptrc_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+LEUtex,L-leucine transport via diffusion (extracellular to periplasm),leu__L_e <=> leu__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+F6Ptex,Fructose 6-phosphate transport via diffusion (extracellular to periplasm),f6p_e <=> f6p_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+AKGtex,Alpha-ketoglutarate transport via diffusion (extracellular to periplasm),akg_e <=> akg_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+LIPOtex,Lipoate transport via diffusion (extracellular to periplasm),lipoate_e <=> lipoate_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS04825 or Y7U_RS01230
+ALAALAtex,D-alanyl-D-alanine (DalaDala) transport via diffusion (extracellular to periplasm),alaala_e <=> alaala_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+ALAtex,L-alanine transport via diffusion (extracellular to periplasm),ala__L_e <=> ala__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+HPAtex,4-hydroxyphenylacetate transport via diffusion (extracellular to periplasm),4hphac_e <=> 4hphac_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+MANGLYCtex,2-O-alpha-mannosyl-D-glycerate transport via diffusion (extracellular to periplasm),manglyc_e <=> manglyc_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 DARBt2rpp,D-arabinose transport via proton symport (periplasm),arab__D_p + h_p <=> arab__D_c + h_c,-1000.0,1000.0,"{'p', 'c'}",Y7U_RS14765
-DARBtex,D-arabinose transport via diffusion (extracellular to periplasm),arab__D_e <=> arab__D_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-FORtex,Formate transport via diffusion (extracellular to periplasm),for_e <=> for_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-PNTOtex,Pantothenate transport via diffusion (extracellular to periplasm),pnto__R_e <=> pnto__R_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-FALDtex,Formaldehyde transport via diffusion (extracellular to periplasm),fald_e <=> fald_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+DARBtex,D-arabinose transport via diffusion (extracellular to periplasm),arab__D_e <=> arab__D_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+FORtex,Formate transport via diffusion (extracellular to periplasm),for_e <=> for_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+PNTOtex,Pantothenate transport via diffusion (extracellular to periplasm),pnto__R_e <=> pnto__R_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+FALDtex,Formaldehyde transport via diffusion (extracellular to periplasm),fald_e <=> fald_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 DARBt3ipp,D-arabinose transport via proton antiport (periplasm),arab__D_c + h_p --> arab__D_p + h_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS08025
-PPALtex,Propanal transport via diffusion (extracellular to periplasm),ppal_e <=> ppal_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-PPAtex,Propionate transport via diffusion,ppa_e <=> ppa_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS07240 or Y7U_RS04825 or Y7U_RS11575 or Y7U_RS01230
+PPALtex,Propanal transport via diffusion (extracellular to periplasm),ppal_e <=> ppal_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+PPAtex,Propionate transport via diffusion,ppa_e <=> ppa_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS07240 or Y7U_RS04825 or Y7U_RS11575 or Y7U_RS01230
 CU1abcpp,Copper (Cu +1) ABC transporter (periplasm),atp_c + cu_c + h2o_c --> adp_c + cu_p + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS02490
-MANtex,D-mannose transport via diffusion (extracellular to periplasm),man_e <=> man_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-ARGtex,L-arginine transport via diffusion (extracellular to periplasm),arg__L_e <=> arg__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-PYDAMtex,Pyridoxamine transport via diffusion (extracellular),pydam_e <=> pydam_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS11575 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS01230
-ASCBtex,L-ascorbate transport via diffusion (extracellular to periplasm),ascb__L_e <=> ascb__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-FRULYStex,Fructoselysine transporter via diffusion (extracellular),frulys_e <=> frulys_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-PYDXNtex,Pyridoxine transport via diffusion (extracellular),pydxn_e <=> pydxn_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS11575 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS01230
-FRUURtex,D-fructuronate transport via diffusion (extracellular),fruur_e <=> fruur_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-PYDXtex,Pyridoxal transport via diffusion (extracellular),pydx_e <=> pydx_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS11575 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS01230
+MANtex,D-mannose transport via diffusion (extracellular to periplasm),man_e <=> man_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+ARGtex,L-arginine transport via diffusion (extracellular to periplasm),arg__L_e <=> arg__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+PYDAMtex,Pyridoxamine transport via diffusion (extracellular),pydam_e <=> pydam_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS11575 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS01230
+ASCBtex,L-ascorbate transport via diffusion (extracellular to periplasm),ascb__L_e <=> ascb__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+FRULYStex,Fructoselysine transporter via diffusion (extracellular),frulys_e <=> frulys_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+PYDXNtex,Pyridoxine transport via diffusion (extracellular),pydxn_e <=> pydxn_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS11575 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS01230
+FRUURtex,D-fructuronate transport via diffusion (extracellular),fruur_e <=> fruur_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+PYDXtex,Pyridoxal transport via diffusion (extracellular),pydx_e <=> pydx_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS11575 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS01230
 DARBabcpp,D-arabinose transport via ABC system (periplasm),arab__D_p + atp_c + h2o_c --> adp_c + arab__D_c + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS09965 and Y7U_RS09960 and Y7U_RS09955
-FRUtex,D-fructose transport via diffusion (extracellular to periplasm),fru_e <=> fru_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-ASNtex,L-asparagine transport via diffusion (extracellular to periplasm),asn__L_e <=> asn__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+FRUtex,D-fructose transport via diffusion (extracellular to periplasm),fru_e <=> fru_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+ASNtex,L-asparagine transport via diffusion (extracellular to periplasm),asn__L_e <=> asn__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 CYANST,Cyanide sulfurtransferase,cyan_c + tsul_c --> h_c + so3_c + tcynt_c,0.0,1000.0,{'c'},Y7U_RS20075
 INDOLEt2pp,"Indole transport via proton symport, irreversible (periplasm)",h_c + indole_c --> h_p + indole_p,0.0,1000.0,"{'p', 'c'}",Y7U_RS02380
-GALCTNtex,D-galactonate transport via diffusion (extracellular to periplasm),galctn__D_e <=> galctn__D_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-GALCTtex,D-galactarte transport via diffusion (extracellular to periplasm),galct__D_e <=> galct__D_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-ASO3tex,Arsenite transport via diffusion (extracellular to periplasm),aso3_e <=> aso3_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-FUCtex,L-fucose transport via diffusion (extracellular to periplasm),fuc__L_e <=> fuc__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-PYRtex,Pyruvate transport via diffusion (extracellular to periplasm),pyr_e <=> pyr_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-QUIN2tex,Quinate transport via diffusion (extracellular to periplasm),quin_e <=> quin_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS11575 or Y7U_RS07240 or Y7U_RS01230 or Y7U_RS04825
-SBTtex,D-sorbitol transport via diffusion (extracellular to periplasm),sbt__D_e <=> sbt__D_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-CD2tex,Cadmium (Cd+2) transport via diffusion (extracellular to periplasm),cd2_e <=> cd2_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-FUMtex,Fumarate transport via diffusion (extracellular to periplasm),fum_e <=> fum_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-FUSAtex,Fusidic acid transport via diffusion (extracellular to periplasm),fusa_e <=> fusa_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS04825 or Y7U_RS01230
+GALCTNtex,D-galactonate transport via diffusion (extracellular to periplasm),galctn__D_e <=> galctn__D_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+GALCTtex,D-galactarte transport via diffusion (extracellular to periplasm),galct__D_e <=> galct__D_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+ASO3tex,Arsenite transport via diffusion (extracellular to periplasm),aso3_e <=> aso3_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+FUCtex,L-fucose transport via diffusion (extracellular to periplasm),fuc__L_e <=> fuc__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+PYRtex,Pyruvate transport via diffusion (extracellular to periplasm),pyr_e <=> pyr_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+QUIN2tex,Quinate transport via diffusion (extracellular to periplasm),quin_e <=> quin_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS11575 or Y7U_RS07240 or Y7U_RS01230 or Y7U_RS04825
+SBTtex,D-sorbitol transport via diffusion (extracellular to periplasm),sbt__D_e <=> sbt__D_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+CD2tex,Cadmium (Cd+2) transport via diffusion (extracellular to periplasm),cd2_e <=> cd2_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+FUMtex,Fumarate transport via diffusion (extracellular to periplasm),fum_e <=> fum_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+FUSAtex,Fusidic acid transport via diffusion (extracellular to periplasm),fusa_e <=> fusa_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS04825 or Y7U_RS01230
 ARABDI,L-fucose isomerase,arab__D_c <=> rbl__D_c,-1000.0,1000.0,{'c'},Y7U_RS14560
-TCYNTtex,Thiocyanate transport via diffusion (extracellular to periplasm),tcynt_e <=> tcynt_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-MELIBtex,Melibiose transport via diffusion (extracellular to periplasm),melib_e <=> melib_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-GALTtex,Galactitol transport via diffusion (extracellular to periplasm),galt_e <=> galt_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-MMETtex,S-methyl-L-methionine transport via diffusion (extracellular to periplasm),mmet_e <=> mmet_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-GALURtex,D-galacturonate transport via diffusion (extracellular to periplasm),galur_e <=> galur_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-MNLtex,Mannitol transport via diffusion (extracellular to periplasm),mnl_e <=> mnl_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-GALtex,D-galactose transport via diffusion (extracellular to periplasm),gal_e <=> gal_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-G1Ptex,D-glucose 1-phosphate transport via diffusion,g1p_e <=> g1p_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-MEOHtex,Methanol transport via diffusion (extracellular to periplasm),meoh_e <=> meoh_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS07240 or Y7U_RS04825 or Y7U_RS11575 or Y7U_RS01230
-R5Ptex,Ribose 5-phosphate transport via diffusion (extracellular to periplasm),r5p_e <=> r5p_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-ASPtex,L-aspartate transport via diffusion (extracellular to periplasm),asp__L_e <=> asp__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-SELtex,Selenate transport via diffusion (extracellular to periplasm),sel_e <=> sel_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS07240 or Y7U_RS04825 or Y7U_RS11575 or Y7U_RS01230
+TCYNTtex,Thiocyanate transport via diffusion (extracellular to periplasm),tcynt_e <=> tcynt_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+MELIBtex,Melibiose transport via diffusion (extracellular to periplasm),melib_e <=> melib_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+GALTtex,Galactitol transport via diffusion (extracellular to periplasm),galt_e <=> galt_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+MMETtex,S-methyl-L-methionine transport via diffusion (extracellular to periplasm),mmet_e <=> mmet_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+GALURtex,D-galacturonate transport via diffusion (extracellular to periplasm),galur_e <=> galur_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+MNLtex,Mannitol transport via diffusion (extracellular to periplasm),mnl_e <=> mnl_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+GALtex,D-galactose transport via diffusion (extracellular to periplasm),gal_e <=> gal_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+G1Ptex,D-glucose 1-phosphate transport via diffusion,g1p_e <=> g1p_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+MEOHtex,Methanol transport via diffusion (extracellular to periplasm),meoh_e <=> meoh_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS07240 or Y7U_RS04825 or Y7U_RS11575 or Y7U_RS01230
+R5Ptex,Ribose 5-phosphate transport via diffusion (extracellular to periplasm),r5p_e <=> r5p_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+ASPtex,L-aspartate transport via diffusion (extracellular to periplasm),asp__L_e <=> asp__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+SELtex,Selenate transport via diffusion (extracellular to periplasm),sel_e <=> sel_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS07240 or Y7U_RS04825 or Y7U_RS11575 or Y7U_RS01230
 DMALRED,(S)-Malate:(acceptor) oxidoreductase,fad_c + mal__L_c --> fadh2_c + oaa_c,0.0,1000.0,{'c'},Y7U_RS11550
-GAMAN6Ptex,D-glucosamine 6-phosphate transport via diffusion (extracellular to periplasm),gam6p_e <=> gam6p_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-MNtex,Manganese (Mn+2) transport via diffusion (extracellular to periplasm),mn2_e <=> mn2_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-METDtex,D-methionine transport via diffusion (extracellular to periplasm),met__D_e <=> met__D_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-METSOX1tex,L-methionine S-oxide diffusion (extracellular),metsox_S__L_e <=> metsox_S__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-G3PCtex,Glycero-3-phosphocholine transport via diffusion (extracellular to periplasm),g3pc_e <=> g3pc_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-GAMtex,D-glucosamine transport via diffusion (extracellular to periplasm),gam_e <=> gam_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-GBBTNtex,Gamma-butyrobetaine transport via diffusion (extracellular to periplasm),gbbtn_e <=> gbbtn_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+GAMAN6Ptex,D-glucosamine 6-phosphate transport via diffusion (extracellular to periplasm),gam6p_e <=> gam6p_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+MNtex,Manganese (Mn+2) transport via diffusion (extracellular to periplasm),mn2_e <=> mn2_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+METDtex,D-methionine transport via diffusion (extracellular to periplasm),met__D_e <=> met__D_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+METSOX1tex,L-methionine S-oxide diffusion (extracellular),metsox_S__L_e <=> metsox_S__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+G3PCtex,Glycero-3-phosphocholine transport via diffusion (extracellular to periplasm),g3pc_e <=> g3pc_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+GAMtex,D-glucosamine transport via diffusion (extracellular to periplasm),gam_e <=> gam_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+GBBTNtex,Gamma-butyrobetaine transport via diffusion (extracellular to periplasm),gbbtn_e <=> gbbtn_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 MMM2,Methylmalonyl-CoA mutase,succoa_c --> mmcoa__R_c,0.0,1000.0,{'c'},Y7U_RS15145
-MOBDtex,Molybdate transport via diffusion (extracellular to periplasm),mobd_e <=> mobd_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-CGLYtex,L-Cysteinylglycine transport via diffusion (extracellular to periplasm),cgly_e <=> cgly_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-METSOX2tex,L-methionine R-oxide diffusion (extracellular),metsox_R__L_e <=> metsox_R__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-BALAtex,Beta-alanine transport via diffusion (extracellular to periplasm),ala_B_e <=> ala_B_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-RIBtex,Ribose transport via diffusion (extracellular to periplasm),rib__D_e <=> rib__D_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-METtex,L-methionine transport via diffusion (extracellular to periplasm),met__L_e <=> met__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-G3PEtex,Glycero-3-phosphoethanolamine transport via diffusion (extracellular to periplasm),g3pe_e <=> g3pe_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230
-MG2tex,Magnesium (Mg+2) transport via diffusion (extracellular to periplasm),mg2_e <=> mg2_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-SERtex,L-serine transport via diffusion (extracellular to periplasm),ser__L_e <=> ser__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-CHLtex,Choline transport via diffusion (extracellular to periplasm),chol_e <=> chol_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-GDPtex,GDP transport via diffusion (extracellular to periplasm),gdp_e <=> gdp_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS04825 or Y7U_RS01230
-CHTBStex,Chitobiose transport via diffusion (extracellular to periplasm),chtbs_e <=> chtbs_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS11575 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS01230
-MSO3tex,Methanesulfonate transport via diffusion (extracellular to periplasm),mso3_e <=> mso3_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-G3PGtex,Glycerophoglycerol transport via diffusion (extracellular to periplasm),g3pg_e <=> g3pg_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-RMNtex,L-rhamnose transport via diffusion (extracellular to periplasm),rmn_e <=> rmn_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS11575 or Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240
-SKMtex,Shikimate transport via diffusion (extracellular to periplasm),skm_e <=> skm_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-CITtex,Citrate transport via diffusion (extracellular to periplasm),cit_e <=> cit_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-BTNtex,Biotin transport via diffusion (extracellular to periplasm),btn_e <=> btn_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS11575 or Y7U_RS07240 or Y7U_RS01230 or Y7U_RS04825
+MOBDtex,Molybdate transport via diffusion (extracellular to periplasm),mobd_e <=> mobd_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+CGLYtex,L-Cysteinylglycine transport via diffusion (extracellular to periplasm),cgly_e <=> cgly_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+METSOX2tex,L-methionine R-oxide diffusion (extracellular),metsox_R__L_e <=> metsox_R__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+BALAtex,Beta-alanine transport via diffusion (extracellular to periplasm),ala_B_e <=> ala_B_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+RIBtex,Ribose transport via diffusion (extracellular to periplasm),rib__D_e <=> rib__D_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+METtex,L-methionine transport via diffusion (extracellular to periplasm),met__L_e <=> met__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+G3PEtex,Glycero-3-phosphoethanolamine transport via diffusion (extracellular to periplasm),g3pe_e <=> g3pe_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230
+MG2tex,Magnesium (Mg+2) transport via diffusion (extracellular to periplasm),mg2_e <=> mg2_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+SERtex,L-serine transport via diffusion (extracellular to periplasm),ser__L_e <=> ser__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+CHLtex,Choline transport via diffusion (extracellular to periplasm),chol_e <=> chol_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+GDPtex,GDP transport via diffusion (extracellular to periplasm),gdp_e <=> gdp_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS04825 or Y7U_RS01230
+CHTBStex,Chitobiose transport via diffusion (extracellular to periplasm),chtbs_e <=> chtbs_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS11575 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS01230
+MSO3tex,Methanesulfonate transport via diffusion (extracellular to periplasm),mso3_e <=> mso3_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+G3PGtex,Glycerophoglycerol transport via diffusion (extracellular to periplasm),g3pg_e <=> g3pg_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+RMNtex,L-rhamnose transport via diffusion (extracellular to periplasm),rmn_e <=> rmn_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS11575 or Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240
+SKMtex,Shikimate transport via diffusion (extracellular to periplasm),skm_e <=> skm_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+CITtex,Citrate transport via diffusion (extracellular to periplasm),cit_e <=> cit_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+BTNtex,Biotin transport via diffusion (extracellular to periplasm),btn_e <=> btn_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS11575 or Y7U_RS07240 or Y7U_RS01230 or Y7U_RS04825
 OXPTNDH,Glutarate-semialdehyde:NAD+ oxidoreductase,h2o_c + nad_c + oxptn_c <=> glutar_c + 2.0 h_c + nadh_c,-1000.0,1000.0,{'c'},Y7U_RS13840
-G3PItex,Glycero-3-phospho-1-inositol transport via diffusion (extracellular to periplasm),g3pi_e <=> g3pi_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-G3PStex,Glycerophosphserine transport via diffusion (extracellular to periplasm),g3ps_e <=> g3ps_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-MINCYCtex,Minocycline transport via diffusion (extracellular to periplasm),mincyc_e <=> mincyc_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS04825 or Y7U_RS01230
-BUTSO3tex,Butanesulfonate transport via diffusion (extracellular to periplasm),butso3_e <=> butso3_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-SLNTtex,Selenite transport via diffusion (extracellular to periplasm),slnt_e <=> slnt_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS07240 or Y7U_RS04825 or Y7U_RS11575 or Y7U_RS01230
-SO2tex,SO2 transport via diffusion (extracellular to periplasm),so2_e <=> so2_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-GLCNtex,D-gluconate transport via diffusion (extracellular to periplasm),glcn_e <=> glcn_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-BUTtex,Butyrate transport via diffusion (extracellular to periplasm),but_e <=> but_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-N2Otex,Nitrious oxide transport via diffusion (extracellular to periplasm),n2o_e <=> n2o_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+G3PItex,Glycero-3-phospho-1-inositol transport via diffusion (extracellular to periplasm),g3pi_e <=> g3pi_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+G3PStex,Glycerophosphserine transport via diffusion (extracellular to periplasm),g3ps_e <=> g3ps_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+MINCYCtex,Minocycline transport via diffusion (extracellular to periplasm),mincyc_e <=> mincyc_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS04825 or Y7U_RS01230
+BUTSO3tex,Butanesulfonate transport via diffusion (extracellular to periplasm),butso3_e <=> butso3_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+SLNTtex,Selenite transport via diffusion (extracellular to periplasm),slnt_e <=> slnt_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS07240 or Y7U_RS04825 or Y7U_RS11575 or Y7U_RS01230
+SO2tex,SO2 transport via diffusion (extracellular to periplasm),so2_e <=> so2_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+GLCNtex,D-gluconate transport via diffusion (extracellular to periplasm),glcn_e <=> glcn_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+BUTtex,Butyrate transport via diffusion (extracellular to periplasm),but_e <=> but_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+N2Otex,Nitrious oxide transport via diffusion (extracellular to periplasm),n2o_e <=> n2o_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 GLCOAS,Glutaryl-CoA synthetase,atp_c + coa_c + glutar_c --> adp_c + glutcoa_c + pi_c,0.0,1000.0,{'c'},Y7U_RS03785
-SO3tex,Sulfite transport via diffusion (extracellular to periplasm),so3_e <=> so3_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-NACtex,Nicotinic acid transport via diffusion (extracellular to periplasm),nac_e <=> nac_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-SO4tex,Sulfate transport via diffusion (extracellular to periplasm),so4_e <=> so4_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-GLCRtex,D-glucarate transport via diffusion (extracellular to periplasm),glcr_e <=> glcr_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-SPMDtex,Spermidine transport via diffusion (extracellular to periplasm),spmd_e <=> spmd_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-G6Ptex,Glucose 6-phosphate transport via diffusion (extracellular to periplasm),g6p_e <=> g6p_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-CA2tex,Calcium (Ca+2) transport via diffusion (extracellular to periplasm),ca2_e <=> ca2_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-GAL1Ptex,D-galactose 1-phosphate transport via diffusion (extracellular to periplasm),gal1p_e <=> gal1p_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-GALBDtex,Beta D-galactose transport via diffusion (extracellular to periplasm),gal_bD_e <=> gal_bD_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-GALCTNLtex,L-galactonate transport via diffusion (extracellular to periplasm),galctn__L_e <=> galctn__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS11575 or Y7U_RS07240 or Y7U_RS04825 or Y7U_RS01230
-GLCUR1Ptex,D-glucuronate 1-phosphate transport via diffusion (extracellular to periplasm),glcur1p_e <=> glcur1p_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+SO3tex,Sulfite transport via diffusion (extracellular to periplasm),so3_e <=> so3_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+NACtex,Nicotinic acid transport via diffusion (extracellular to periplasm),nac_e <=> nac_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+SO4tex,Sulfate transport via diffusion (extracellular to periplasm),so4_e <=> so4_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+GLCRtex,D-glucarate transport via diffusion (extracellular to periplasm),glcr_e <=> glcr_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+SPMDtex,Spermidine transport via diffusion (extracellular to periplasm),spmd_e <=> spmd_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+G6Ptex,Glucose 6-phosphate transport via diffusion (extracellular to periplasm),g6p_e <=> g6p_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+CA2tex,Calcium (Ca+2) transport via diffusion (extracellular to periplasm),ca2_e <=> ca2_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+GAL1Ptex,D-galactose 1-phosphate transport via diffusion (extracellular to periplasm),gal1p_e <=> gal1p_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+GALBDtex,Beta D-galactose transport via diffusion (extracellular to periplasm),gal_bD_e <=> gal_bD_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+GALCTNLtex,L-galactonate transport via diffusion (extracellular to periplasm),galctn__L_e <=> galctn__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS11575 or Y7U_RS07240 or Y7U_RS04825 or Y7U_RS01230
+GLCUR1Ptex,D-glucuronate 1-phosphate transport via diffusion (extracellular to periplasm),glcur1p_e <=> glcur1p_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 PPRDNDH,Piperideine dehydrogenase,2.0 h2o_c + nad_c + pprdn_c --> 5aptn_c + h_c + nadh_c,0.0,1000.0,{'c'},Y7U_RS16195
-CLtex,Chloride (Cl-1) transport via diffusion (extracellular to periplasm),cl_e <=> cl_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-GLCURtex,D-glucuronat transport via diffusion (extracellular to periplasm),glcur_e <=> glcur_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-CO2tex,CO2 transport via diffusion (extracellular to periplasm),co2_e <=> co2_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+CLtex,Chloride (Cl-1) transport via diffusion (extracellular to periplasm),cl_e <=> cl_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+GLCURtex,D-glucuronat transport via diffusion (extracellular to periplasm),glcur_e <=> glcur_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+CO2tex,CO2 transport via diffusion (extracellular to periplasm),co2_e <=> co2_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 3PHACOAOR,Phenylacetyl CoA oxygenase/reductase,h2_c + o2_c + phaccoa_c --> 3dhphaccoa_c,0.0,1000.0,{'c'},(Y7U_RS07300 and Y7U_RS07305 and Y7U_RS07310 and Y7U_RS07315 and Y7U_RS07320) or (Y7U_RS07300 and Y7U_RS07305 and Y7U_RS07310 and Y7U_RS07315)
-CMPtex,CMP transport via diffusion (extracellular to periplasm),cmp_e <=> cmp_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-CMtex,Chloramphenicol transport via diffusion (extracellular to periplasm),cm_e <=> cm_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS04825 or Y7U_RS01230
-GLCtex_copy1,Glucose transport via diffusion (extracellular to periplasm),glc__D_e <=> glc__D_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-SUCCtex,Succinate transport via diffusion (extracellular to periplasm),succ_e <=> succ_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+CMPtex,CMP transport via diffusion (extracellular to periplasm),cmp_e <=> cmp_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+CMtex,Chloramphenicol transport via diffusion (extracellular to periplasm),cm_e <=> cm_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS04825 or Y7U_RS01230
+GLCtex_copy1,Glucose transport via diffusion (extracellular to periplasm),glc__D_e <=> glc__D_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+SUCCtex,Succinate transport via diffusion (extracellular to periplasm),succ_e <=> succ_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 4HOXPACt2pp,4 hydroxyphenylacetate transport in via proton symport periplasm ,4hphac_p + h_p --> 4hphac_c + h_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS11765
-COBALT2tex,Cobalt (Co+2) transport via diffusion (extracellular to periplasm),cobalt2_e <=> cobalt2_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+COBALT2tex,Cobalt (Co+2) transport via diffusion (extracellular to periplasm),cobalt2_e <=> cobalt2_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 35PHACTE,Phenylacetyl CoA thioesterase,35dhphaccoa_c + h2o_c --> 35dhpha_c + coa_c,0.0,1000.0,{'c'},Y7U_RS07340
-GLNtex,L-glutamine transport via diffusion (extracellular to periplasm),gln__L_e <=> gln__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-NAtex,Sodium transport via diffusion (extracellular to periplasm),na1_e <=> na1_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-SUCRtex,Sucrose transport transport via diffusion (extracellular to periplasm),sucr_e <=> sucr_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-SULFACtex,Sulfoaceate transport via diffusion (extracellular to periplasm),sulfac_e <=> sulfac_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230 or Y7U_RS04825
-CU2tex,Copper (Cu+2) transport via diffusion (extracellular to periplasm),cu2_e <=> cu2_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS11575 or Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240
-CUtex,Copper (Cu+1) transport via diffusion (extracellular to periplasm),cu_e <=> cu_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-THRtex,L-threonine transport via diffusion (extracellular to periplasm),thr__L_e <=> thr__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-CYANtex,Cyanide transport via diffusion (extracellular to periplasm),cyan_e <=> cyan_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-THYMtex,Thymine transport via diffusion (extracellular to periplasm),thym_e <=> thym_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230
-GLYtex,Glycine transport via diffusion (extracellular to periplasm),gly_e <=> gly_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-12PPDRtex,"(R)-Propane-1,2-diol transport via diffusion (extracellular to periplasm)",12ppd__R_e <=> 12ppd__R_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-12PPDStex,"(S)-Propane-1,2-diol transport via diffusion (extracellular to periplasm)",12ppd__S_e <=> 12ppd__S_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-NH4tex,Ammonia transport via diffusion (extracellular to periplasm),nh4_e <=> nh4_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-CYNTtex,Cyanate transport via diffusion (extracellular to periplasm),cynt_e <=> cynt_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+GLNtex,L-glutamine transport via diffusion (extracellular to periplasm),gln__L_e <=> gln__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+NAtex,Sodium transport via diffusion (extracellular to periplasm),na1_e <=> na1_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+SUCRtex,Sucrose transport transport via diffusion (extracellular to periplasm),sucr_e <=> sucr_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+SULFACtex,Sulfoaceate transport via diffusion (extracellular to periplasm),sulfac_e <=> sulfac_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230 or Y7U_RS04825
+CU2tex,Copper (Cu+2) transport via diffusion (extracellular to periplasm),cu2_e <=> cu2_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS11575 or Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240
+CUtex,Copper (Cu+1) transport via diffusion (extracellular to periplasm),cu_e <=> cu_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+THRtex,L-threonine transport via diffusion (extracellular to periplasm),thr__L_e <=> thr__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+CYANtex,Cyanide transport via diffusion (extracellular to periplasm),cyan_e <=> cyan_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+THYMtex,Thymine transport via diffusion (extracellular to periplasm),thym_e <=> thym_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230
+GLYtex,Glycine transport via diffusion (extracellular to periplasm),gly_e <=> gly_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+12PPDRtex,"(R)-Propane-1,2-diol transport via diffusion (extracellular to periplasm)",12ppd__R_e <=> 12ppd__R_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+12PPDStex,"(S)-Propane-1,2-diol transport via diffusion (extracellular to periplasm)",12ppd__S_e <=> 12ppd__S_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+NH4tex,Ammonia transport via diffusion (extracellular to periplasm),nh4_e <=> nh4_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+CYNTtex,Cyanate transport via diffusion (extracellular to periplasm),cynt_e <=> cynt_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 DGUNC,Diguanylate cyclase,2.0 gtp_c --> cdigmp_c + 2.0 ppi_c,0.0,1000.0,{'c'},Y7U_RS07955 or Y7U_RS07950
-CYSDtex,D-cysteine transport via diffusion (extracellular to periplasm),cys__D_e <=> cys__D_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-TMAOtex,Trimethylamine N-oxide transport via diffusion (extracellular to periplasm),tmao_e <=> tmao_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-GMPtex,GMP transport via diffusion (extracellular to periplasm),gmp_e <=> gmp_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230 or Y7U_RS04825
-TMAtex,Trimethylamine transport via diffusion (extracellular to periplasm),tma_e <=> tma_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-23CAMPtex,23cAMP transport via diffusion (extracellular to periplasm),23camp_e <=> 23camp_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-23CCMPtex,23cCMP transport via diffusion (extracellular to periplasm),23ccmp_e <=> 23ccmp_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-23CGMPtex,23cGMP transport via diffusion (extracellular to periplasm),23cgmp_e <=> 23cgmp_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-23CUMPtex,23cUMP transport via diffusion (extracellular to periplasm),23cump_e <=> 23cump_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-GLUtex,L-glutamate transport via diffusion (extracellular to periplasm),glu__L_e <=> glu__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-23DAPPAtex,"2,3-diaminopropionate transport via diffusion",23dappa_e <=> 23dappa_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-GLYALDtex,Glyceraldehyde transport via diffusion (extracellular to periplasm),glyald_e <=> glyald_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-NI2tex,Nickel transport via diffusion (extracellular to periplasm),ni2_e <=> ni2_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-34dhpactex,Dihydroxyphenylacetaldehyde transport via diffusion (extracellular to periplasm),34dhpac_e <=> 34dhpac_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-CYStex,L-cysteine transport via diffusion (extracellular to periplasm),cys__L_e <=> cys__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-3AMPtex,3AMP transport via diffusion (extracellular to periplasm),3amp_e <=> 3amp_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-3CMPtex,3CMP transport via diffusion (extracellular to periplasm),3cmp_e <=> 3cmp_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-3GMPtex,3GMP transport via diffusion (extracellular to periplasm),3gmp_e <=> 3gmp_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230
-CYTDtex,Cytidine transport via diffusion (extracellular to periplasm),cytd_e <=> cytd_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-TREtex,Trehalose transport via diffusion (extracellular to periplasm),tre_e <=> tre_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-D_LACtex,D-lactate transport via diffusion (extracellular to periplasm),lac__D_e <=> lac__D_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-TARTRDtex,D-tartrate transport via diffusion (extracellular to periplasm),tartr__D_e <=> tartr__D_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230 or Y7U_RS04825
-TARTRtex,Tartrate transport via diffusion (extracellular to periplasm),tartr__L_e <=> tartr__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-26DAHtex,"Meso-2,6-Diaminoheptanedioate transport via diffusion (extracellular to periplasm)",26dap__M_e <=> 26dap__M_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-GSNtex,Guanosine transport via diffusion (extracellular to periplasm),gsn_e <=> gsn_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+CYSDtex,D-cysteine transport via diffusion (extracellular to periplasm),cys__D_e <=> cys__D_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+TMAOtex,Trimethylamine N-oxide transport via diffusion (extracellular to periplasm),tmao_e <=> tmao_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+GMPtex,GMP transport via diffusion (extracellular to periplasm),gmp_e <=> gmp_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230 or Y7U_RS04825
+TMAtex,Trimethylamine transport via diffusion (extracellular to periplasm),tma_e <=> tma_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+23CAMPtex,23cAMP transport via diffusion (extracellular to periplasm),23camp_e <=> 23camp_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+23CCMPtex,23cCMP transport via diffusion (extracellular to periplasm),23ccmp_e <=> 23ccmp_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+23CGMPtex,23cGMP transport via diffusion (extracellular to periplasm),23cgmp_e <=> 23cgmp_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+23CUMPtex,23cUMP transport via diffusion (extracellular to periplasm),23cump_e <=> 23cump_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+GLUtex,L-glutamate transport via diffusion (extracellular to periplasm),glu__L_e <=> glu__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+23DAPPAtex,"2,3-diaminopropionate transport via diffusion",23dappa_e <=> 23dappa_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+GLYALDtex,Glyceraldehyde transport via diffusion (extracellular to periplasm),glyald_e <=> glyald_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+NI2tex,Nickel transport via diffusion (extracellular to periplasm),ni2_e <=> ni2_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+34dhpactex,Dihydroxyphenylacetaldehyde transport via diffusion (extracellular to periplasm),34dhpac_e <=> 34dhpac_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+CYStex,L-cysteine transport via diffusion (extracellular to periplasm),cys__L_e <=> cys__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+3AMPtex,3AMP transport via diffusion (extracellular to periplasm),3amp_e <=> 3amp_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+3CMPtex,3CMP transport via diffusion (extracellular to periplasm),3cmp_e <=> 3cmp_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+3GMPtex,3GMP transport via diffusion (extracellular to periplasm),3gmp_e <=> 3gmp_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230
+CYTDtex,Cytidine transport via diffusion (extracellular to periplasm),cytd_e <=> cytd_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+TREtex,Trehalose transport via diffusion (extracellular to periplasm),tre_e <=> tre_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+D_LACtex,D-lactate transport via diffusion (extracellular to periplasm),lac__D_e <=> lac__D_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+TARTRDtex,D-tartrate transport via diffusion (extracellular to periplasm),tartr__D_e <=> tartr__D_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230 or Y7U_RS04825
+TARTRtex,Tartrate transport via diffusion (extracellular to periplasm),tartr__L_e <=> tartr__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+26DAHtex,"Meso-2,6-Diaminoheptanedioate transport via diffusion (extracellular to periplasm)",26dap__M_e <=> 26dap__M_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+GSNtex,Guanosine transport via diffusion (extracellular to periplasm),gsn_e <=> gsn_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 GALAM6PISO,N Acetyl D Galactosamine 6 phosphate isomerase,galam6p_c + h2o_c --> nh4_c + tag6p__D_c,0.0,1000.0,{'c'},Y7U_RS16275
-GTHOXtex,Glutathione (ox) transport via diffusion (extracellular to periplasm),gthox_e <=> gthox_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-3HPPtex,3-hydroxypropionate transport via diffusion (extracellular to periplasm),3hpp_e <=> 3hpp_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS07240 or Y7U_RS04825 or Y7U_RS11575 or Y7U_RS01230
-GLYBtex,Glycine betaine transport via diffusion (extracellular to periplasm),glyb_e <=> glyb_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-CRNDtex,D-carnitine transport via diffusion (extracellular to periplasm),crn__D_e <=> crn__D_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS04825 or Y7U_RS01230
-GLYC2Ptex,Glycerol-2-phosphate transport via diffusion (extracellular to periplasm),glyc2p_e <=> glyc2p_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS11575 or Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240
-TRPtex,L-tryptophan transport via diffusion (extracellular to periplasm),trp__L_e <=> trp__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-TSULtex,Thiosulfate transport via diffusion (extracellular to periplasm),tsul_e <=> tsul_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-NMNtex,NMN transport via diffusion (extracellular to periplasm),nmn_e <=> nmn_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-TAURtex,Taurine transport via diffusion (extracellular to periplasm),taur_e <=> taur_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-GLYC3Ptex,Glycerol-3-phosphate transport via diffusion (extracellular to periplasm),glyc3p_e <=> glyc3p_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-CRNtex,L-carnitine transport via diffusion (extracellular to periplasm),crn_e <=> crn_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-GTHRDtex,Glutathione transport via diffusion (extracellular to periplasm),gthrd_e <=> gthrd_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-TTRCYCtex,Tetracycline transport via diffusion (extracellular to periplasm),ttrcyc_e <=> ttrcyc_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS04825 or Y7U_RS01230
-TUNGStex,Tungstate transport via diffusion (extracellular to periplasm),tungs_e <=> tungs_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS11575 or Y7U_RS07240 or Y7U_RS01230 or Y7U_RS04825
-GLYCAtex,D-glycerate transport via diffusion (extracellular to periplasm),glyc__R_e <=> glyc__R_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-DALAtex,D-Alanine transport via diffusion (extracellular to periplasm),ala__D_e <=> ala__D_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+GTHOXtex,Glutathione (ox) transport via diffusion (extracellular to periplasm),gthox_e <=> gthox_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+3HPPtex,3-hydroxypropionate transport via diffusion (extracellular to periplasm),3hpp_e <=> 3hpp_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS07240 or Y7U_RS04825 or Y7U_RS11575 or Y7U_RS01230
+GLYBtex,Glycine betaine transport via diffusion (extracellular to periplasm),glyb_e <=> glyb_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+CRNDtex,D-carnitine transport via diffusion (extracellular to periplasm),crn__D_e <=> crn__D_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS04825 or Y7U_RS01230
+GLYC2Ptex,Glycerol-2-phosphate transport via diffusion (extracellular to periplasm),glyc2p_e <=> glyc2p_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS11575 or Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240
+TRPtex,L-tryptophan transport via diffusion (extracellular to periplasm),trp__L_e <=> trp__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+TSULtex,Thiosulfate transport via diffusion (extracellular to periplasm),tsul_e <=> tsul_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+NMNtex,NMN transport via diffusion (extracellular to periplasm),nmn_e <=> nmn_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+TAURtex,Taurine transport via diffusion (extracellular to periplasm),taur_e <=> taur_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+GLYC3Ptex,Glycerol-3-phosphate transport via diffusion (extracellular to periplasm),glyc3p_e <=> glyc3p_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+CRNtex,L-carnitine transport via diffusion (extracellular to periplasm),crn_e <=> crn_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+GTHRDtex,Glutathione transport via diffusion (extracellular to periplasm),gthrd_e <=> gthrd_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+TTRCYCtex,Tetracycline transport via diffusion (extracellular to periplasm),ttrcyc_e <=> ttrcyc_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS04825 or Y7U_RS01230
+TUNGStex,Tungstate transport via diffusion (extracellular to periplasm),tungs_e <=> tungs_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS11575 or Y7U_RS07240 or Y7U_RS01230 or Y7U_RS04825
+GLYCAtex,D-glycerate transport via diffusion (extracellular to periplasm),glyc__R_e <=> glyc__R_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+DALAtex,D-Alanine transport via diffusion (extracellular to periplasm),ala__D_e <=> ala__D_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 ACGAL6PISO,D Galactosamine 6 phosphate isomerase,acgal6p_c + h2o_c --> galam6p_c + nh4_c,0.0,1000.0,{'c'},Y7U_RS16275
-DAMPtex,DAMP transport via diffusion (extracellular to periplasm),damp_e <=> damp_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-GTPtex,GTP transport via diffusion (extracellular to periplasm),gtp_e <=> gtp_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-NO2tex,Nitrite transport via diffusion (extracellular to periplasm),no2_e <=> no2_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-CSNtex,Cytosine transport via diffusion (extracellular to periplasm),csn_e <=> csn_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-NO3tex,Nitrate transport via diffusion (extracellular to periplasm),no3_e <=> no3_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS07240 or Y7U_RS01230 or Y7U_RS04825 or Y7U_RS11575
-THMDtex,Thymidine transport via diffusion (extracellular to periplasm),thymd_e <=> thymd_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-TYMtex,Tyramine transport via diffusion (extracellular to periplasm),tym_e <=> tym_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-TYRPtex,Phopho-L-tyrosine transport via diffusion (extracellular to periplasm),tyrp_e <=> tyrp_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS11575 or Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240
-DAPtex,"1,5-Diaminopentane transport via diffusion (extracellular to periplasm)",15dap_e <=> 15dap_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-THMtex,Thiamine transport via diffusion (extracellular to periplasm),thm_e <=> thm_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+DAMPtex,DAMP transport via diffusion (extracellular to periplasm),damp_e <=> damp_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+GTPtex,GTP transport via diffusion (extracellular to periplasm),gtp_e <=> gtp_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+NO2tex,Nitrite transport via diffusion (extracellular to periplasm),no2_e <=> no2_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+CSNtex,Cytosine transport via diffusion (extracellular to periplasm),csn_e <=> csn_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+NO3tex,Nitrate transport via diffusion (extracellular to periplasm),no3_e <=> no3_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS07240 or Y7U_RS01230 or Y7U_RS04825 or Y7U_RS11575
+THMDtex,Thymidine transport via diffusion (extracellular to periplasm),thymd_e <=> thymd_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+TYMtex,Tyramine transport via diffusion (extracellular to periplasm),tym_e <=> tym_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+TYRPtex,Phopho-L-tyrosine transport via diffusion (extracellular to periplasm),tyrp_e <=> tyrp_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS11575 or Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240
+DAPtex,"1,5-Diaminopentane transport via diffusion (extracellular to periplasm)",15dap_e <=> 15dap_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+THMtex,Thiamine transport via diffusion (extracellular to periplasm),thm_e <=> thm_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 ACGAL6PI,Galactosamine-6-phosphate isomerase,acgal6p_c --> tag6p__D_c,0.0,1000.0,{'c'},Y7U_RS16275
-GLYCLTtex,Glycolate transport via diffusion (extracellular to periplasm),glyclt_e <=> glyclt_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-NOtex,Nitric oxide transport via diffusion (extracellular to periplasm),no_e <=> no_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-O2Stex,Superoxide anion transport via diffusion (extracellular to periplasm),o2s_e <=> o2s_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230 or Y7U_RS04825
-O2tex,Oxygen transport via diffusion (extracellular to periplasm),o2_e <=> o2_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-TYRtex,L-tyrosine transport via diffusion (extracellular to periplasm),tyr__L_e <=> tyr__L_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-H2O2tex,Hydrogen peroxide transport via diffusion (external),h2o2_e <=> h2o2_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-THRPtex,Phospho-L-threonine transport via diffusion (extracellular to periplasm),thrp_e <=> thrp_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-GLYCtex,Glycerol transport via diffusion (extracellular to periplasm),glyc_e <=> glyc_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+GLYCLTtex,Glycolate transport via diffusion (extracellular to periplasm),glyclt_e <=> glyclt_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+NOtex,Nitric oxide transport via diffusion (extracellular to periplasm),no_e <=> no_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+O2Stex,Superoxide anion transport via diffusion (extracellular to periplasm),o2s_e <=> o2s_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230 or Y7U_RS04825
+O2tex,Oxygen transport via diffusion (extracellular to periplasm),o2_e <=> o2_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+TYRtex,L-tyrosine transport via diffusion (extracellular to periplasm),tyr__L_e <=> tyr__L_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+H2O2tex,Hydrogen peroxide transport via diffusion (external),h2o2_e <=> h2o2_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+THRPtex,Phospho-L-threonine transport via diffusion (extracellular to periplasm),thrp_e <=> thrp_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+GLYCtex,Glycerol transport via diffusion (extracellular to periplasm),glyc_e <=> glyc_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 PHACTE,Phenylacetyl CoA thioesterase,h2o_c + phaccoa_c --> coa_c + pac_c,0.0,1000.0,{'c'},Y7U_RS07340
-OCTAtex,Octanoate transport via diffusion (extracellular to periplasm),octa_e <=> octa_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-UACGAMtex,UDP-N-acetyl-D-glucosamine transport via diffusion (extracellular to periplasm),uacgam_e <=> uacgam_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+OCTAtex,Octanoate transport via diffusion (extracellular to periplasm),octa_e <=> octa_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+UACGAMtex,UDP-N-acetyl-D-glucosamine transport via diffusion (extracellular to periplasm),uacgam_e <=> uacgam_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 CLPNS140pp,"Cardiolipin synthase (periplasmic, n-C14:0)",2.0 pg140_p <=> clpn140_p + glyc_p,-1000.0,1000.0,{'p'},Y7U_RS06530 or Y7U_RS04105
 CLPNS141pp,"Cardiolipin synthase (periplasmic, n-C14:1)",2.0 pg141_p <=> clpn141_p + glyc_p,-1000.0,1000.0,{'p'},Y7U_RS04105 or Y7U_RS06530
 CLPNS160pp,"Cardiolipin synthase (periplasmic, n-C16:0)",2.0 pg160_p <=> clpn160_p + glyc_p,-1000.0,1000.0,{'p'},Y7U_RS04105 or Y7U_RS06530
 CLPNS161pp,"Cardiolipin synthase (periplasmic, n-C16:1)",2.0 pg161_p <=> clpn161_p + glyc_p,-1000.0,1000.0,{'p'},Y7U_RS06530 or Y7U_RS04105
 CLPNS180pp,"Cardiolipin synthase (periplasmic, n-C18:0)",2.0 pg180_p <=> clpn180_p + glyc_p,-1000.0,1000.0,{'p'},Y7U_RS04105 or Y7U_RS06530
-H2Stex,H2s transport via diffusion (extracellular to periplasm),h2s_e <=> h2s_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-DCAtex,Decanoate transport via diffusion (extracellular to periplasm),dca_e <=> dca_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+H2Stex,H2s transport via diffusion (extracellular to periplasm),h2s_e <=> h2s_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+DCAtex,Decanoate transport via diffusion (extracellular to periplasm),dca_e <=> dca_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 CLt3_2pp,Chloride transport out via proton antiport (2:1) (periplasm),2.0 cl_p + h_c --> 2.0 cl_c + h_p,0.0,1000.0,"{'p', 'c'}",Y7U_RS00790 or Y7U_RS08345
-DCMPtex,DCMP transport via diffusion (extracellular to periplasm),dcmp_e <=> dcmp_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+DCMPtex,DCMP transport via diffusion (extracellular to periplasm),dcmp_e <=> dcmp_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 ECOAH7,3-hydroxyacyl-CoA dehydratase (3-hydroxyhexadecanoyl-CoA),3hhdcoa_c <=> h2o_c + hdd2coa_c,-1000.0,1000.0,{'c'},Y7U_RS17835 or Y7U_RS12250
 4PHACTE,Phenylacetyl CoA thioesterase,h2o_c + hphaccoa_c --> 4hphac_c + coa_c,0.0,1000.0,{'c'},Y7U_RS07340
-CMtpp,Chloramphenicol transport via TolC system,cm_p + h_p --> cm_e + h_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
+CMtpp,Chloramphenicol transport via TolC system,cm_p + h_p --> cm_e + h_c,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS02380 and Y7U_RS12870 and Y7U_RS15735
 COBALT2tpp,Cobalt transport in via permease (no H+),cobalt2_p --> cobalt2_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS15760 or Y7U_RS17975
-H2tex,Hydrogen transport via diffusion (extracellular to periplasm),h2_e <=> h2_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-3PEPTtex,LalaDgluMdap (tripeptide) transport via diffusion (extracellular to periplasm),LalaDgluMdap_e <=> LalaDgluMdap_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+H2tex,Hydrogen transport via diffusion (extracellular to periplasm),h2_e <=> h2_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+3PEPTtex,LalaDgluMdap (tripeptide) transport via diffusion (extracellular to periplasm),LalaDgluMdap_e <=> LalaDgluMdap_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 2PHACTE,Phenylacetyl CoA thioesterase,2hphaccoa_c + h2o_c --> 2hyoxplac_c + coa_c,0.0,1000.0,{'c'},Y7U_RS07340
-3UMPtex,3UMP transport via diffusion (extracellular to periplasm),3ump_e <=> 3ump_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-4HOXPACDtex,4-hydroxyphenylacetaldehyde transport via diffusion (extracellular to periplasm),4hoxpacd_e <=> 4hoxpacd_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-DDGLCNtex,2-dehydro-3-deoxy-D-gluconate transport via diffusion (extracellular to periplasm),2ddglcn_e <=> 2ddglcn_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230
-UDPACGALtex,UDP-N-acetyl-D-galactosamine transport via diffusion (extracellular to periplasm),udpacgal_e <=> udpacgal_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-4PEPTtex,LalaDgluMdapDala (pentapeptide) transport via diffusion (extracellular to periplasm),LalaDgluMdapDala_e <=> LalaDgluMdapDala_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+3UMPtex,3UMP transport via diffusion (extracellular to periplasm),3ump_e <=> 3ump_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+4HOXPACDtex,4-hydroxyphenylacetaldehyde transport via diffusion (extracellular to periplasm),4hoxpacd_e <=> 4hoxpacd_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+DDGLCNtex,2-dehydro-3-deoxy-D-gluconate transport via diffusion (extracellular to periplasm),2ddglcn_e <=> 2ddglcn_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230
+UDPACGALtex,UDP-N-acetyl-D-galactosamine transport via diffusion (extracellular to periplasm),udpacgal_e <=> udpacgal_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+4PEPTtex,LalaDgluMdapDala (pentapeptide) transport via diffusion (extracellular to periplasm),LalaDgluMdapDala_e <=> LalaDgluMdapDala_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 COLIPAKpp,Lipid A core kinase (periplasm),colipa_p + udcpdp_p --> colipap_p + udcpp_p,0.0,1000.0,{'p'},Y7U_RS11365
 PE161abcpp,"Phosphatidylethanolamine transport via ABC system (n-C16:1, periplasm)",atp_c + h2o_c + pe161_c --> adp_c + h_c + pe161_p + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS04745
 PE180abcpp,"Phosphatidylethanolamine transport via ABC system (n-C18:0, periplasm)",atp_c + h2o_c + pe180_c --> adp_c + h_c + pe180_p + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS04745
 PE181abcpp,"Phosphatidylethanolamine transport via ABC system (n-C18:1, periplasm)",atp_c + h2o_c + pe181_c --> adp_c + h_c + pe181_p + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS04745
 PG120abcpp,"Phosphatidylglycerol transport via ABC system (n-C12:0, periplasm)",atp_c + h2o_c + pg120_c --> adp_c + h_c + pg120_p + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS04745
-HCINNMtex,3-hydroxycinnamic acid transport via diffusion (extracellular to periplasm),3hcinnm_e <=> 3hcinnm_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+HCINNMtex,3-hydroxycinnamic acid transport via diffusion (extracellular to periplasm),3hcinnm_e <=> 3hcinnm_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 PG140abcpp,"Phosphatidylglycerol transport via ABC system (n-C14:0, periplasm)",atp_c + h2o_c + pg140_c --> adp_c + h_c + pg140_p + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS04745
-DGMPtex,DGMP transport via diffusion (extracellular to periplasm),dgmp_e <=> dgmp_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+DGMPtex,DGMP transport via diffusion (extracellular to periplasm),dgmp_e <=> dgmp_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 3PHACTE,Phenylacetyl CoA thioesterase,3hphaccoa_c + h2o_c --> 3hoxpac_c + coa_c,0.0,1000.0,{'c'},Y7U_RS07340
-5DGLCNtex,5-Dehydro-D-gluconate transport via diffusion (extracellular to periplasm),5dglcn_e <=> 5dglcn_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS11575 or Y7U_RS07240
-DGSNtex,Deoxyguanosine transport via diffusion (extracellular to periplasm),dgsn_e <=> dgsn_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-5MTRtex,5-Methylthio-D-ribose transport via proton diffusion (extracellular to periplasm),5mtr_e <=> 5mtr_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS07240 or Y7U_RS04825 or Y7U_RS11575 or Y7U_RS01230
+5DGLCNtex,5-Dehydro-D-gluconate transport via diffusion (extracellular to periplasm),5dglcn_e <=> 5dglcn_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS11575 or Y7U_RS07240
+DGSNtex,Deoxyguanosine transport via diffusion (extracellular to periplasm),dgsn_e <=> dgsn_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+5MTRtex,5-Methylthio-D-ribose transport via proton diffusion (extracellular to periplasm),5mtr_e <=> 5mtr_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS07240 or Y7U_RS04825 or Y7U_RS11575 or Y7U_RS01230
 PG141abcpp,"Phosphatidylglycerol transport via ABC system (n-C14:1, periplasm)",atp_c + h2o_c + pg141_c --> adp_c + h_c + pg141_p + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS04745
 PG160abcpp,"Phosphatidylglycerol transport via ABC system (n-C16:0, periplasm)",atp_c + h2o_c + pg160_c --> adp_c + h_c + pg160_p + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS04745
 PG161abcpp,"Phosphatidylglycerol transport via ABC system (n-C16:1, periplasm)",atp_c + h2o_c + pg161_c --> adp_c + h_c + pg161_p + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS04745
 PG180abcpp,"Phosphatidylglycerol transport via ABC system (n-C18:0, periplasm)",atp_c + h2o_c + pg180_c --> adp_c + h_c + pg180_p + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS04745
 PG181abcpp,"Phosphatidylglycerol transport via ABC system (n-C18:1, periplasm)",atp_c + h2o_c + pg181_c --> adp_c + h_c + pg181_p + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS04745
-UDPGALtex,UDPgalactose transport via diffusion (extracellular to periplasm),udpgal_e <=> udpgal_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+UDPGALtex,UDPgalactose transport via diffusion (extracellular to periplasm),udpgal_e <=> udpgal_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 PGP120abcpp,"Phosphatidylglycerophosphate transport via ABC system (n-C12:0, periplasm)",atp_c + h2o_c + pgp120_c --> adp_c + h_c + pgp120_p + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS04745
-UDPGLCURtex,UDP-D-glucuronate transport via diffusion (extracellular to periplasm),udpglcur_e <=> udpglcur_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+UDPGLCURtex,UDP-D-glucuronate transport via diffusion (extracellular to periplasm),udpglcur_e <=> udpglcur_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 34PHACTE,Phenylacetyl CoA thioesterase,34dhphaccoa_c + h2o_c --> 34dhpac_c + coa_c,0.0,1000.0,{'c'},Y7U_RS07340
-ORNtex,Ornithine transport via diffusion (extracellular to periplasm),orn_e <=> orn_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-DHAtex,Dihydroxyacetone transport via diffusion (extracellular to periplasm),dha_e <=> dha_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+ORNtex,Ornithine transport via diffusion (extracellular to periplasm),orn_e <=> orn_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+DHAtex,Dihydroxyacetone transport via diffusion (extracellular to periplasm),dha_e <=> dha_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 PGP140abcpp,"Phosphatidylglycerophosphate transport via ABC system (n-C14:0, periplasm)",atp_c + h2o_c + pgp140_c --> adp_c + h_c + pgp140_p + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS04745
 PGP141abcpp,"Phosphatidylglycerophosphate transport via ABC system (n-C14:1, periplasm)",atp_c + h2o_c + pgp141_c --> adp_c + h_c + pgp141_p + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS04745
 PGP160abcpp,"Phosphatidylglycerophosphate transport via ABC system (n-C16:0, periplasm)",atp_c + h2o_c + pgp160_c --> adp_c + h_c + pgp160_p + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS04745
@@ -2522,16 +2522,16 @@ PGP161abcpp,"Phosphatidylglycerophosphate transport via ABC system (n-C16:1, per
 PGP180abcpp,"Phosphatidylglycerophosphate transport via ABC system (n-C18:0, periplasm)",atp_c + h2o_c + pgp180_c --> adp_c + h_c + pgp180_p + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS04745
 PGP181abcpp,"Phosphatidylglycerophosphate transport via ABC system (n-C18:1, periplasm)",atp_c + h2o_c + pgp181_c --> adp_c + h_c + pgp181_p + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS04745
 COLIPAabcpp,Core oligosaccharide lipid A transport via ABC system (periplasm),atp_c + colipa_c + h2o_c --> adp_c + colipa_p + h_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS04745
-OROTtex,Orotate transport via diffusion (extracellular to periplasm),orot_e <=> orot_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS11575 or Y7U_RS07240 or Y7U_RS04825 or Y7U_RS01230
-UDPGtex,UDPglucose transport via diffusion (extracellular to periplasm),udpg_e <=> udpg_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
-UMPtex,UMP transport via diffusion (extracellular to periplasm),ump_e <=> ump_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230
-HG2tex,Mercury (Hg+2) transport via diffusion (extracellular to periplasm),hg2_e <=> hg2_p,-1000.0,1000.0,"{'e', 'p'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+OROTtex,Orotate transport via diffusion (extracellular to periplasm),orot_e <=> orot_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS11575 or Y7U_RS07240 or Y7U_RS04825 or Y7U_RS01230
+UDPGtex,UDPglucose transport via diffusion (extracellular to periplasm),udpg_e <=> udpg_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
+UMPtex,UMP transport via diffusion (extracellular to periplasm),ump_e <=> ump_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575 or Y7U_RS01230
+HG2tex,Mercury (Hg+2) transport via diffusion (extracellular to periplasm),hg2_e <=> hg2_p,-1000.0,1000.0,"{'p', 'e'}",Y7U_RS01230 or Y7U_RS04825 or Y7U_RS07240 or Y7U_RS11575
 MALTabcpp,Maltose transport via ABC system (periplasm),atp_c + h2o_c + malt_p --> adp_c + h_c + malt_c + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS20965 and Y7U_RS20960 and Y7U_RS20955 and Y7U_RS20975
 PA181abcpp,"Phosphatidate transport via ABC system (n-C18:1, periplasm)",atp_c + h2o_c + pa181_c --> adp_c + h_c + pa181_p + pi_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS04745
-CPGNtonex,Coprogen transport via ton system (extracellular),cpgn_e + h_p --> cpgn_p + h_c,0.0,1000.0,"{'e', 'p', 'c'}",Y7U_RS05750 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
+CPGNtonex,Coprogen transport via ton system (extracellular),cpgn_e + h_p --> cpgn_p + h_c,0.0,1000.0,"{'p', 'e', 'c'}",Y7U_RS05750 and (Y7U_RS06550 and Y7U_RS15585 and Y7U_RS15590)
 2AGPE140tipp,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C14:0) transporter via facilitated diffusion (periplasm),2agpe140_p --> 2agpe140_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS14735
 CPH4S,"6-carboxy-5,6,7,8-tetrahydropterin synthase",ahdt_c + h2o_c --> acald_c + cph4_c + h_c + pppi_c,0.0,1000.0,{'c'},Y7U_RS14370
-ENLIPIDAt2ex,Phosphoethanolamine lipid IVa transport via vector periplasm to extracellular,enlipidA_LptA_p --> LptA_p + enlipidA_e,0.0,1000.0,"{'e', 'p'}",Y7U_RS00280 and Y7U_RS03340
+ENLIPIDAt2ex,Phosphoethanolamine lipid IVa transport via vector periplasm to extracellular,enlipidA_LptA_p --> LptA_p + enlipidA_e,0.0,1000.0,"{'p', 'e'}",Y7U_RS00280 and Y7U_RS03340
 CPMPS,Cyclic pyranopterin monophosphate synthase,gtp_c + h2o_c --> cpmp_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS04065 and Y7U_RS04075
 CPPPGO,Coproporphyrinogen oxidase (O2 required),cpppg3_c + 2.0 h_c + o2_c --> 2.0 co2_c + 2.0 h2o_c + pppg9_c,0.0,1000.0,{'c'},Y7U_RS12745
 2AGPE141tipp,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C14:1) transporter via facilitated diffusion (periplasm),2agpe141_p --> 2agpe141_c,0.0,1000.0,"{'p', 'c'}",Y7U_RS14735
@@ -2658,7 +2658,7 @@ MDDCP4pp,"Murein D,D-carboxypeptidase (murein5p4p) (periplasm)",h2o_p + murein5p
 RNDR4b,Ribonucleoside-diphosphate reductase (UDP) (glutaredoxin),grxrd_c + udp_c --> dudp_c + grxox_c + h2o_c,0.0,1000.0,{'c'},(Y7U_RS04410 and (Y7U_RS13910 and Y7U_RS13915)) or (Y7U_RS05560 and (Y7U_RS13910 and Y7U_RS13915)) or (Y7U_RS19065 and (Y7U_RS13910 and Y7U_RS13915)) or (Y7U_RS08670 and (Y7U_RS13910 and Y7U_RS13915))
 MCTP1App,Murein crosslinking transpeptidase 1A:(A2pm->D-ala) (periplasm),murein5p5p_p --> ala__D_p + murein5px4p_p,0.0,1000.0,{'p'},Y7U_RS00430 or Y7U_RS03310 or Y7U_RS00760 or Y7U_RS20220
 MCTP2App,Murein crosslinking transpeptidase 1A:(A2pm->D-ala) (periplasm),murein5p5p5p_p --> 2.0 ala__D_p + murein5px4px4p_p,0.0,1000.0,{'p'},Y7U_RS00430 or Y7U_RS03310 or Y7U_RS20220 or Y7U_RS00760
-H2Otex,H2O transport via diffusion (extracellular to periplasm),h2o_e <=> h2o_p,-1000.0,1000.0,"{'e', 'p'}",s0001 or Y7U_RS04965 or Y7U_RS17680 or Y7U_RS11575 or Y7U_RS01230 or Y7U_RS06920 or Y7U_RS07240 or Y7U_RS04825
+H2Otex,H2O transport via diffusion (extracellular to periplasm),h2o_e <=> h2o_p,-1000.0,1000.0,"{'p', 'e'}",s0001 or Y7U_RS04965 or Y7U_RS17680 or Y7U_RS11575 or Y7U_RS01230 or Y7U_RS06920 or Y7U_RS07240 or Y7U_RS04825
 CYSTRS,Cysteinyl-tRNA synthetase,atp_c + cys__L_c + trnacys_c --> amp_c + cystrna_c + ppi_c,0.0,1000.0,{'c'},Y7U_RS02695
 NTD5pp,5'-nucleotidase (dTMP),dtmp_p + h2o_p --> pi_p + thymd_p,0.0,1000.0,{'p'},Y7U_RS02470 or Y7U_RS21085
 NTD6pp,5'-nucleotidase (dAMP),damp_p + h2o_p --> dad_2_p + pi_p,0.0,1000.0,{'p'},Y7U_RS02470 or Y7U_RS21085
@@ -2746,9 +2746,9 @@ DB4PS,"3,4-Dihydroxy-2-butanone-4-phosphate synthase",ru5p__D_c --> db4p_c + for
 DBTS,Dethiobiotin synthase,atp_c + co2_c + dann_c --> adp_c + dtbt_c + 3.0 h_c + pi_c,0.0,1000.0,{'c'},Y7U_RS04045
 DC6PH,Diacetylchitobiose-6-phosphate hydrolase,chtbs6p_c + h2o_c --> acgam6p_c + acgam_c,0.0,1000.0,{'c'},Y7U_RS09085
 DCTPD,DCTP deaminase,dctp_c + h2o_c + h_c --> dutp_c + nh4_c,0.0,1000.0,{'c'},Y7U_RS10790
-DDCAtexi,Fatty acid (dodecanoate) transport via facilitated irreversible diffusion (extracellular to periplasm),ddca_e --> ddca_p,0.0,1000.0,"{'e', 'p'}",Y7U_RS12265
-OCDCAtexi,Octadecanoate transport via facilitated irreversible diffusion (extracellular to periplasm),ocdca_e --> ocdca_p,0.0,1000.0,"{'e', 'p'}",Y7U_RS12265
-OCDCEAtexi,Octadecenoate (n-C18:1) transport via facilitated irreversible diffusion (extracellular to periplasm),ocdcea_e --> ocdcea_p,0.0,1000.0,"{'e', 'p'}",Y7U_RS12265
+DDCAtexi,Fatty acid (dodecanoate) transport via facilitated irreversible diffusion (extracellular to periplasm),ddca_e --> ddca_p,0.0,1000.0,"{'p', 'e'}",Y7U_RS12265
+OCDCAtexi,Octadecanoate transport via facilitated irreversible diffusion (extracellular to periplasm),ocdca_e --> ocdca_p,0.0,1000.0,"{'p', 'e'}",Y7U_RS12265
+OCDCEAtexi,Octadecenoate (n-C18:1) transport via facilitated irreversible diffusion (extracellular to periplasm),ocdcea_e --> ocdcea_p,0.0,1000.0,"{'p', 'e'}",Y7U_RS12265
 DDGALK,2-dehydro-3-deoxygalactonokinase,2dh3dgal_c + atp_c --> 2dh3dgal6p_c + adp_c + h_c,0.0,1000.0,{'c'},Y7U_RS18615
 DDGLCNt2rpp,"2-dehydro-3-deoxy-D-gluconate transport via proton symport, reversible (periplasm)",2ddglcn_p + h_p <=> 2ddglcn_c + h_c,-1000.0,1000.0,"{'p', 'c'}",Y7U_RS17490
 DDGLK,2-dehydro-3-deoxygluconokinase,2ddglcn_c + atp_c --> 2ddg6p_c + adp_c + h_c,0.0,1000.0,{'c'},Y7U_RS19535
